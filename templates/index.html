@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SafeCorridor AI — Explainable Rural Road Speed Advisory Prototype</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}" />
+</head>
+<body>
+  <!-- Top Brand & Hackathon Header -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="9" fill="#0F2942" />
+            <path d="M7 26C11 26 12 12 18 12C24 12 25 23 29 10" stroke="#14B8A6" stroke-width="3" stroke-linecap="round" />
+            <circle cx="18" cy="12" r="2.75" fill="#F8FAFC" stroke="#0F2942" stroke-width="1.2" />
+            <circle cx="29" cy="10" r="2.5" fill="#14B8A6" />
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title-row">
+            <span class="brand-name">SafeCorridor</span>
+            <span class="brand-ai">AI</span>
+            <span class="badge badge-outline-teal">HACKATHON PROTOTYPE</span>
+          </div>
+          <p class="brand-subtitle">
+            Explainable, Condition-Aware Speed Advisory System for Rural Roads
+          </p>
+        </div>
+      </div>
+
+      <div class="hackathon-meta">
+        <div class="meta-pill">
+          <span class="meta-label">Team</span>
+          <strong>HackPulse</strong>
+        </div>
+        <div class="meta-pill">
+          <span class="meta-label">Institution</span>
+          <strong>SKCET, Coimbatore</strong>
+        </div>
+        <div class="meta-pill meta-pill-accent">
+          <span>Road Safety Hackathon 2027 • IIT Madras</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Informational Boundary Disclaimer -->
+  <div class="disclaimer-strip" role="note" aria-label="Informational disclaimer">
+    <div class="container disclaimer-inner">
+      <span class="disclaimer-icon" aria-hidden="true">i</span>
+      <p>
+        <strong>Informational Prototype Only:</strong> Risk scores (0–100) are transparent heuristic screening indices,
+        <em>not crash probabilities</em>. Advisory speeds are condition-aware informational guidance,
+        <em>not certified safe speeds</em>, and never override posted speed limits or traffic regulations.
+      </p>
+    </div>
+  </div>
+
+  <main class="container main-content">
+    <!-- Corridor & Environmental Condition Controls -->
+    <section class="control-bar card" aria-label="Corridor and condition controls">
+      <div class="control-group control-corridor">
+        <label for="corridorSelect">Demonstration Corridor</label>
+        <div class="select-row">
+          <select id="corridorSelect" aria-label="Select road corridor"></select>
+          <button id="openExtractModalBtn" type="button" class="btn btn-secondary" title="Extract a custom OpenStreetMap corridor using OSMnx">
+            + Live OSM Extract
+          </button>
+          <button id="deleteCorridorBtn" type="button" class="btn btn-danger-outline" title="Built-in demonstration corridors are protected" disabled>
+            Delete
+          </button>
+          <button id="manageCorridorsBtn" type="button" class="btn btn-ghost" title="Manage saved custom corridors">
+            Manage
+          </button>
+        </div>
+      </div>
+
+      <div class="control-group control-scenario">
+        <label for="scenarioSelect">Condition Context</label>
+        <select id="scenarioSelect" aria-label="Select weather and lighting scenario">
+          <option value="live">Live Open-Meteo Feed (Real-Time)</option>
+          <option value="clear_day">Simulated: Dry Daylight</option>
+          <option value="monsoon_rain">Simulated: Monsoon Rainfall</option>
+          <option value="dense_fog">Simulated: Dense Morning Fog</option>
+          <option value="night_clear">Simulated: Unlit Night-Time</option>
+          <option value="night_rain">Simulated: Night-Time Rain</option>
+        </select>
+      </div>
+
+      <div class="weather-pill-box" id="weatherContextBox">
+        <div class="weather-header">
+          <span id="weatherSourceBadge" class="badge badge-teal">Checking weather...</span>
+          <span id="weatherObservedAt" class="weather-time"></span>
+        </div>
+        <div class="weather-metrics" id="weatherMetricsText">
+          Loading meteorological &amp; solar context...
+        </div>
+      </div>
+    </section>
+
+    <!-- Corridor Context Ribbon -->
+    <section class="corridor-banner" id="corridorBanner">
+      <div class="corridor-banner-left">
+        <div class="banner-badges">
+          <span id="corridorProvenanceBadge" class="badge badge-navy">DEMO CORRIDOR</span>
+          <span id="corridorRegionBadge" class="badge badge-muted">Tamil Nadu</span>
+        </div>
+        <h1 id="corridorTitle">Loading corridor...</h1>
+        <p id="corridorDesc" class="corridor-desc"></p>
+      </div>
+      <div class="corridor-banner-right">
+        <button id="refreshWeatherBtn" type="button" class="btn btn-ghost btn-sm">Refresh Conditions</button>
+      </div>
+    </section>
+
+    <!-- KPI Risk Summary Cards -->
+    <section class="kpi-grid" aria-label="Corridor risk summary">
+      <article class="kpi-card card">
+        <div class="kpi-label">Corridor Geometry</div>
+        <div class="kpi-value" id="kpiLength">—</div>
+        <div class="kpi-sub" id="kpiSegments">—</div>
+      </article>
+
+      <article class="kpi-card card">
+        <div class="kpi-label">Screening Risk Index (0–100)</div>
+        <div class="kpi-value" id="kpiRiskScore">—</div>
+        <div class="kpi-sub" id="kpiRiskCounts">Heuristic index (not crash probability)</div>
+      </article>
+
+      <article class="kpi-card card">
+        <div class="kpi-label">Lowest Advisory Speed</div>
+        <div class="kpi-value kpi-value-teal" id="kpiMinAdvisory">—</div>
+        <div class="kpi-sub" id="kpiAdvisoryNote">Capped at posted / reference limit</div>
+      </article>
+
+      <article class="kpi-card card">
+        <div class="kpi-label">Active Condition Factors</div>
+        <div class="kpi-flags" id="kpiConditionFlags">—</div>
+        <div class="kpi-sub" id="kpiConditionNote">Documented caution assumptions</div>
+      </article>
+    </section>
+
+    <!-- Main Interactive Workspace: Map + Authority / Driver Tabs -->
+    <section class="workspace-grid">
+      <!-- Left Column: Map + Explainability Inspector -->
+      <div class="workspace-left">
+        <div class="card map-card">
+          <div class="card-header">
+            <div>
+              <h2>Interactive Corridor Risk Map</h2>
+              <p class="card-subtitle">Click any 200 m segment to inspect geometry, factor breakdown, and advisory reasoning.</p>
+            </div>
+            <div class="layer-toggles">
+              <label class="toggle-chip">
+                <input type="checkbox" id="toggleJunctions" checked />
+                <span>Junctions</span>
+              </label>
+              <label class="toggle-chip">
+                <input type="checkbox" id="toggleSettlements" checked />
+                <span>Settlements</span>
+              </label>
+              <button type="button" id="fitCorridorBtn" class="btn btn-ghost btn-sm" title="Re-center and fit full corridor">
+                Fit Corridor
+              </button>
+            </div>
+          </div>
+
+          <div class="map-wrapper">
+            <div id="corridorMap" aria-label="Interactive Leaflet road risk map"></div>
+            <div id="mapTileNotice" class="map-tile-notice" hidden></div>
+            <div class="map-legend" id="mapLegend" aria-label="Map risk legend">
+              <div class="legend-header">
+                <span class="legend-title">Screening Risk Tier</span>
+                <button type="button" id="toggleLegendBtn" class="legend-toggle-btn" aria-expanded="true" title="Collapse or expand legend">Hide</button>
+              </div>
+              <div class="legend-body" id="mapLegendBody">
+                <div class="legend-item"><span class="swatch swatch-high"></span> High (72–100)</div>
+                <div class="legend-item"><span class="swatch swatch-elevated"></span> Elevated (52–71)</div>
+                <div class="legend-item"><span class="swatch swatch-moderate"></span> Moderate (30–51)</div>
+                <div class="legend-item"><span class="swatch swatch-low"></span> Low (0–29)</div>
+                <hr />
+                <div class="legend-item"><span class="dot-symbol dot-junction"></span> Mapped Junction</div>
+                <div class="legend-item"><span class="dot-symbol dot-settlement"></span> Settlement / VRU Zone</div>
+                <div class="legend-item"><span class="dot-symbol dot-vehicle"></span> Simulated Driver</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Segment Explainability Inspector -->
+        <article class="card inspector-card" id="segmentInspector" aria-live="polite">
+          <div class="card-header">
+            <div>
+              <div class="inspector-title-row">
+                <h2 id="inspSegmentTitle">Select a Segment</h2>
+                <span id="inspTierBadge" class="badge badge-muted">—</span>
+              </div>
+              <p id="inspSegmentMeta" class="card-subtitle">Click a row in the ranking table or a segment on the map.</p>
+            </div>
+            <div class="advisory-callout" id="inspAdvisoryBox">
+              <span class="callout-label">Informational Advisory</span>
+              <strong id="inspAdvisoryValue">—</strong>
+              <span class="callout-sub" id="inspPostedLimit">Posted limit: —</span>
+            </div>
+          </div>
+
+          <div class="inspector-body">
+            <div class="explanation-box">
+              <div class="explanation-heading">Plain-Language Hazard Explanation</div>
+              <p id="inspExplanation">—</p>
+              <div class="prompt-box" id="inspPromptBox">
+                <span class="prompt-label">Authority Inspection Prompt:</span>
+                <span id="inspPrompts">—</span>
+              </div>
+            </div>
+
+            <div class="inspector-metrics-grid">
+              <div class="metric-tile">
+                <span>Curve Radius (R<sub>min</sub>)</span>
+                <strong id="inspRadius">—</strong>
+              </div>
+              <div class="metric-tile">
+                <span>Longitudinal Gradient</span>
+                <strong id="inspGradient">—</strong>
+              </div>
+              <div class="metric-tile">
+                <span>Nearest Junction</span>
+                <strong id="inspJunction">—</strong>
+              </div>
+              <div class="metric-tile">
+                <span>Nearest Settlement</span>
+                <strong id="inspSettlement">—</strong>
+              </div>
+            </div>
+
+            <div class="breakdown-section">
+              <div class="breakdown-header">
+                <span>Transparent Risk Score Contribution (Sum = <strong id="inspTotalScore">0</strong> / 100)</span>
+                <span class="breakdown-note">Fixed weights — never tuned to crash records</span>
+              </div>
+              <div class="factor-bars" id="inspFactorBars"></div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Right Column: Authority Dashboard & Simulated Driver Advisory Panel -->
+      <aside class="workspace-right">
+        <div class="card panel-tabs-card">
+          <div class="tab-header" role="tablist" aria-label="View mode">
+            <button
+              type="button"
+              role="tab"
+              id="tabBtnAuthority"
+              class="tab-btn active"
+              aria-selected="true"
+              aria-controls="panelAuthority"
+            >
+              Authority Dashboard
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="tabBtnDriver"
+              class="tab-btn"
+              aria-selected="false"
+              aria-controls="panelDriver"
+            >
+              Driver Advisory Simulator
+            </button>
+          </div>
+
+          <!-- Authority Priority Ranking Panel -->
+          <section id="panelAuthority" role="tabpanel" aria-labelledby="tabBtnAuthority" class="tab-panel active">
+            <div class="panel-toolbar">
+              <div class="filter-pills" role="group" aria-label="Filter ranked segments">
+                <button type="button" class="filter-pill active" data-filter="all">All</button>
+                <button type="button" class="filter-pill" data-filter="high_elevated">High &amp; Elevated</button>
+                <button type="button" class="filter-pill" data-filter="curves">Sharp Curves</button>
+                <button type="button" class="filter-pill" data-filter="settlements">Near Settlements</button>
+              </div>
+              <span class="table-count" id="rankedCountLabel">0 segments</span>
+            </div>
+
+            <div class="table-scroll">
+              <table class="ranking-table">
+                <thead>
+                  <tr>
+                    <th>Rank</th>
+                    <th>Segment</th>
+                    <th>Risk Index</th>
+                    <th>Advisory</th>
+                    <th>Primary Hazard</th>
+                  </tr>
+                </thead>
+                <tbody id="rankingTableBody"></tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- Simulated Driver Advisory Panel (Audio-First Minimal HUD) -->
+          <section id="panelDriver" role="tabpanel" aria-labelledby="tabBtnDriver" class="tab-panel" hidden>
+            <div class="driver-demo-banner">
+              <span class="badge badge-amber">SIMULATED DRIVE — DEMO ONLY</span>
+              <span>300–500 m proactive lookahead alerts</span>
+            </div>
+
+            <div class="driver-hud">
+              <div class="hud-top-row">
+                <div>
+                  <div class="hud-label">Current Segment</div>
+                  <div class="hud-seg" id="drvCurrentSeg">—</div>
+                </div>
+                <div class="hud-speed-box">
+                  <div class="hud-label">Segment Advisory</div>
+                  <div class="hud-speed-circle" id="drvCurrentAdvisory">—</div>
+                </div>
+              </div>
+
+              <div class="hud-progress-wrap">
+                <div class="hud-progress-labels">
+                  <span id="drvChainageLabel">0.00 km</span>
+                  <span id="drvTotalKmLabel">0.00 km</span>
+                </div>
+                <input type="range" id="drvSeekSlider" min="0" max="100" value="0" aria-label="Seek corridor position" />
+              </div>
+
+              <div class="hud-alert-card" id="drvAlertCard">
+                <div class="alert-card-top">
+                  <span class="alert-badge" id="drvAlertBadge">LOOKAHEAD CLEAR</span>
+                  <span class="alert-dist" id="drvAlertDistance">Monitoring 400 m ahead</span>
+                </div>
+                <div class="alert-main">
+                  <div class="alert-speed-pill" id="drvAlertSpeed">—</div>
+                  <p class="alert-message" id="drvAlertMessage">
+                    Press "Start Simulated Drive" to preview proactive 300–500 m condition-aware warnings along this corridor.
+                  </p>
+                </div>
+              </div>
+
+              <div class="driver-controls">
+                <button type="button" id="drvPlayPauseBtn" class="btn btn-primary">Start Simulated Drive</button>
+                <button type="button" id="drvResetBtn" class="btn btn-secondary">Reset</button>
+                <select id="drvSpeedMultiplier" aria-label="Simulation speed">
+                  <option value="1">1x Speed</option>
+                  <option value="2" selected>2x Speed</option>
+                  <option value="4">4x Speed</option>
+                </select>
+              </div>
+
+              <div class="voice-controls">
+                <label class="toggle-chip">
+                  <input type="checkbox" id="drvVoiceToggle" checked />
+                  <span>Web Speech Voice Alerts</span>
+                </label>
+                <div class="voice-action-btns">
+                  <button type="button" id="drvTestVoiceBtn" class="btn btn-ghost btn-sm">Preview Active Voice</button>
+                  <button type="button" id="drvStopVoiceBtn" class="btn btn-secondary btn-sm" disabled>Stop Speaking</button>
+                </div>
+              </div>
+
+              <div class="voice-settings-grid">
+                <div class="voice-setting-field voice-lang-field">
+                  <label for="drvLangSelect">Advisory Language</label>
+                  <select id="drvLangSelect" aria-label="Select driver advisory language">
+                    <option value="en">English (India) — English (en-IN)</option>
+                  </select>
+                </div>
+                <div class="voice-setting-field">
+                  <label for="drvVoiceSelect">Voice</label>
+                  <select id="drvVoiceSelect" aria-label="Select speech synthesis voice">
+                    <option value="">Browser Default Voice</option>
+                  </select>
+                </div>
+                <div class="voice-setting-field">
+                  <label for="drvVoiceRate">Speech Rate</label>
+                  <select id="drvVoiceRate" aria-label="Select speech rate">
+                    <option value="0.85">0.85x (Clear)</option>
+                    <option value="1.0" selected>1.0x (Normal)</option>
+                    <option value="1.15">1.15x (Brisk)</option>
+                    <option value="1.3">1.3x (Fast)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div id="drvSpeechStatus" class="speech-status-note" hidden></div>
+              <div class="speech-preview-box">
+                <span class="hud-label">Condition-Aware Spoken Advisory Preview</span>
+                <p id="drvSpeechPreview">Select or step through a segment to preview the condition-aware voice message.</p>
+                <div id="drvLocalizedPreviewWrap" class="drv-localized-preview" hidden>
+                  <div class="drv-localized-meta">
+                    <span id="drvLocalizedLangLabel" class="drv-localized-badge">Localized Advisory</span>
+                    <span id="drvLocalizedEngineLabel" class="drv-localized-state"></span>
+                  </div>
+                  <p id="drvLocalizedPreview"></p>
+                </div>
+              </div>
+
+              <div class="driver-log-wrap">
+                <div class="hud-label">Advance Advisory Log</div>
+                <ul class="driver-alert-log" id="drvAlertLog">
+                  <li class="log-empty">No alerts triggered yet.</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Data Availability, Methodology & Limitations -->
+    <section class="bottom-grid" aria-label="Data availability and limitations">
+      <article class="card">
+        <div class="card-header">
+          <div>
+            <h2>Data Availability &amp; Provenance</h2>
+            <p class="card-subtitle">Explicit status of every geospatial and meteorological input for the active corridor.</p>
+          </div>
+        </div>
+        <div class="availability-list" id="dataAvailabilityList"></div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <div>
+            <h2>Methodology, Assumptions &amp; Limitations</h2>
+            <p class="card-subtitle">Transparent physics-informed engineering — no opaque predictive claims.</p>
+          </div>
+        </div>
+        <div class="methodology-content">
+          <div class="method-item">
+            <h3>1. Curve-Speed Equilibrium Formula</h3>
+            <p>
+              Advisory speeds on curves apply <code>v = √(127 · R · (e + f))</code> using conservative documented
+              defaults (superelevation <code>e = 0.04</code>, dry side-friction <code>f = 0.14</code>, wet
+              assumption <code>f = 0.10</code>) and are strictly capped at mapped OSM <code>maxspeed</code> limits
+              or rural road-class reference ceilings.
+            </p>
+          </div>
+          <div class="method-item">
+            <h3>2. Fixed, Auditable Risk Weights</h3>
+            <p>
+              The 0–100 Screening Risk Index combines Curvature (<strong>35%</strong>), Junction proximity
+              (<strong>20%</strong>), Settlement / VRU proximity (<strong>20%</strong>), Terrain gradient
+              (<strong>15%</strong>, re-normalized if DEM unavailable), and Approach / Condition context
+              (<strong>10%</strong>). Weights are fixed prior to evaluation and never tuned to crash records.
+            </p>
+          </div>
+          <div class="method-item">
+            <h3>3. Known Prototype Limitations</h3>
+            <ul>
+              <li><strong>OSM Completeness:</strong> Speed-limit tags and minor rural junctions may be unmapped on secondary roads.</li>
+              <li><strong>Unobserved Surface State:</strong> Superelevation, pavement wear, loose gravel, and standing water are not measured.</li>
+              <li><strong>Gridded Weather &amp; Solar Context:</strong> Open-Meteo provides gridded forecasts rather than road-surface sensors; night flags do not verify street-lighting status.</li>
+              <li><strong>Non-Certification:</strong> Outputs support hackathon demonstration and preventive inspection screening only.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span><strong>SafeCorridor AI</strong> — Team HackPulse • Sri Krishna College of Engineering and Technology</span>
+      <span>Road Safety Hackathon 2027, IIT Madras • Built with Flask, Leaflet, OpenStreetMap/OSMnx, GeoPandas &amp; Open-Meteo</span>
+    </div>
+  </footer>
+
+  <!-- Custom Live OSMnx Extraction Modal -->
+  <div id="extractModal" class="modal-backdrop" hidden>
+    <div class="modal-dialog modal-dialog-picker card" role="dialog" aria-modal="true" aria-labelledby="extractModalTitle">
+      <div class="modal-header">
+        <h2 id="extractModalTitle">Extract Live Rural Corridor via OSMnx</h2>
+        <button type="button" id="closeExtractModalBtn" class="btn btn-ghost btn-sm" aria-label="Close modal">Close</button>
+      </div>
+      <p class="modal-desc">
+        Search an OpenStreetMap place/address, click the picker map, drag markers A/B, or enter manual coordinates
+        within 100 km. Short corridors extract in 10–25s; longer corridors up to 100 km may take 45–120s.
+      </p>
+      <form id="extractForm" class="extract-form">
+        <div class="form-row">
+          <label for="extName">Corridor Name</label>
+          <input type="text" id="extName" value="Sathyamangalam – Bannari Foothill (NH-948)" required />
+        </div>
+
+        <div class="loc-picker-box">
+          <div class="loc-picker-topbar">
+            <div class="loc-target-switch" role="group" aria-label="Select endpoint to set">
+              <button type="button" id="extPickTargetStart" class="loc-target-btn active" data-target="start">
+                <span class="loc-pin-badge loc-pin-start">A</span> Set Start Point
+              </button>
+              <button type="button" id="extPickTargetEnd" class="loc-target-btn" data-target="end">
+                <span class="loc-pin-badge loc-pin-end">B</span> Set End Point
+              </button>
+            </div>
+            <span id="extSpanInfo" class="loc-span-info">Start ↔ End</span>
+          </div>
+
+          <div class="loc-search-wrap">
+            <div class="loc-search-input-row">
+              <input
+                type="search"
+                id="extLocSearchInput"
+                class="loc-search-input"
+                placeholder="Search OpenStreetMap place, road, village, or address for Start (A)..."
+                aria-label="Search OpenStreetMap location"
+                aria-autocomplete="list"
+                aria-controls="extLocSearchResults"
+                autocomplete="off"
+              />
+              <button type="button" id="extLocSearchClearBtn" class="btn btn-ghost btn-xs" title="Clear location search" hidden>Clear</button>
+            </div>
+            <div id="extLocSearchStatus" class="loc-search-status" hidden></div>
+            <div id="extLocSearchResults" class="loc-search-results" role="listbox" aria-label="OpenStreetMap location suggestions" hidden></div>
+          </div>
+
+          <div class="loc-map-wrap">
+            <div id="extPickerMap" class="loc-picker-map" aria-label="Corridor location picker map (click or drag A/B markers)"></div>
+            <div class="loc-map-hint">Click anywhere on the map or drag markers <strong>A</strong> / <strong>B</strong> to auto-fill coordinates and retrieve the address.</div>
+          </div>
+
+          <div class="loc-address-grid">
+            <div id="extStartAddrCard" class="loc-addr-card loc-addr-active">
+              <div class="loc-addr-head">
+                <span class="loc-pin-badge loc-pin-start">A</span>
+                <span>Start Location</span>
+                <span id="extStartAddrStatus" class="loc-addr-state"></span>
+              </div>
+              <strong id="extStartPlaceName" class="loc-place-name">Coordinates (11.5030, 77.2410)</strong>
+              <p id="extStartAddress" class="loc-full-address">Search a location or click the map to look up the OpenStreetMap address.</p>
+            </div>
+            <div id="extEndAddrCard" class="loc-addr-card">
+              <div class="loc-addr-head">
+                <span class="loc-pin-badge loc-pin-end">B</span>
+                <span>End Location</span>
+                <span id="extEndAddrStatus" class="loc-addr-state"></span>
+              </div>
+              <strong id="extEndPlaceName" class="loc-place-name">Coordinates (11.5480, 77.1450)</strong>
+              <p id="extEndAddress" class="loc-full-address">Search a location or click the map to look up the OpenStreetMap address.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-row">
+            <label for="extStartLat">Start Latitude</label>
+            <input type="number" step="0.0001" id="extStartLat" value="11.5030" required />
+          </div>
+          <div class="form-row">
+            <label for="extStartLon">Start Longitude</label>
+            <input type="number" step="0.0001" id="extStartLon" value="77.2410" required />
+          </div>
+          <div class="form-row">
+            <label for="extEndLat">End Latitude</label>
+            <input type="number" step="0.0001" id="extEndLat" value="11.5480" required />
+          </div>
+          <div class="form-row">
+            <label for="extEndLon">End Longitude</label>
+            <input type="number" step="0.0001" id="extEndLon" value="77.1450" required />
+          </div>
+        </div>
+        <div id="extractProgressBox" class="extract-loading-box" hidden>
+          <span class="extract-loading-dot" aria-hidden="true"></span>
+          <span id="extractProgressText">Extracting OSMnx geometry, elevation &amp; risk index...</span>
+        </div>
+        <div id="extractError" class="form-error" hidden></div>
+        <div class="modal-actions">
+          <button type="button" id="cancelExtractBtn" class="btn btn-secondary">Cancel</button>
+          <button type="submit" id="submitExtractBtn" class="btn btn-primary">Extract &amp; Analyse Corridor</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Manage Saved Corridors Modal -->
+  <div id="manageCorridorsModal" class="modal-backdrop" hidden>
+    <div class="modal-dialog card" role="dialog" aria-modal="true" aria-labelledby="manageModalTitle">
+      <div class="modal-header">
+        <h2 id="manageModalTitle">Manage Corridors</h2>
+        <button type="button" id="closeManageModalBtn" class="btn btn-ghost btn-sm">Close</button>
+      </div>
+      <p class="modal-desc">
+        Built-in demonstration corridors are protected. You can permanently remove user-created custom OSM extracts below.
+      </p>
+      <div id="manageCorridorsList" class="manage-corridors-list"></div>
+      <div class="modal-actions">
+        <button type="button" id="doneManageModalBtn" class="btn btn-secondary">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirm Delete Custom Corridor Modal -->
+  <div id="confirmDeleteModal" class="modal-backdrop" hidden>
+    <div class="modal-dialog card modal-dialog-sm" role="dialog" aria-modal="true" aria-labelledby="confirmDeleteTitle">
+      <div class="modal-header">
+        <h2 id="confirmDeleteTitle">Delete Custom Corridor?</h2>
+        <button type="button" id="closeConfirmDeleteBtn" class="btn btn-ghost btn-sm">Close</button>
+      </div>
+      <p id="confirmDeleteMessage" class="modal-desc">
+        Are you sure you want to permanently delete this custom corridor?
+      </p>
+      <div id="deleteCorridorError" class="form-error" hidden></div>
+      <div class="modal-actions">
+        <button type="button" id="cancelDeleteBtn" class="btn btn-secondary">Cancel</button>
+        <button type="button" id="confirmDeleteBtn" class="btn btn-danger">Delete Permanently</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating SafeCorridor AI Chatbot -->
+  <button
+    type="button"
+    id="chatLauncherBtn"
+    class="chat-launcher"
+    aria-expanded="false"
+    aria-controls="chatDrawer"
+    title="Open SafeCorridor AI Assistant"
+  >
+    <span class="chat-launcher-icon" aria-hidden="true">AI</span>
+    <span class="chat-launcher-text">SafeCorridor Assistant</span>
+  </button>
+
+  <aside id="chatDrawer" class="chat-drawer card" role="dialog" aria-label="SafeCorridor AI Assistant" hidden>
+    <div class="chat-header">
+      <div class="chat-header-info">
+        <div class="chat-title-row">
+          <strong>SafeCorridor AI Assistant</strong>
+          <span id="chatModeBadge" class="badge badge-muted">Checking AI...</span>
+        </div>
+        <div id="chatContextPill" class="chat-context-pill">Loading context...</div>
+      </div>
+      <div class="chat-header-actions">
+        <button type="button" id="chatVoiceSettingsBtn" class="btn btn-ghost btn-xs" aria-expanded="false" title="Voice input &amp; output settings">Voice</button>
+        <button type="button" id="chatNewBtn" class="btn btn-ghost btn-xs" title="Start a fresh isolated chat session">New Chat</button>
+        <button type="button" id="chatClearBtn" class="btn btn-ghost btn-xs" title="Clear current conversation">Clear</button>
+        <button type="button" id="chatCloseBtn" class="btn btn-ghost btn-xs" title="Close assistant (Esc)">Close</button>
+      </div>
+    </div>
+
+    <div id="chatVoiceBar" class="chat-voice-bar" hidden>
+      <div class="chat-voice-row">
+        <div class="lang-picker-wrap">
+          <button type="button" id="chatLangPickerBtn" class="lang-picker-btn" aria-expanded="false" aria-haspopup="listbox" title="Select spoken Indian language">
+            <span class="lang-btn-label">English (India) &bull; English</span>
+            <span class="lang-btn-badge lang-pill-ok">en-IN</span>
+          </button>
+          <div id="chatLangDropdown" class="lang-dropdown" hidden>
+            <input type="search" id="chatLangSearch" class="lang-search-input" placeholder="Search 23 Indian languages..." aria-label="Search spoken languages" />
+            <div id="chatLangList" class="lang-list" role="listbox"></div>
+          </div>
+        </div>
+        <button type="button" id="chatVoicePreviewBtn" class="btn btn-secondary btn-xs" title="Preview selected language translation &amp; speech">Preview</button>
+      </div>
+      <div class="chat-voice-row">
+        <select id="chatVoiceSelect" aria-label="Assistant speech voice">
+          <option value="">Default Browser Voice</option>
+        </select>
+        <select id="chatVoiceRate" aria-label="Assistant speech rate">
+          <option value="0.9">0.9x</option>
+          <option value="1.0" selected>1.0x</option>
+          <option value="1.15">1.15x</option>
+          <option value="1.3">1.3x</option>
+        </select>
+        <button type="button" id="chatTtsPauseResumeBtn" class="btn btn-secondary btn-xs" disabled>Pause</button>
+        <button type="button" id="chatTtsStopBtn" class="btn btn-ghost btn-xs" disabled>Stop</button>
+      </div>
+      <div class="chat-voice-row chat-voice-meta-row">
+        <label class="chat-autoread-label">
+          <input type="checkbox" id="chatAutoDetectToggle" />
+          <span>Auto-detect input language</span>
+        </label>
+        <label class="chat-autoread-label">
+          <input type="checkbox" id="chatAutoReadToggle" />
+          <span>Auto-read short (&lt;350 chars)</span>
+        </label>
+      </div>
+      <div class="chat-voice-row chat-voice-meta-row">
+        <span id="chatTtsStatusNote" class="chat-voice-note"></span>
+      </div>
+    </div>
+
+    <div id="chatOfflineBanner" class="chat-offline-banner" hidden>
+      You appear to be offline. Reconnect to send messages to the SafeCorridor AI assistant.
+    </div>
+
+    <div id="chatSetupBanner" class="chat-setup-banner" hidden>
+      <div class="chat-setup-title">LLM API Key Required</div>
+      <p id="chatSetupHint">
+        Configure <code>GEMINI_API_KEY</code> in your backend <code>.env</code> file (see <code>.env.example</code>) and restart Flask.
+      </p>
+      <button type="button" id="chatRecheckBtn" class="btn btn-secondary btn-xs">Recheck Provider</button>
+    </div>
+
+    <div id="chatSuggestedPrompts" class="chat-quick-prompts" aria-label="Optional context-aware suggestions"></div>
+
+    <div id="chatMessages" class="chat-messages" role="log" aria-live="polite"></div>
+
+    <div id="chatVoiceListeningBar" class="chat-listening-bar" hidden>
+      <span class="listening-dot" aria-hidden="true"></span>
+      <span id="chatListeningLabel">Listening... Speak naturally (you can edit before sending)</span>
+      <button type="button" id="chatMicCancelBtn" class="btn btn-ghost btn-xs">Cancel</button>
+    </div>
+    <div id="chatVoiceInputNote" class="chat-voice-input-note" hidden></div>
+
+    <form id="chatForm" class="chat-input-form">
+      <button
+        type="button"
+        id="chatMicBtn"
+        class="btn btn-secondary btn-sm chat-mic-btn"
+        title="Dictate message with microphone"
+        aria-label="Dictate message with microphone"
+      >Mic</button>
+      <textarea
+        id="chatInput"
+        rows="1"
+        placeholder="Ask anything about this corridor, segment, weather, or methodology... (Enter to send, Shift+Enter for newline)"
+        aria-label="Message SafeCorridor AI Assistant"
+        maxlength="4000"
+      ></textarea>
+      <div class="chat-form-actions">
+        <button type="button" id="chatStopBtn" class="btn btn-danger-outline btn-sm" hidden>Stop</button>
+        <button type="submit" id="chatSendBtn" class="btn btn-primary btn-sm">Send</button>
+      </div>
+    </form>
+  </aside>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+  <script src="{{ url_for('static', filename='js/map.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/authority.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/driver.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/voice_localization.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/location_picker.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

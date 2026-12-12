@@ -1,0 +1,7112 @@
+{
+  "corridor_id": "pollachi_aliyar_sh15",
+  "name": "Pollachi \u2013 Aliyar \u2013 Monkey Falls Foothill (SH-15 / Valparai Rd)",
+  "region": "Coimbatore District, Tamil Nadu",
+  "road_type": "Rural State Highway & Foothill Approach",
+  "description": "Rural two-lane corridor transitioning from agricultural plains and village settlements (Aliyar) into curved foothills.",
+  "is_demo_corridor": true,
+  "data_provenance": {
+    "geometry_source": "OpenStreetMap via OSMnx (Pre-extracted Demo Corridor)",
+    "elevation_source": "Open-Meteo Elevation (Copernicus/SRTM DEM)",
+    "settlement_source": "OpenStreetMap (place / residential tags)",
+    "extracted_at_utc": "2026-12-11T12:54:08.897389+00:00",
+    "utm_crs": "EPSG:32643",
+    "route_node_count": 46,
+    "mapped_maxspeed_segments": 0,
+    "total_segments": 123
+  },
+  "summary": {
+    "total_length_km": 24.47,
+    "segment_length_target_m": 200,
+    "segment_count": 123,
+    "junction_count": 46,
+    "settlement_count": 6,
+    "center": [
+      10.481209,
+      76.960654
+    ],
+    "start": [
+      10.562,
+      77.011
+    ],
+    "end": [
+      10.464,
+      76.9685
+    ]
+  },
+  "junctions": [
+    {
+      "node_id": 12818910055,
+      "lat": 10.5652883,
+      "lon": 77.0134041,
+      "utm_x": 720310.5752534429,
+      "utm_y": 1168623.8072952903,
+      "street_count": 6,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 308446734,
+      "lat": 10.5620825,
+      "lon": 77.0040696,
+      "utm_x": 719291.0591541455,
+      "utm_y": 1168262.5756365422,
+      "street_count": 8,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 12818910141,
+      "lat": 10.5591241,
+      "lon": 77.0024563,
+      "utm_x": 719116.5569659655,
+      "utm_y": 1167934.153262119,
+      "street_count": 6,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 308446759,
+      "lat": 10.5517266,
+      "lon": 77.0008072,
+      "utm_x": 718941.2745023941,
+      "utm_y": 1167114.6069187133,
+      "street_count": 4,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 334605902,
+      "lat": 10.5513035,
+      "lon": 77.0006386,
+      "utm_x": 718923.1175725795,
+      "utm_y": 1167067.6810388502,
+      "street_count": 8,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 12818910720,
+      "lat": 10.5429003,
+      "lon": 76.9974009,
+      "utm_x": 718574.6267126218,
+      "utm_y": 1166135.7665399408,
+      "street_count": 6,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 12818910175,
+      "lat": 10.5428379,
+      "lon": 76.9973594,
+      "utm_x": 718570.1277096522,
+      "utm_y": 1166128.8342159963,
+      "street_count": 6,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 3757470285,
+      "lat": 10.5330185,
+      "lon": 76.9958665,
+      "utm_x": 718413.6217654505,
+      "utm_y": 1165041.4693083826,
+      "street_count": 6,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 3757470286,
+      "lat": 10.5328778,
+      "lon": 76.9958207,
+      "utm_x": 718408.7069869185,
+      "utm_y": 1165025.8716996976,
+      "street_count": 6,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 2117508430,
+      "lat": 10.5293115,
+      "lon": 76.9945378,
+      "utm_x": 718270.7733041422,
+      "utm_y": 1164630.4371980834,
+      "street_count": 6,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 2117508352,
+      "lat": 10.5276227,
+      "lon": 76.9938421,
+      "utm_x": 718195.7994847749,
+      "utm_y": 1164443.1205758017,
+      "street_count": 6,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 12818910285,
+      "lat": 10.5233174,
+      "lon": 76.9924897,
+      "utm_x": 718050.7706332963,
+      "utm_y": 1163965.8840850464,
+      "street_count": 6,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 12818910288,
+      "lat": 10.5155709,
+      "lon": 76.9905046,
+      "utm_x": 717838.8841824264,
+      "utm_y": 1163107.510379315,
+      "street_count": 6,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 7997254978,
+      "lat": 10.5069247,
+      "lon": 76.9890052,
+      "utm_x": 717680.7894334703,
+      "utm_y": 1162149.9436495272,
+      "street_count": 6,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 12818910403,
+      "lat": 10.5068839,
+      "lon": 76.9889937,
+      "utm_x": 717679.5589595132,
+      "utm_y": 1162145.421988194,
+      "street_count": 6,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 308446771,
+      "lat": 10.4916211,
+      "lon": 76.9846297,
+      "utm_x": 717212.4361065936,
+      "utm_y": 1160453.8869545353,
+      "street_count": 6,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 5544385304,
+      "lat": 10.4907098,
+      "lon": 76.9813954,
+      "utm_x": 716858.9528653753,
+      "utm_y": 1160350.8380836453,
+      "street_count": 6,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 308446810,
+      "lat": 10.4895018,
+      "lon": 76.9764003,
+      "utm_x": 716312.8866867657,
+      "utm_y": 1160213.7579399848,
+      "street_count": 6,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 5544374181,
+      "lat": 10.4876092,
+      "lon": 76.969549,
+      "utm_x": 715564.0587034097,
+      "utm_y": 1159999.6783161866,
+      "street_count": 6,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 5544374165,
+      "lat": 10.4858595,
+      "lon": 76.966895,
+      "utm_x": 715274.6850869462,
+      "utm_y": 1159804.2946386258,
+      "street_count": 6,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 3910233348,
+      "lat": 10.4856633,
+      "lon": 76.9666235,
+      "utm_x": 715245.0943494218,
+      "utm_y": 1159782.4036311489,
+      "street_count": 4,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 5544374164,
+      "lat": 10.4841288,
+      "lon": 76.9645268,
+      "utm_x": 715016.5875251458,
+      "utm_y": 1159611.211241915,
+      "street_count": 6,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 12818756237,
+      "lat": 10.4812974,
+      "lon": 76.9607746,
+      "utm_x": 714607.7110391892,
+      "utm_y": 1159295.4182559473,
+      "street_count": 6,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 308446843,
+      "lat": 10.4812163,
+      "lon": 76.9606645,
+      "utm_x": 714595.7119914643,
+      "utm_y": 1159286.371276317,
+      "street_count": 4,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 308446839,
+      "lat": 10.4804475,
+      "lon": 76.9595937,
+      "utm_x": 714478.9987558307,
+      "utm_y": 1159200.590839514,
+      "street_count": 6,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 12818755550,
+      "lat": 10.4985315,
+      "lon": 76.9426831,
+      "utm_x": 712615.097026568,
+      "utm_y": 1161189.68875943,
+      "street_count": 8,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 12818755578,
+      "lat": 10.4983588,
+      "lon": 76.9426949,
+      "utm_x": 712616.5070107596,
+      "utm_y": 1161170.5915186636,
+      "street_count": 8,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 10822195640,
+      "lat": 10.479008,
+      "lon": 76.9603158,
+      "utm_x": 714559.0535519067,
+      "utm_y": 1159041.8345067159,
+      "street_count": 8,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 661042861,
+      "lat": 10.4783677,
+      "lon": 76.9591892,
+      "utm_x": 714436.1412310377,
+      "utm_y": 1158970.232006482,
+      "street_count": 8,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 661042840,
+      "lat": 10.4691982,
+      "lon": 76.9611015,
+      "utm_x": 714651.8363241259,
+      "utm_y": 1157957.134966516,
+      "street_count": 8,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 661042837,
+      "lat": 10.4686982,
+      "lon": 76.9638515,
+      "utm_x": 714953.292257402,
+      "utm_y": 1157903.695862172,
+      "street_count": 8,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 661042836,
+      "lat": 10.4684482,
+      "lon": 76.9641015,
+      "utm_x": 714980.8384107256,
+      "utm_y": 1157876.209468446,
+      "street_count": 8,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 661042852,
+      "lat": 10.4686982,
+      "lon": 76.9648515,
+      "utm_x": 715062.7875675786,
+      "utm_y": 1157904.3782267224,
+      "street_count": 8,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 661042851,
+      "lat": 10.4681982,
+      "lon": 76.9653515,
+      "utm_x": 715117.8801245902,
+      "utm_y": 1157849.4055965012,
+      "street_count": 8,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 661042850,
+      "lat": 10.4689482,
+      "lon": 76.9661015,
+      "utm_x": 715199.4842805406,
+      "utm_y": 1157932.8886555969,
+      "street_count": 8,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 661042849,
+      "lat": 10.4691982,
+      "lon": 76.9668515,
+      "utm_x": 715281.4332140513,
+      "utm_y": 1157961.0579912097,
+      "street_count": 8,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 661042843,
+      "lat": 10.4684482,
+      "lon": 76.9688515,
+      "utm_x": 715500.9421741413,
+      "utm_y": 1157879.4541390424,
+      "street_count": 8,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 661042842,
+      "lat": 10.4673697,
+      "lon": 76.9690549,
+      "utm_x": 715523.958865915,
+      "utm_y": 1157760.280834009,
+      "street_count": 8,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 661042835,
+      "lat": 10.4651605,
+      "lon": 76.9672203,
+      "utm_x": 715324.6024339343,
+      "utm_y": 1157514.6273489506,
+      "street_count": 8,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 14354664159,
+      "lat": 10.4644436,
+      "lon": 76.9672617,
+      "utm_x": 715329.6303968348,
+      "utm_y": 1157435.3464304763,
+      "street_count": 8,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 14354664158,
+      "lat": 10.4642406,
+      "lon": 76.9673207,
+      "utm_x": 715336.2308260483,
+      "utm_y": 1157412.9292540115,
+      "street_count": 8,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 14354664157,
+      "lat": 10.4641219,
+      "lon": 76.9673341,
+      "utm_x": 715337.7800105896,
+      "utm_y": 1157399.8068662062,
+      "street_count": 8,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 14354664156,
+      "lat": 10.4638792,
+      "lon": 76.9672349,
+      "utm_x": 715327.0853927414,
+      "utm_y": 1157372.8896928579,
+      "street_count": 8,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 661042834,
+      "lat": 10.462679,
+      "lon": 76.9671108,
+      "utm_x": 715314.3249776551,
+      "utm_y": 1157240.0292443533,
+      "street_count": 8,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 661042833,
+      "lat": 10.4613349,
+      "lon": 76.9697394,
+      "utm_x": 715603.0791840212,
+      "utm_y": 1157093.1303907922,
+      "street_count": 8,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 661042872,
+      "lat": 10.4638691,
+      "lon": 76.968924,
+      "utm_x": 715512.0441474199,
+      "utm_y": 1157372.9266149672,
+      "street_count": 8,
+      "type": "highway_junction"
+    }
+  ],
+  "settlements": [
+    {
+      "name": "Aliyar",
+      "place_type": "village",
+      "lat": 10.488327799999997,
+      "lon": 76.96986650000001,
+      "utm_x": 715598.3237388816,
+      "utm_y": 1160079.3934206255
+    },
+    {
+      "name": "Vedasandur",
+      "place_type": "village",
+      "lat": 10.547393900000001,
+      "lon": 76.9998292,
+      "utm_x": 718837.2789226719,
+      "utm_y": 1166634.5932024668
+    },
+    {
+      "name": "Angalakurichi",
+      "place_type": "village",
+      "lat": 10.528356799999997,
+      "lon": 76.9944793,
+      "utm_x": 718265.0410734926,
+      "utm_y": 1164524.7779017587
+    },
+    {
+      "name": "Thorayur",
+      "place_type": "village",
+      "lat": 10.555444099999999,
+      "lon": 77.0170294,
+      "utm_x": 720714.4459445854,
+      "utm_y": 1167537.2869498702
+    },
+    {
+      "name": "Mapped Settlement",
+      "place_type": "village",
+      "lat": 10.547340193717485,
+      "lon": 76.99943905353891,
+      "utm_x": 718794.6076655942,
+      "utm_y": 1166628.3786908183
+    },
+    {
+      "name": "Mapped Settlement",
+      "place_type": "village",
+      "lat": 10.555258634010109,
+      "lon": 77.01699365735095,
+      "utm_x": 720710.6656424226,
+      "utm_y": 1167516.7432940127
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": "SEG-001",
+      "segment_index": 1,
+      "start_chainage_m": 0.0,
+      "end_chainage_m": 200.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 280.0,
+      "elev_mid_m": 281.0,
+      "elev_end_m": 278.0,
+      "midpoint": [
+        10.565114,
+        77.012516
+      ],
+      "utm_coords": [
+        [
+          720310.58,
+          1168623.81
+        ],
+        [
+          720297.02,
+          1168622.68
+        ],
+        [
+          720264.22,
+          1168609.62
+        ],
+        [
+          720176.2,
+          1168599.73
+        ],
+        [
+          720116.26,
+          1168581.96
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          77.013404,
+          10.565288
+        ],
+        [
+          77.01328,
+          10.565279
+        ],
+        [
+          77.01298,
+          10.565163
+        ],
+        [
+          77.012175,
+          10.565079
+        ],
+        [
+          77.011627,
+          10.564921
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-002",
+      "segment_index": 2,
+      "start_chainage_m": 200.0,
+      "end_chainage_m": 400.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 278.0,
+      "elev_mid_m": 275.0,
+      "elev_end_m": 274.0,
+      "midpoint": [
+        10.564757,
+        77.010736
+      ],
+      "utm_coords": [
+        [
+          720116.26,
+          1168581.96
+        ],
+        [
+          720055.52,
+          1168563.95
+        ],
+        [
+          719975.67,
+          1168562.26
+        ],
+        [
+          719921.58,
+          1168544.99
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          77.011627,
+          10.564921
+        ],
+        [
+          77.011071,
+          10.564762
+        ],
+        [
+          77.010341,
+          10.564752
+        ],
+        [
+          77.009846,
+          10.564599
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-003",
+      "segment_index": 3,
+      "start_chainage_m": 400.0,
+      "end_chainage_m": 600.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 274.0,
+      "elev_mid_m": 272.0,
+      "elev_end_m": 272.0,
+      "midpoint": [
+        10.564151,
+        77.00907
+      ],
+      "utm_coords": [
+        [
+          719921.58,
+          1168544.99
+        ],
+        [
+          719893.62,
+          1168536.07
+        ],
+        [
+          719848.0,
+          1168507.76
+        ],
+        [
+          719810.69,
+          1168464.35
+        ],
+        [
+          719790.82,
+          1168450.21
+        ],
+        [
+          719760.32,
+          1168445.36
+        ],
+        [
+          719755.89,
+          1168444.92
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          77.009846,
+          10.564599
+        ],
+        [
+          77.00959,
+          10.564519
+        ],
+        [
+          77.009172,
+          10.564266
+        ],
+        [
+          77.008828,
+          10.563876
+        ],
+        [
+          77.008646,
+          10.563749
+        ],
+        [
+          77.008367,
+          10.563707
+        ],
+        [
+          77.008327,
+          10.563704
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-004",
+      "segment_index": 4,
+      "start_chainage_m": 600.0,
+      "end_chainage_m": 800.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 272.0,
+      "elev_mid_m": 276.0,
+      "elev_end_m": 274.0,
+      "midpoint": [
+        10.563489,
+        77.007444
+      ],
+      "utm_coords": [
+        [
+          719755.89,
+          1168444.92
+        ],
+        [
+          719722.75,
+          1168441.61
+        ],
+        [
+          719644.23,
+          1168415.44
+        ],
+        [
+          719610.46,
+          1168372.04
+        ],
+        [
+          719586.51,
+          1168355.8
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          77.008327,
+          10.563704
+        ],
+        [
+          77.008024,
+          10.563676
+        ],
+        [
+          77.007305,
+          10.563444
+        ],
+        [
+          77.006994,
+          10.563053
+        ],
+        [
+          77.006774,
+          10.562908
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-005",
+      "segment_index": 5,
+      "start_chainage_m": 800.0,
+      "end_chainage_m": 1000.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 274.0,
+      "elev_mid_m": 274.0,
+      "elev_end_m": 275.0,
+      "midpoint": [
+        10.562405,
+        77.006015
+      ],
+      "utm_coords": [
+        [
+          719586.51,
+          1168355.8
+        ],
+        [
+          719435.04,
+          1168253.07
+        ],
+        [
+          719418.09,
+          1168252.07
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          77.006774,
+          10.562908
+        ],
+        [
+          77.005384,
+          10.561988
+        ],
+        [
+          77.005229,
+          10.56198
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-006",
+      "segment_index": 6,
+      "start_chainage_m": 1000.0,
+      "end_chainage_m": 1200.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 275.0,
+      "elev_mid_m": 275.0,
+      "elev_end_m": 279.0,
+      "midpoint": [
+        10.562059,
+        77.00432
+      ],
+      "utm_coords": [
+        [
+          719418.09,
+          1168252.07
+        ],
+        [
+          719412.74,
+          1168251.75
+        ],
+        [
+          719291.06,
+          1168262.58
+        ],
+        [
+          719252.87,
+          1168200.97
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          77.005229,
+          10.56198
+        ],
+        [
+          77.00518,
+          10.561978
+        ],
+        [
+          77.00407,
+          10.562083
+        ],
+        [
+          77.003717,
+          10.561528
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-007",
+      "segment_index": 7,
+      "start_chainage_m": 1200.0,
+      "end_chainage_m": 1400.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 279.0,
+      "elev_mid_m": 280.0,
+      "elev_end_m": 279.0,
+      "midpoint": [
+        10.560734,
+        77.003281
+      ],
+      "utm_coords": [
+        [
+          719252.87,
+          1168200.97
+        ],
+        [
+          719248.09,
+          1168193.25
+        ],
+        [
+          719200.54,
+          1168103.13
+        ],
+        [
+          719160.71,
+          1168023.52
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          77.003717,
+          10.561528
+        ],
+        [
+          77.003673,
+          10.561458
+        ],
+        [
+          77.003233,
+          10.560647
+        ],
+        [
+          77.002865,
+          10.559929
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-008",
+      "segment_index": 8,
+      "start_chainage_m": 1400.0,
+      "end_chainage_m": 1600.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 279.0,
+      "elev_mid_m": 272.0,
+      "elev_end_m": 275.0,
+      "midpoint": [
+        10.559121,
+        77.002455
+      ],
+      "utm_coords": [
+        [
+          719160.71,
+          1168023.52
+        ],
+        [
+          719131.62,
+          1167965.38
+        ],
+        [
+          719116.56,
+          1167934.15
+        ],
+        [
+          719103.43,
+          1167906.92
+        ],
+        [
+          719086.3,
+          1167838.96
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          77.002865,
+          10.559929
+        ],
+        [
+          77.002596,
+          10.559406
+        ],
+        [
+          77.002456,
+          10.559124
+        ],
+        [
+          77.002335,
+          10.558879
+        ],
+        [
+          77.002174,
+          10.558265
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-009",
+      "segment_index": 9,
+      "start_chainage_m": 1600.0,
+      "end_chainage_m": 1800.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 275.0,
+      "elev_mid_m": 263.0,
+      "elev_end_m": 268.0,
+      "midpoint": [
+        10.557369,
+        77.002067
+      ],
+      "utm_coords": [
+        [
+          719086.3,
+          1167838.96
+        ],
+        [
+          719082.41,
+          1167823.54
+        ],
+        [
+          719072.42,
+          1167707.99
+        ],
+        [
+          719066.7,
+          1167640.11
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          77.002174,
+          10.558265
+        ],
+        [
+          77.002138,
+          10.558126
+        ],
+        [
+          77.00204,
+          10.557082
+        ],
+        [
+          77.001984,
+          10.556469
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-010",
+      "segment_index": 10,
+      "start_chainage_m": 1800.0,
+      "end_chainage_m": 2000.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 268.0,
+      "elev_mid_m": 269.0,
+      "elev_end_m": 272.0,
+      "midpoint": [
+        10.555568,
+        77.001916
+      ],
+      "utm_coords": [
+        [
+          719066.7,
+          1167640.11
+        ],
+        [
+          719059.77,
+          1167557.87
+        ],
+        [
+          719060.02,
+          1167527.37
+        ],
+        [
+          719056.73,
+          1167505.21
+        ],
+        [
+          719053.49,
+          1167492.18
+        ],
+        [
+          719046.11,
+          1167469.08
+        ],
+        [
+          719038.94,
+          1167443.16
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          77.001984,
+          10.556469
+        ],
+        [
+          77.001915,
+          10.555726
+        ],
+        [
+          77.001916,
+          10.555451
+        ],
+        [
+          77.001885,
+          10.55525
+        ],
+        [
+          77.001854,
+          10.555133
+        ],
+        [
+          77.001786,
+          10.554925
+        ],
+        [
+          77.001719,
+          10.554691
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-011",
+      "segment_index": 11,
+      "start_chainage_m": 2000.0,
+      "end_chainage_m": 2200.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 272.0,
+      "elev_mid_m": 271.0,
+      "elev_end_m": 273.0,
+      "midpoint": [
+        10.553832,
+        77.001433
+      ],
+      "utm_coords": [
+        [
+          719038.94,
+          1167443.16
+        ],
+        [
+          719036.51,
+          1167434.34
+        ],
+        [
+          719018.72,
+          1167379.39
+        ],
+        [
+          719001.14,
+          1167326.39
+        ],
+        [
+          718995.51,
+          1167304.55
+        ],
+        [
+          718980.63,
+          1167251.92
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          77.001719,
+          10.554691
+        ],
+        [
+          77.001696,
+          10.554611
+        ],
+        [
+          77.00153,
+          10.554115
+        ],
+        [
+          77.001366,
+          10.553637
+        ],
+        [
+          77.001314,
+          10.55344
+        ],
+        [
+          77.001175,
+          10.552965
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-012",
+      "segment_index": 12,
+      "start_chainage_m": 2200.0,
+      "end_chainage_m": 2400.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 273.0,
+      "elev_mid_m": 277.0,
+      "elev_end_m": 278.0,
+      "midpoint": [
+        10.552094,
+        77.000932
+      ],
+      "utm_coords": [
+        [
+          718980.63,
+          1167251.92
+        ],
+        [
+          718975.74,
+          1167234.59
+        ],
+        [
+          718957.26,
+          1167164.0
+        ],
+        [
+          718948.89,
+          1167135.51
+        ],
+        [
+          718941.27,
+          1167114.61
+        ],
+        [
+          718929.06,
+          1167083.03
+        ],
+        [
+          718924.95,
+          1167072.39
+        ],
+        [
+          718923.12,
+          1167067.68
+        ],
+        [
+          718921.71,
+          1167063.45
+        ],
+        [
+          718920.98,
+          1167061.26
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          77.001175,
+          10.552965
+        ],
+        [
+          77.001129,
+          10.552809
+        ],
+        [
+          77.000956,
+          10.552172
+        ],
+        [
+          77.000878,
+          10.551915
+        ],
+        [
+          77.000807,
+          10.551727
+        ],
+        [
+          77.000694,
+          10.551442
+        ],
+        [
+          77.000656,
+          10.551346
+        ],
+        [
+          77.000639,
+          10.551303
+        ],
+        [
+          77.000625,
+          10.551265
+        ],
+        [
+          77.000619,
+          10.551246
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-013",
+      "segment_index": 13,
+      "start_chainage_m": 2400.0,
+      "end_chainage_m": 2600.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 278.0,
+      "elev_mid_m": 273.0,
+      "elev_end_m": 275.0,
+      "midpoint": [
+        10.55039,
+        77.000325
+      ],
+      "utm_coords": [
+        [
+          718920.98,
+          1167061.26
+        ],
+        [
+          718910.96,
+          1167031.16
+        ],
+        [
+          718886.29,
+          1166957.05
+        ],
+        [
+          718859.63,
+          1166870.91
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          77.000619,
+          10.551246
+        ],
+        [
+          77.000525,
+          10.550974
+        ],
+        [
+          77.000296,
+          10.550306
+        ],
+        [
+          77.000047,
+          10.549529
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-014",
+      "segment_index": 14,
+      "start_chainage_m": 2600.0,
+      "end_chainage_m": 2800.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 275.0,
+      "elev_mid_m": 275.0,
+      "elev_end_m": 282.0,
+      "midpoint": [
+        10.548667,
+        76.999772
+      ],
+      "utm_coords": [
+        [
+          718859.63,
+          1166870.91
+        ],
+        [
+          718800.51,
+          1166679.85
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          77.000047,
+          10.549529
+        ],
+        [
+          76.999496,
+          10.547805
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-015",
+      "segment_index": 15,
+      "start_chainage_m": 2800.0,
+      "end_chainage_m": 3000.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 282.0,
+      "elev_mid_m": 284.0,
+      "elev_end_m": 282.0,
+      "midpoint": [
+        10.546943,
+        76.99922
+      ],
+      "utm_coords": [
+        [
+          718800.51,
+          1166679.85
+        ],
+        [
+          718768.62,
+          1166576.81
+        ],
+        [
+          718754.59,
+          1166531.48
+        ],
+        [
+          718741.38,
+          1166488.79
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.999496,
+          10.547805
+        ],
+        [
+          76.999199,
+          10.546876
+        ],
+        [
+          76.999068,
+          10.546467
+        ],
+        [
+          76.998945,
+          10.546082
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-016",
+      "segment_index": 16,
+      "start_chainage_m": 3000.0,
+      "end_chainage_m": 3200.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 282.0,
+      "elev_mid_m": 286.0,
+      "elev_end_m": 288.0,
+      "midpoint": [
+        10.54522,
+        76.998669
+      ],
+      "utm_coords": [
+        [
+          718741.38,
+          1166488.79
+        ],
+        [
+          718684.51,
+          1166305.0
+        ],
+        [
+          718680.37,
+          1166298.61
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.998945,
+          10.546082
+        ],
+        [
+          76.998414,
+          10.544424
+        ],
+        [
+          76.998376,
+          10.544366
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-017",
+      "segment_index": 17,
+      "start_chainage_m": 3200.0,
+      "end_chainage_m": 3400.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 288.0,
+      "elev_mid_m": 287.0,
+      "elev_end_m": 290.0,
+      "midpoint": [
+        10.543611,
+        76.997874
+      ],
+      "utm_coords": [
+        [
+          718680.37,
+          1166298.61
+        ],
+        [
+          718574.63,
+          1166135.77
+        ],
+        [
+          718571.45,
+          1166130.87
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.998376,
+          10.544366
+        ],
+        [
+          76.997401,
+          10.5429
+        ],
+        [
+          76.997372,
+          10.542856
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-018",
+      "segment_index": 18,
+      "start_chainage_m": 3400.0,
+      "end_chainage_m": 3600.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 290.0,
+      "elev_mid_m": 293.0,
+      "elev_end_m": 294.0,
+      "midpoint": [
+        10.542101,
+        76.996869
+      ],
+      "utm_coords": [
+        [
+          718571.45,
+          1166130.87
+        ],
+        [
+          718570.13,
+          1166128.83
+        ],
+        [
+          718467.03,
+          1165970.06
+        ],
+        [
+          718463.69,
+          1165962.5
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.997372,
+          10.542856
+        ],
+        [
+          76.997359,
+          10.542838
+        ],
+        [
+          76.996408,
+          10.541409
+        ],
+        [
+          76.996377,
+          10.541341
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-019",
+      "segment_index": 19,
+      "start_chainage_m": 3600.0,
+      "end_chainage_m": 3800.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 294.0,
+      "elev_mid_m": 295.0,
+      "elev_end_m": 297.0,
+      "midpoint": [
+        10.540487,
+        76.996116
+      ],
+      "utm_coords": [
+        [
+          718463.69,
+          1165962.5
+        ],
+        [
+          718438.8,
+          1165906.16
+        ],
+        [
+          718427.64,
+          1165768.21
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.996377,
+          10.541341
+        ],
+        [
+          76.996147,
+          10.540833
+        ],
+        [
+          76.996037,
+          10.539587
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-020",
+      "segment_index": 20,
+      "start_chainage_m": 3800.0,
+      "end_chainage_m": 4000.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 297.0,
+      "elev_mid_m": 298.0,
+      "elev_end_m": 299.0,
+      "midpoint": [
+        10.538686,
+        76.995957
+      ],
+      "utm_coords": [
+        [
+          718427.64,
+          1165768.21
+        ],
+        [
+          718412.47,
+          1165580.57
+        ],
+        [
+          718412.94,
+          1165568.83
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.996037,
+          10.539587
+        ],
+        [
+          76.995887,
+          10.537891
+        ],
+        [
+          76.995891,
+          10.537785
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-021",
+      "segment_index": 21,
+      "start_chainage_m": 4000.0,
+      "end_chainage_m": 4200.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 299.0,
+      "elev_mid_m": 298.0,
+      "elev_end_m": 301.0,
+      "midpoint": [
+        10.536882,
+        76.995921
+      ],
+      "utm_coords": [
+        [
+          718412.94,
+          1165568.83
+        ],
+        [
+          718420.85,
+          1165368.99
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.995891,
+          10.537785
+        ],
+        [
+          76.995952,
+          10.535978
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-022",
+      "segment_index": 22,
+      "start_chainage_m": 4200.0,
+      "end_chainage_m": 4400.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 301.0,
+      "elev_mid_m": 301.0,
+      "elev_end_m": 300.0,
+      "midpoint": [
+        10.535075,
+        76.995982
+      ],
+      "utm_coords": [
+        [
+          718420.85,
+          1165368.99
+        ],
+        [
+          718424.41,
+          1165278.9
+        ],
+        [
+          718428.76,
+          1165169.14
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.995952,
+          10.535978
+        ],
+        [
+          76.995979,
+          10.535164
+        ],
+        [
+          76.996012,
+          10.534172
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-023",
+      "segment_index": 23,
+      "start_chainage_m": 4400.0,
+      "end_chainage_m": 4600.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 300.0,
+      "elev_mid_m": 301.0,
+      "elev_end_m": 299.0,
+      "midpoint": [
+        10.533281,
+        76.995952
+      ],
+      "utm_coords": [
+        [
+          718428.76,
+          1165169.14
+        ],
+        [
+          718431.56,
+          1165098.35
+        ],
+        [
+          718413.62,
+          1165041.47
+        ],
+        [
+          718408.71,
+          1165025.87
+        ],
+        [
+          718392.72,
+          1164975.18
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.996012,
+          10.534172
+        ],
+        [
+          76.996034,
+          10.533532
+        ],
+        [
+          76.995867,
+          10.533018
+        ],
+        [
+          76.995821,
+          10.532878
+        ],
+        [
+          76.995672,
+          10.532421
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-024",
+      "segment_index": 24,
+      "start_chainage_m": 4600.0,
+      "end_chainage_m": 4800.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 299.0,
+      "elev_mid_m": 296.0,
+      "elev_end_m": 295.0,
+      "midpoint": [
+        10.53156,
+        76.995391
+      ],
+      "utm_coords": [
+        [
+          718392.72,
+          1164975.18
+        ],
+        [
+          718376.3,
+          1164923.14
+        ],
+        [
+          718333.08,
+          1164786.13
+        ],
+        [
+          718332.43,
+          1164784.49
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.995672,
+          10.532421
+        ],
+        [
+          76.995519,
+          10.531951
+        ],
+        [
+          76.995116,
+          10.530715
+        ],
+        [
+          76.99511,
+          10.5307
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-025",
+      "segment_index": 25,
+      "start_chainage_m": 4800.0,
+      "end_chainage_m": 5000.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 295.0,
+      "elev_mid_m": 294.0,
+      "elev_end_m": 296.0,
+      "midpoint": [
+        10.529863,
+        76.994765
+      ],
+      "utm_coords": [
+        [
+          718332.43,
+          1164784.49
+        ],
+        [
+          718270.77,
+          1164630.44
+        ],
+        [
+          718258.11,
+          1164598.81
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.99511,
+          10.5307
+        ],
+        [
+          76.994538,
+          10.529311
+        ],
+        [
+          76.99442,
+          10.529026
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-026",
+      "segment_index": 26,
+      "start_chainage_m": 5000.0,
+      "end_chainage_m": 5200.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 296.0,
+      "elev_mid_m": 295.0,
+      "elev_end_m": 298.0,
+      "midpoint": [
+        10.528189,
+        76.994076
+      ],
+      "utm_coords": [
+        [
+          718258.11,
+          1164598.81
+        ],
+        [
+          718195.8,
+          1164443.12
+        ],
+        [
+          718181.96,
+          1164413.93
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.99442,
+          10.529026
+        ],
+        [
+          76.993842,
+          10.527623
+        ],
+        [
+          76.993714,
+          10.52736
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-027",
+      "segment_index": 27,
+      "start_chainage_m": 5200.0,
+      "end_chainage_m": 5400.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 298.0,
+      "elev_mid_m": 299.0,
+      "elev_end_m": 303.0,
+      "midpoint": [
+        10.526539,
+        76.993332
+      ],
+      "utm_coords": [
+        [
+          718181.96,
+          1164413.93
+        ],
+        [
+          718148.24,
+          1164342.86
+        ],
+        [
+          718105.5,
+          1164229.3
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.993714,
+          10.52736
+        ],
+        [
+          76.993402,
+          10.526719
+        ],
+        [
+          76.993005,
+          10.525695
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-028",
+      "segment_index": 28,
+      "start_chainage_m": 5400.0,
+      "end_chainage_m": 5600.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 303.0,
+      "elev_mid_m": 302.0,
+      "elev_end_m": 302.0,
+      "midpoint": [
+        10.524816,
+        76.9928
+      ],
+      "utm_coords": [
+        [
+          718105.5,
+          1164229.3
+        ],
+        [
+          718100.32,
+          1164215.54
+        ],
+        [
+          718064.25,
+          1164033.79
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.993005,
+          10.525695
+        ],
+        [
+          76.992957,
+          10.525571
+        ],
+        [
+          76.992617,
+          10.52393
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-029",
+      "segment_index": 29,
+      "start_chainage_m": 5600.0,
+      "end_chainage_m": 5800.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 302.0,
+      "elev_mid_m": 305.0,
+      "elev_end_m": 308.0,
+      "midpoint": [
+        10.523045,
+        76.992433
+      ],
+      "utm_coords": [
+        [
+          718064.25,
+          1164033.79
+        ],
+        [
+          718050.77,
+          1163965.88
+        ],
+        [
+          718025.31,
+          1163837.61
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.992617,
+          10.52393
+        ],
+        [
+          76.99249,
+          10.523317
+        ],
+        [
+          76.99225,
+          10.522159
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-030",
+      "segment_index": 30,
+      "start_chainage_m": 5800.0,
+      "end_chainage_m": 6000.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 308.0,
+      "elev_mid_m": 308.0,
+      "elev_end_m": 306.0,
+      "midpoint": [
+        10.52128,
+        76.992043
+      ],
+      "utm_coords": [
+        [
+          718025.31,
+          1163837.61
+        ],
+        [
+          718009.62,
+          1163758.56
+        ],
+        [
+          717970.76,
+          1163645.66
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.99225,
+          10.522159
+        ],
+        [
+          76.992102,
+          10.521446
+        ],
+        [
+          76.99174,
+          10.520428
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-031",
+      "segment_index": 31,
+      "start_chainage_m": 6000.0,
+      "end_chainage_m": 6200.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 306.0,
+      "elev_mid_m": 307.0,
+      "elev_end_m": 307.0,
+      "midpoint": [
+        10.519575,
+        76.991438
+      ],
+      "utm_coords": [
+        [
+          717970.76,
+          1163645.66
+        ],
+        [
+          717905.68,
+          1163456.54
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.99174,
+          10.520428
+        ],
+        [
+          76.991135,
+          10.518722
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-032",
+      "segment_index": 32,
+      "start_chainage_m": 6200.0,
+      "end_chainage_m": 6400.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 307.0,
+      "elev_mid_m": 306.0,
+      "elev_end_m": 306.0,
+      "midpoint": [
+        10.517841,
+        76.990937
+      ],
+      "utm_coords": [
+        [
+          717905.68,
+          1163456.54
+        ],
+        [
+          717898.58,
+          1163435.91
+        ],
+        [
+          717866.71,
+          1163260.6
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.991135,
+          10.518722
+        ],
+        [
+          76.991069,
+          10.518536
+        ],
+        [
+          76.990768,
+          10.516953
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-033",
+      "segment_index": 33,
+      "start_chainage_m": 6400.0,
+      "end_chainage_m": 6600.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 306.0,
+      "elev_mid_m": 310.0,
+      "elev_end_m": 305.0,
+      "midpoint": [
+        10.516065,
+        76.990599
+      ],
+      "utm_coords": [
+        [
+          717866.71,
+          1163260.6
+        ],
+        [
+          717838.88,
+          1163107.51
+        ],
+        [
+          717838.29,
+          1163104.24
+        ],
+        [
+          717824.96,
+          1163065.39
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.990768,
+          10.516953
+        ],
+        [
+          76.990505,
+          10.515571
+        ],
+        [
+          76.990499,
+          10.515541
+        ],
+        [
+          76.990375,
+          10.515191
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-034",
+      "segment_index": 34,
+      "start_chainage_m": 6600.0,
+      "end_chainage_m": 6800.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 305.0,
+      "elev_mid_m": 299.0,
+      "elev_end_m": 299.0,
+      "midpoint": [
+        10.514338,
+        76.990073
+      ],
+      "utm_coords": [
+        [
+          717824.96,
+          1163065.39
+        ],
+        [
+          717760.05,
+          1162876.21
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.990375,
+          10.515191
+        ],
+        [
+          76.989771,
+          10.513485
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-035",
+      "segment_index": 35,
+      "start_chainage_m": 6800.0,
+      "end_chainage_m": 7000.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 299.0,
+      "elev_mid_m": 296.0,
+      "elev_end_m": 295.0,
+      "midpoint": [
+        10.512632,
+        76.989469
+      ],
+      "utm_coords": [
+        [
+          717760.05,
+          1162876.21
+        ],
+        [
+          717706.92,
+          1162721.36
+        ],
+        [
+          717704.79,
+          1162685.14
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.989771,
+          10.513485
+        ],
+        [
+          76.989277,
+          10.512088
+        ],
+        [
+          76.989255,
+          10.511761
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-036",
+      "segment_index": 36,
+      "start_chainage_m": 7000.0,
+      "end_chainage_m": 7200.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 295.0,
+      "elev_mid_m": 300.0,
+      "elev_end_m": 300.0,
+      "midpoint": [
+        10.510859,
+        76.989196
+      ],
+      "utm_coords": [
+        [
+          717704.79,
+          1162685.14
+        ],
+        [
+          717695.57,
+          1162528.3
+        ],
+        [
+          717697.28,
+          1162485.44
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.989255,
+          10.511761
+        ],
+        [
+          76.989162,
+          10.510344
+        ],
+        [
+          76.989175,
+          10.509956
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-037",
+      "segment_index": 37,
+      "start_chainage_m": 7200.0,
+      "end_chainage_m": 7400.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 300.0,
+      "elev_mid_m": 298.0,
+      "elev_end_m": 298.0,
+      "midpoint": [
+        10.509053,
+        76.989206
+      ],
+      "utm_coords": [
+        [
+          717697.28,
+          1162485.44
+        ],
+        [
+          717705.26,
+          1162285.6
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.989175,
+          10.509956
+        ],
+        [
+          76.989237,
+          10.508149
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-038",
+      "segment_index": 38,
+      "start_chainage_m": 7400.0,
+      "end_chainage_m": 7600.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 298.0,
+      "elev_mid_m": 296.0,
+      "elev_end_m": 300.0,
+      "midpoint": [
+        10.507266,
+        76.989101
+      ],
+      "utm_coords": [
+        [
+          717705.26,
+          1162285.6
+        ],
+        [
+          717706.84,
+          1162245.94
+        ],
+        [
+          717680.79,
+          1162149.94
+        ],
+        [
+          717679.56,
+          1162145.42
+        ],
+        [
+          717664.86,
+          1162091.23
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.989237,
+          10.508149
+        ],
+        [
+          76.989249,
+          10.507791
+        ],
+        [
+          76.989005,
+          10.506925
+        ],
+        [
+          76.988994,
+          10.506884
+        ],
+        [
+          76.988856,
+          10.506395
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-039",
+      "segment_index": 39,
+      "start_chainage_m": 7600.0,
+      "end_chainage_m": 7800.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 300.0,
+      "elev_mid_m": 295.0,
+      "elev_end_m": 289.0,
+      "midpoint": [
+        10.505524,
+        76.988612
+      ],
+      "utm_coords": [
+        [
+          717664.86,
+          1162091.23
+        ],
+        [
+          717628.42,
+          1161956.92
+        ],
+        [
+          717624.51,
+          1161896.21
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.988856,
+          10.506395
+        ],
+        [
+          76.988516,
+          10.505183
+        ],
+        [
+          76.988477,
+          10.504634
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-040",
+      "segment_index": 40,
+      "start_chainage_m": 7800.0,
+      "end_chainage_m": 8000.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 289.0,
+      "elev_mid_m": 287.0,
+      "elev_end_m": 292.0,
+      "midpoint": [
+        10.503733,
+        76.988412
+      ],
+      "utm_coords": [
+        [
+          717624.51,
+          1161896.21
+        ],
+        [
+          717615.42,
+          1161754.9
+        ],
+        [
+          717607.35,
+          1161697.06
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.988477,
+          10.504634
+        ],
+        [
+          76.988385,
+          10.503358
+        ],
+        [
+          76.988308,
+          10.502835
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-041",
+      "segment_index": 41,
+      "start_chainage_m": 8000.0,
+      "end_chainage_m": 8200.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 292.0,
+      "elev_mid_m": 294.0,
+      "elev_end_m": 291.0,
+      "midpoint": [
+        10.501941,
+        76.988176
+      ],
+      "utm_coords": [
+        [
+          717607.35,
+          1161697.06
+        ],
+        [
+          717582.6,
+          1161519.75
+        ],
+        [
+          717573.31,
+          1161500.95
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.988308,
+          10.502835
+        ],
+        [
+          76.988072,
+          10.501234
+        ],
+        [
+          76.987986,
+          10.501065
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-042",
+      "segment_index": 42,
+      "start_chainage_m": 8200.0,
+      "end_chainage_m": 8400.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 291.0,
+      "elev_mid_m": 292.0,
+      "elev_end_m": 301.0,
+      "midpoint": [
+        10.500256,
+        76.987579
+      ],
+      "utm_coords": [
+        [
+          717573.31,
+          1161500.95
+        ],
+        [
+          717554.46,
+          1161462.83
+        ],
+        [
+          717492.57,
+          1161335.81
+        ],
+        [
+          717488.07,
+          1161320.27
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.987986,
+          10.501065
+        ],
+        [
+          76.987812,
+          10.500721
+        ],
+        [
+          76.987239,
+          10.499577
+        ],
+        [
+          76.987197,
+          10.499436
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-043",
+      "segment_index": 43,
+      "start_chainage_m": 8400.0,
+      "end_chainage_m": 8600.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 301.0,
+      "elev_mid_m": 299.0,
+      "elev_end_m": 296.0,
+      "midpoint": [
+        10.49857,
+        76.986938
+      ],
+      "utm_coords": [
+        [
+          717488.07,
+          1161320.27
+        ],
+        [
+          717432.47,
+          1161128.16
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.987197,
+          10.499436
+        ],
+        [
+          76.986678,
+          10.497703
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-044",
+      "segment_index": 44,
+      "start_chainage_m": 8600.0,
+      "end_chainage_m": 8800.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 296.0,
+      "elev_mid_m": 298.0,
+      "elev_end_m": 292.0,
+      "midpoint": [
+        10.496837,
+        76.986419
+      ],
+      "utm_coords": [
+        [
+          717432.47,
+          1161128.16
+        ],
+        [
+          717376.86,
+          1160936.04
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.986678,
+          10.497703
+        ],
+        [
+          76.986159,
+          10.49597
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-045",
+      "segment_index": 45,
+      "start_chainage_m": 8800.0,
+      "end_chainage_m": 9000.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 292.0,
+      "elev_mid_m": 293.0,
+      "elev_end_m": 294.0,
+      "midpoint": [
+        10.495103,
+        76.9859
+      ],
+      "utm_coords": [
+        [
+          717376.86,
+          1160936.04
+        ],
+        [
+          717321.25,
+          1160743.93
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.986159,
+          10.49597
+        ],
+        [
+          76.98564,
+          10.494237
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-046",
+      "segment_index": 46,
+      "start_chainage_m": 9000.0,
+      "end_chainage_m": 9200.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 294.0,
+      "elev_mid_m": 297.0,
+      "elev_end_m": 302.0,
+      "midpoint": [
+        10.493357,
+        76.98543
+      ],
+      "utm_coords": [
+        [
+          717321.25,
+          1160743.93
+        ],
+        [
+          717319.23,
+          1160736.95
+        ],
+        [
+          717288.41,
+          1160600.45
+        ],
+        [
+          717270.45,
+          1160550.8
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.98564,
+          10.494237
+        ],
+        [
+          76.985621,
+          10.494174
+        ],
+        [
+          76.985332,
+          10.492942
+        ],
+        [
+          76.985165,
+          10.492494
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-047",
+      "segment_index": 47,
+      "start_chainage_m": 9200.0,
+      "end_chainage_m": 9400.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 302.0,
+      "elev_mid_m": 307.0,
+      "elev_end_m": 313.0,
+      "midpoint": [
+        10.491698,
+        76.984751
+      ],
+      "utm_coords": [
+        [
+          717270.45,
+          1160550.8
+        ],
+        [
+          717265.53,
+          1160537.19
+        ],
+        [
+          717255.36,
+          1160509.04
+        ],
+        [
+          717238.93,
+          1160478.76
+        ],
+        [
+          717228.16,
+          1160464.11
+        ],
+        [
+          717212.44,
+          1160453.89
+        ],
+        [
+          717160.79,
+          1160436.55
+        ],
+        [
+          717132.27,
+          1160428.14
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.985165,
+          10.492494
+        ],
+        [
+          76.985119,
+          10.492371
+        ],
+        [
+          76.985025,
+          10.492117
+        ],
+        [
+          76.984873,
+          10.491844
+        ],
+        [
+          76.984774,
+          10.491713
+        ],
+        [
+          76.98463,
+          10.491621
+        ],
+        [
+          76.984157,
+          10.491467
+        ],
+        [
+          76.983896,
+          10.491393
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-048",
+      "segment_index": 48,
+      "start_chainage_m": 9400.0,
+      "end_chainage_m": 9600.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 313.0,
+      "elev_mid_m": 321.0,
+      "elev_end_m": 320.0,
+      "midpoint": [
+        10.49115,
+        76.983016
+      ],
+      "utm_coords": [
+        [
+          717132.27,
+          1160428.14
+        ],
+        [
+          717096.64,
+          1160417.63
+        ],
+        [
+          716939.86,
+          1160373.58
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.983896,
+          10.491393
+        ],
+        [
+          76.98357,
+          10.4913
+        ],
+        [
+          76.982136,
+          10.490911
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-049",
+      "segment_index": 49,
+      "start_chainage_m": 9600.0,
+      "end_chainage_m": 9800.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 320.0,
+      "elev_mid_m": 299.0,
+      "elev_end_m": 295.0,
+      "midpoint": [
+        10.49067,
+        76.981255
+      ],
+      "utm_coords": [
+        [
+          716939.86,
+          1160373.58
+        ],
+        [
+          716858.95,
+          1160350.84
+        ],
+        [
+          716787.53,
+          1160329.69
+        ],
+        [
+          716747.25,
+          1160319.85
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.982136,
+          10.490911
+        ],
+        [
+          76.981395,
+          10.49071
+        ],
+        [
+          76.980742,
+          10.490523
+        ],
+        [
+          76.980373,
+          10.490436
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-050",
+      "segment_index": 50,
+      "start_chainage_m": 9800.0,
+      "end_chainage_m": 10000.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 295.0,
+      "elev_mid_m": 296.0,
+      "elev_end_m": 299.0,
+      "midpoint": [
+        10.490227,
+        76.979485
+      ],
+      "utm_coords": [
+        [
+          716747.25,
+          1160319.85
+        ],
+        [
+          716552.96,
+          1160272.39
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.980373,
+          10.490436
+        ],
+        [
+          76.978596,
+          10.490018
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-051",
+      "segment_index": 51,
+      "start_chainage_m": 10000.0,
+      "end_chainage_m": 10200.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 299.0,
+      "elev_mid_m": 300.0,
+      "elev_end_m": 298.0,
+      "midpoint": [
+        10.489809,
+        76.977708
+      ],
+      "utm_coords": [
+        [
+          716552.96,
+          1160272.39
+        ],
+        [
+          716358.67,
+          1160224.94
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.978596,
+          10.490018
+        ],
+        [
+          76.976819,
+          10.4896
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-052",
+      "segment_index": 52,
+      "start_chainage_m": 10200.0,
+      "end_chainage_m": 10400.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 298.0,
+      "elev_mid_m": 297.0,
+      "elev_end_m": 297.0,
+      "midpoint": [
+        10.489373,
+        76.975935
+      ],
+      "utm_coords": [
+        [
+          716358.67,
+          1160224.94
+        ],
+        [
+          716312.89,
+          1160213.76
+        ],
+        [
+          716165.9,
+          1160171.74
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.976819,
+          10.4896
+        ],
+        [
+          76.9764,
+          10.489502
+        ],
+        [
+          76.975056,
+          10.48913
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-053",
+      "segment_index": 53,
+      "start_chainage_m": 10400.0,
+      "end_chainage_m": 10600.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 297.0,
+      "elev_mid_m": 300.0,
+      "elev_end_m": 297.0,
+      "midpoint": [
+        10.488887,
+        76.974176
+      ],
+      "utm_coords": [
+        [
+          716165.9,
+          1160171.74
+        ],
+        [
+          715973.61,
+          1160116.76
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.975056,
+          10.48913
+        ],
+        [
+          76.973296,
+          10.488644
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-054",
+      "segment_index": 54,
+      "start_chainage_m": 10600.0,
+      "end_chainage_m": 10800.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 297.0,
+      "elev_mid_m": 299.0,
+      "elev_end_m": 306.0,
+      "midpoint": [
+        10.488401,
+        76.972416
+      ],
+      "utm_coords": [
+        [
+          715973.61,
+          1160116.76
+        ],
+        [
+          715781.31,
+          1160061.79
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.973296,
+          10.488644
+        ],
+        [
+          76.971537,
+          10.488158
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-055",
+      "segment_index": 55,
+      "start_chainage_m": 10800.0,
+      "end_chainage_m": 11000.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 306.0,
+      "elev_mid_m": 300.0,
+      "elev_end_m": 298.0,
+      "midpoint": [
+        10.487915,
+        76.970657
+      ],
+      "utm_coords": [
+        [
+          715781.31,
+          1160061.79
+        ],
+        [
+          715589.02,
+          1160006.81
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.971537,
+          10.488158
+        ],
+        [
+          76.969777,
+          10.487672
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-056",
+      "segment_index": 56,
+      "start_chainage_m": 11000.0,
+      "end_chainage_m": 11200.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 298.0,
+      "elev_mid_m": 301.0,
+      "elev_end_m": 297.0,
+      "midpoint": [
+        10.487346,
+        76.968939
+      ],
+      "utm_coords": [
+        [
+          715589.02,
+          1160006.81
+        ],
+        [
+          715564.06,
+          1159999.68
+        ],
+        [
+          715520.51,
+          1159987.37
+        ],
+        [
+          715417.22,
+          1159910.44
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.969777,
+          10.487672
+        ],
+        [
+          76.969549,
+          10.487609
+        ],
+        [
+          76.969151,
+          10.4875
+        ],
+        [
+          76.968203,
+          10.486811
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-057",
+      "segment_index": 57,
+      "start_chainage_m": 11200.0,
+      "end_chainage_m": 11400.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 297.0,
+      "elev_mid_m": 295.0,
+      "elev_end_m": 296.0,
+      "midpoint": [
+        10.486276,
+        76.967467
+      ],
+      "utm_coords": [
+        [
+          715417.22,
+          1159910.44
+        ],
+        [
+          715274.69,
+          1159804.29
+        ],
+        [
+          715256.81,
+          1159790.99
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.968203,
+          10.486811
+        ],
+        [
+          76.966895,
+          10.48586
+        ],
+        [
+          76.966731,
+          10.48574
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-058",
+      "segment_index": 58,
+      "start_chainage_m": 11400.0,
+      "end_chainage_m": 11600.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 296.0,
+      "elev_mid_m": 296.0,
+      "elev_end_m": 292.0,
+      "midpoint": [
+        10.485231,
+        76.965977
+      ],
+      "utm_coords": [
+        [
+          715256.81,
+          1159790.99
+        ],
+        [
+          715252.78,
+          1159787.98
+        ],
+        [
+          715245.09,
+          1159782.4
+        ],
+        [
+          715157.55,
+          1159722.4
+        ],
+        [
+          715094.01,
+          1159674.89
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.966731,
+          10.48574
+        ],
+        [
+          76.966694,
+          10.485713
+        ],
+        [
+          76.966623,
+          10.485663
+        ],
+        [
+          76.965821,
+          10.485126
+        ],
+        [
+          76.965237,
+          10.4847
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-059",
+      "segment_index": 59,
+      "start_chainage_m": 11600.0,
+      "end_chainage_m": 11800.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 292.0,
+      "elev_mid_m": 284.0,
+      "elev_end_m": 274.0,
+      "midpoint": [
+        10.48413,
+        76.964529
+      ],
+      "utm_coords": [
+        [
+          715094.01,
+          1159674.89
+        ],
+        [
+          715089.06,
+          1159671.19
+        ],
+        [
+          715016.59,
+          1159611.21
+        ],
+        [
+          714997.99,
+          1159595.83
+        ],
+        [
+          714936.76,
+          1159551.46
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.965237,
+          10.4847
+        ],
+        [
+          76.965192,
+          10.484667
+        ],
+        [
+          76.964527,
+          10.484129
+        ],
+        [
+          76.964356,
+          10.483991
+        ],
+        [
+          76.963794,
+          10.483593
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-060",
+      "segment_index": 60,
+      "start_chainage_m": 11800.0,
+      "end_chainage_m": 12000.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 274.0,
+      "elev_mid_m": 293.0,
+      "elev_end_m": 292.0,
+      "midpoint": [
+        10.483058,
+        76.963059
+      ],
+      "utm_coords": [
+        [
+          714936.76,
+          1159551.46
+        ],
+        [
+          714926.12,
+          1159543.75
+        ],
+        [
+          714892.44,
+          1159520.24
+        ],
+        [
+          714778.39,
+          1159429.43
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.963794,
+          10.483593
+        ],
+        [
+          76.963697,
+          10.483524
+        ],
+        [
+          76.963388,
+          10.483313
+        ],
+        [
+          76.962341,
+          10.482499
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-061",
+      "segment_index": 61,
+      "start_chainage_m": 12000.0,
+      "end_chainage_m": 12200.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 292.0,
+      "elev_mid_m": 300.0,
+      "elev_end_m": 301.0,
+      "midpoint": [
+        10.481941,
+        76.961623
+      ],
+      "utm_coords": [
+        [
+          714778.39,
+          1159429.43
+        ],
+        [
+          714651.59,
+          1159328.47
+        ],
+        [
+          714621.31,
+          1159305.66
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.962341,
+          10.482499
+        ],
+        [
+          76.961177,
+          10.481594
+        ],
+        [
+          76.960899,
+          10.481389
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-062",
+      "segment_index": 62,
+      "start_chainage_m": 12200.0,
+      "end_chainage_m": 12400.0,
+      "length_m": 200.0,
+      "road_name": "Pollachi - Valparai Road",
+      "highway": "primary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 301.0,
+      "elev_mid_m": 307.0,
+      "elev_end_m": 304.0,
+      "midpoint": [
+        10.480856,
+        76.960162
+      ],
+      "utm_coords": [
+        [
+          714621.31,
+          1159305.66
+        ],
+        [
+          714607.71,
+          1159295.42
+        ],
+        [
+          714595.71,
+          1159286.37
+        ],
+        [
+          714479.0,
+          1159200.59
+        ],
+        [
+          714470.42,
+          1159219.31
+        ],
+        [
+          714469.69,
+          1159221.72
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.960899,
+          10.481389
+        ],
+        [
+          76.960775,
+          10.481297
+        ],
+        [
+          76.960664,
+          10.481216
+        ],
+        [
+          76.959594,
+          10.480448
+        ],
+        [
+          76.959516,
+          10.480617
+        ],
+        [
+          76.95951,
+          10.480639
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-063",
+      "segment_index": 63,
+      "start_chainage_m": 12400.0,
+      "end_chainage_m": 12600.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 304.0,
+      "elev_mid_m": 307.0,
+      "elev_end_m": 307.0,
+      "midpoint": [
+        10.481242,
+        76.958903
+      ],
+      "utm_coords": [
+        [
+          714469.69,
+          1159221.72
+        ],
+        [
+          714465.84,
+          1159234.41
+        ],
+        [
+          714447.95,
+          1159263.03
+        ],
+        [
+          714428.68,
+          1159280.54
+        ],
+        [
+          714381.63,
+          1159294.01
+        ],
+        [
+          714309.03,
+          1159300.14
+        ],
+        [
+          714303.89,
+          1159299.87
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.95951,
+          10.480639
+        ],
+        [
+          76.959475,
+          10.480754
+        ],
+        [
+          76.959314,
+          10.481014
+        ],
+        [
+          76.959139,
+          10.481173
+        ],
+        [
+          76.95871,
+          10.481297
+        ],
+        [
+          76.958047,
+          10.481357
+        ],
+        [
+          76.958,
+          10.481355
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-064",
+      "segment_index": 64,
+      "start_chainage_m": 12600.0,
+      "end_chainage_m": 12800.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 307.0,
+      "elev_mid_m": 306.0,
+      "elev_end_m": 306.0,
+      "midpoint": [
+        10.48132,
+        76.957088
+      ],
+      "utm_coords": [
+        [
+          714303.89,
+          1159299.87
+        ],
+        [
+          714252.46,
+          1159297.1
+        ],
+        [
+          714130.25,
+          1159292.75
+        ],
+        [
+          714104.09,
+          1159291.1
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.958,
+          10.481355
+        ],
+        [
+          76.95753,
+          10.481333
+        ],
+        [
+          76.956414,
+          10.4813
+        ],
+        [
+          76.956175,
+          10.481287
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-065",
+      "segment_index": 65,
+      "start_chainage_m": 12800.0,
+      "end_chainage_m": 13000.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 306.0,
+      "elev_mid_m": 307.0,
+      "elev_end_m": 307.0,
+      "midpoint": [
+        10.481235,
+        76.955263
+      ],
+      "utm_coords": [
+        [
+          714104.09,
+          1159291.1
+        ],
+        [
+          713982.79,
+          1159283.46
+        ],
+        [
+          713904.45,
+          1159279.25
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.956175,
+          10.481287
+        ],
+        [
+          76.955067,
+          10.481224
+        ],
+        [
+          76.954351,
+          10.481191
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-066",
+      "segment_index": 66,
+      "start_chainage_m": 13000.0,
+      "end_chainage_m": 13200.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 307.0,
+      "elev_mid_m": 305.0,
+      "elev_end_m": 305.0,
+      "midpoint": [
+        10.481186,
+        76.953439
+      ],
+      "utm_coords": [
+        [
+          713904.45,
+          1159279.25
+        ],
+        [
+          713838.03,
+          1159275.68
+        ],
+        [
+          713804.0,
+          1159278.16
+        ],
+        [
+          713787.66,
+          1159291.22
+        ],
+        [
+          713753.11,
+          1159361.65
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.954351,
+          10.481191
+        ],
+        [
+          76.953744,
+          10.481162
+        ],
+        [
+          76.953433,
+          10.481187
+        ],
+        [
+          76.953285,
+          10.481305
+        ],
+        [
+          76.952973,
+          10.481944
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-067",
+      "segment_index": 67,
+      "start_chainage_m": 13200.0,
+      "end_chainage_m": 13400.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 305.0,
+      "elev_mid_m": 308.0,
+      "elev_end_m": 306.0,
+      "midpoint": [
+        10.48276,
+        76.95258
+      ],
+      "utm_coords": [
+        [
+          713753.11,
+          1159361.65
+        ],
+        [
+          713744.36,
+          1159379.49
+        ],
+        [
+          713680.93,
+          1159510.7
+        ],
+        [
+          713666.23,
+          1159541.79
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.952973,
+          10.481944
+        ],
+        [
+          76.952894,
+          10.482106
+        ],
+        [
+          76.952323,
+          10.483295
+        ],
+        [
+          76.95219,
+          10.483577
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-068",
+      "segment_index": 68,
+      "start_chainage_m": 13400.0,
+      "end_chainage_m": 13600.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 306.0,
+      "elev_mid_m": 302.0,
+      "elev_end_m": 298.0,
+      "midpoint": [
+        10.484477,
+        76.952172
+      ],
+      "utm_coords": [
+        [
+          713666.23,
+          1159541.79
+        ],
+        [
+          713665.98,
+          1159542.31
+        ],
+        [
+          713661.62,
+          1159566.52
+        ],
+        [
+          713664.06,
+          1159658.36
+        ],
+        [
+          713670.54,
+          1159682.03
+        ],
+        [
+          713709.85,
+          1159725.24
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.95219,
+          10.483577
+        ],
+        [
+          76.952188,
+          10.483582
+        ],
+        [
+          76.952149,
+          10.483801
+        ],
+        [
+          76.952177,
+          10.484631
+        ],
+        [
+          76.952237,
+          10.484845
+        ],
+        [
+          76.952599,
+          10.485233
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-069",
+      "segment_index": 69,
+      "start_chainage_m": 13600.0,
+      "end_chainage_m": 13800.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 298.0,
+      "elev_mid_m": 304.0,
+      "elev_end_m": 308.0,
+      "midpoint": [
+        10.485997,
+        76.953063
+      ],
+      "utm_coords": [
+        [
+          713709.85,
+          1159725.24
+        ],
+        [
+          713722.26,
+          1159738.88
+        ],
+        [
+          713743.76,
+          1159768.02
+        ],
+        [
+          713755.06,
+          1159790.53
+        ],
+        [
+          713785.1,
+          1159906.87
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.952599,
+          10.485233
+        ],
+        [
+          76.952713,
+          10.485356
+        ],
+        [
+          76.952911,
+          10.485618
+        ],
+        [
+          76.953016,
+          10.485821
+        ],
+        [
+          76.953297,
+          10.486871
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-070",
+      "segment_index": 70,
+      "start_chainage_m": 13800.0,
+      "end_chainage_m": 14000.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 308.0,
+      "elev_mid_m": 303.0,
+      "elev_end_m": 300.0,
+      "midpoint": [
+        10.487746,
+        76.953482
+      ],
+      "utm_coords": [
+        [
+          713785.1,
+          1159906.87
+        ],
+        [
+          713791.81,
+          1159932.83
+        ],
+        [
+          713803.5,
+          1159963.52
+        ],
+        [
+          713806.41,
+          1160051.57
+        ],
+        [
+          713826.29,
+          1160099.89
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.953297,
+          10.486871
+        ],
+        [
+          76.953359,
+          10.487105
+        ],
+        [
+          76.953468,
+          10.487382
+        ],
+        [
+          76.953499,
+          10.488177
+        ],
+        [
+          76.953684,
+          10.488613
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-071",
+      "segment_index": 71,
+      "start_chainage_m": 14000.0,
+      "end_chainage_m": 14200.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 300.0,
+      "elev_mid_m": 300.0,
+      "elev_end_m": 300.0,
+      "midpoint": [
+        10.489441,
+        76.954049
+      ],
+      "utm_coords": [
+        [
+          713826.29,
+          1160099.89
+        ],
+        [
+          713843.61,
+          1160142.02
+        ],
+        [
+          713906.35,
+          1160283.15
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.953684,
+          10.488613
+        ],
+        [
+          76.953844,
+          10.488993
+        ],
+        [
+          76.954425,
+          10.490265
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-072",
+      "segment_index": 72,
+      "start_chainage_m": 14200.0,
+      "end_chainage_m": 14400.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 300.0,
+      "elev_mid_m": 305.0,
+      "elev_end_m": 302.0,
+      "midpoint": [
+        10.491114,
+        76.954719
+      ],
+      "utm_coords": [
+        [
+          713906.35,
+          1160283.15
+        ],
+        [
+          713930.99,
+          1160338.57
+        ],
+        [
+          713949.7,
+          1160442.66
+        ],
+        [
+          713946.55,
+          1160476.1
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.954425,
+          10.490265
+        ],
+        [
+          76.954653,
+          10.490764
+        ],
+        [
+          76.95483,
+          10.491704
+        ],
+        [
+          76.954803,
+          10.492007
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-073",
+      "segment_index": 73,
+      "start_chainage_m": 14400.0,
+      "end_chainage_m": 14600.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 302.0,
+      "elev_mid_m": 300.0,
+      "elev_end_m": 299.0,
+      "midpoint": [
+        10.492724,
+        76.954346
+      ],
+      "utm_coords": [
+        [
+          713946.55,
+          1160476.1
+        ],
+        [
+          713944.85,
+          1160494.15
+        ],
+        [
+          713932.28,
+          1160529.24
+        ],
+        [
+          713895.9,
+          1160555.19
+        ],
+        [
+          713813.56,
+          1160611.78
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.954803,
+          10.492007
+        ],
+        [
+          76.954789,
+          10.49217
+        ],
+        [
+          76.954676,
+          10.492488
+        ],
+        [
+          76.954345,
+          10.492724
+        ],
+        [
+          76.953596,
+          10.493241
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-074",
+      "segment_index": 74,
+      "start_chainage_m": 14600.0,
+      "end_chainage_m": 14800.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 299.0,
+      "elev_mid_m": 304.0,
+      "elev_end_m": 309.0,
+      "midpoint": [
+        10.493763,
+        76.952852
+      ],
+      "utm_coords": [
+        [
+          713813.56,
+          1160611.78
+        ],
+        [
+          713735.53,
+          1160665.41
+        ],
+        [
+          713659.9,
+          1160738.7
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.953596,
+          10.493241
+        ],
+        [
+          76.952887,
+          10.49373
+        ],
+        [
+          76.9522,
+          10.494396
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-075",
+      "segment_index": 75,
+      "start_chainage_m": 14800.0,
+      "end_chainage_m": 15000.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 309.0,
+      "elev_mid_m": 301.0,
+      "elev_end_m": 301.0,
+      "midpoint": [
+        10.495061,
+        76.951581
+      ],
+      "utm_coords": [
+        [
+          713659.9,
+          1160738.7
+        ],
+        [
+          713657.41,
+          1160741.11
+        ],
+        [
+          713544.17,
+          1160862.82
+        ],
+        [
+          713521.71,
+          1160883.15
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.9522,
+          10.494396
+        ],
+        [
+          76.952178,
+          10.494418
+        ],
+        [
+          76.95115,
+          10.495525
+        ],
+        [
+          76.950946,
+          10.49571
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-076",
+      "segment_index": 76,
+      "start_chainage_m": 15000.0,
+      "end_chainage_m": 15200.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 301.0,
+      "elev_mid_m": 305.0,
+      "elev_end_m": 298.0,
+      "midpoint": [
+        10.496097,
+        76.95014
+      ],
+      "utm_coords": [
+        [
+          713521.71,
+          1160883.15
+        ],
+        [
+          713499.27,
+          1160903.46
+        ],
+        [
+          713470.94,
+          1160914.33
+        ],
+        [
+          713337.24,
+          1160953.75
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.950946,
+          10.49571
+        ],
+        [
+          76.950742,
+          10.495895
+        ],
+        [
+          76.950484,
+          10.495995
+        ],
+        [
+          76.949265,
+          10.496358
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-077",
+      "segment_index": 77,
+      "start_chainage_m": 15200.0,
+      "end_chainage_m": 15400.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 298.0,
+      "elev_mid_m": 305.0,
+      "elev_end_m": 301.0,
+      "midpoint": [
+        10.496732,
+        76.948456
+      ],
+      "utm_coords": [
+        [
+          713337.24,
+          1160953.75
+        ],
+        [
+          713271.46,
+          1160973.15
+        ],
+        [
+          713175.02,
+          1161062.42
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.949265,
+          10.496358
+        ],
+        [
+          76.948666,
+          10.496538
+        ],
+        [
+          76.94779,
+          10.49735
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-078",
+      "segment_index": 78,
+      "start_chainage_m": 15400.0,
+      "end_chainage_m": 15600.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 301.0,
+      "elev_mid_m": 296.0,
+      "elev_end_m": 301.0,
+      "midpoint": [
+        10.497729,
+        76.946971
+      ],
+      "utm_coords": [
+        [
+          713175.02,
+          1161062.42
+        ],
+        [
+          713162.18,
+          1161074.3
+        ],
+        [
+          713022.08,
+          1161127.97
+        ],
+        [
+          713012.61,
+          1161157.09
+        ],
+        [
+          713012.68,
+          1161158.95
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.94779,
+          10.49735
+        ],
+        [
+          76.947673,
+          10.497458
+        ],
+        [
+          76.946397,
+          10.497951
+        ],
+        [
+          76.946312,
+          10.498215
+        ],
+        [
+          76.946313,
+          10.498231
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-079",
+      "segment_index": 79,
+      "start_chainage_m": 15600.0,
+      "end_chainage_m": 15800.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 301.0,
+      "elev_mid_m": 300.0,
+      "elev_end_m": 299.0,
+      "midpoint": [
+        10.499129,
+        76.946412
+      ],
+      "utm_coords": [
+        [
+          713012.68,
+          1161158.95
+        ],
+        [
+          713014.28,
+          1161201.35
+        ],
+        [
+          713026.98,
+          1161285.07
+        ],
+        [
+          713018.46,
+          1161316.62
+        ],
+        [
+          712989.03,
+          1161327.14
+        ],
+        [
+          712980.1,
+          1161326.43
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.946313,
+          10.498231
+        ],
+        [
+          76.94633,
+          10.498615
+        ],
+        [
+          76.94645,
+          10.499371
+        ],
+        [
+          76.946374,
+          10.499656
+        ],
+        [
+          76.946106,
+          10.499753
+        ],
+        [
+          76.946025,
+          10.499747
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-080",
+      "segment_index": 80,
+      "start_chainage_m": 15800.0,
+      "end_chainage_m": 16000.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 299.0,
+      "elev_mid_m": 299.0,
+      "elev_end_m": 301.0,
+      "midpoint": [
+        10.499509,
+        76.945152
+      ],
+      "utm_coords": [
+        [
+          712980.1,
+          1161326.43
+        ],
+        [
+          712948.93,
+          1161323.97
+        ],
+        [
+          712887.89,
+          1161300.75
+        ],
+        [
+          712850.77,
+          1161286.41
+        ],
+        [
+          712827.27,
+          1161286.75
+        ],
+        [
+          712790.18,
+          1161271.43
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.946025,
+          10.499747
+        ],
+        [
+          76.94574,
+          10.499727
+        ],
+        [
+          76.945181,
+          10.49952
+        ],
+        [
+          76.944841,
+          10.499393
+        ],
+        [
+          76.944626,
+          10.499397
+        ],
+        [
+          76.944287,
+          10.499261
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-081",
+      "segment_index": 81,
+      "start_chainage_m": 16000.0,
+      "end_chainage_m": 16200.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 301.0,
+      "elev_mid_m": 298.0,
+      "elev_end_m": 300.0,
+      "midpoint": [
+        10.498912,
+        76.943444
+      ],
+      "utm_coords": [
+        [
+          712790.18,
+          1161271.43
+        ],
+        [
+          712709.28,
+          1161238.03
+        ],
+        [
+          712615.1,
+          1161189.69
+        ],
+        [
+          712613.21,
+          1161184.27
+        ],
+        [
+          712613.42,
+          1161183.42
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.944287,
+          10.499261
+        ],
+        [
+          76.943546,
+          10.498963
+        ],
+        [
+          76.942683,
+          10.498531
+        ],
+        [
+          76.942666,
+          10.498483
+        ],
+        [
+          76.942667,
+          10.498475
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-082",
+      "segment_index": 82,
+      "start_chainage_m": 16200.0,
+      "end_chainage_m": 16400.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 300.0,
+      "elev_mid_m": 298.0,
+      "elev_end_m": 301.0,
+      "midpoint": [
+        10.498721,
+        76.943398
+      ],
+      "utm_coords": [
+        [
+          712613.42,
+          1161183.42
+        ],
+        [
+          712616.51,
+          1161170.59
+        ],
+        [
+          712625.94,
+          1161175.68
+        ],
+        [
+          712703.21,
+          1161216.41
+        ],
+        [
+          712784.95,
+          1161250.96
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.942667,
+          10.498475
+        ],
+        [
+          76.942695,
+          10.498359
+        ],
+        [
+          76.942781,
+          10.498404
+        ],
+        [
+          76.943489,
+          10.498768
+        ],
+        [
+          76.944238,
+          10.499076
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-083",
+      "segment_index": 83,
+      "start_chainage_m": 16400.0,
+      "end_chainage_m": 16600.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 301.0,
+      "elev_mid_m": 299.0,
+      "elev_end_m": 299.0,
+      "midpoint": [
+        10.499381,
+        76.945097
+      ],
+      "utm_coords": [
+        [
+          712784.95,
+          1161250.96
+        ],
+        [
+          712826.52,
+          1161268.53
+        ],
+        [
+          712899.02,
+          1161291.88
+        ],
+        [
+          712963.21,
+          1161304.07
+        ],
+        [
+          712976.52,
+          1161302.88
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.944238,
+          10.499076
+        ],
+        [
+          76.944619,
+          10.499232
+        ],
+        [
+          76.945282,
+          10.499439
+        ],
+        [
+          76.945869,
+          10.499546
+        ],
+        [
+          76.945991,
+          10.499534
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-084",
+      "segment_index": 84,
+      "start_chainage_m": 16600.0,
+      "end_chainage_m": 16800.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 299.0,
+      "elev_mid_m": 300.0,
+      "elev_end_m": 301.0,
+      "midpoint": [
+        10.498835,
+        76.946252
+      ],
+      "utm_coords": [
+        [
+          712976.52,
+          1161302.88
+        ],
+        [
+          712999.54,
+          1161300.83
+        ],
+        [
+          713005.18,
+          1161292.53
+        ],
+        [
+          713005.28,
+          1161275.87
+        ],
+        [
+          713005.47,
+          1161245.34
+        ],
+        [
+          713005.81,
+          1161191.22
+        ],
+        [
+          713004.73,
+          1161140.56
+        ],
+        [
+          713008.92,
+          1161126.29
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.945991,
+          10.499534
+        ],
+        [
+          76.946201,
+          10.499515
+        ],
+        [
+          76.946252,
+          10.499439
+        ],
+        [
+          76.946252,
+          10.499289
+        ],
+        [
+          76.946252,
+          10.499013
+        ],
+        [
+          76.946252,
+          10.498523
+        ],
+        [
+          76.946239,
+          10.498066
+        ],
+        [
+          76.946276,
+          10.497936
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-085",
+      "segment_index": 85,
+      "start_chainage_m": 16800.0,
+      "end_chainage_m": 17000.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 301.0,
+      "elev_mid_m": 296.0,
+      "elev_end_m": 301.0,
+      "midpoint": [
+        10.497556,
+        76.947104
+      ],
+      "utm_coords": [
+        [
+          713008.92,
+          1161126.29
+        ],
+        [
+          713009.0,
+          1161126.01
+        ],
+        [
+          713062.95,
+          1161100.67
+        ],
+        [
+          713140.69,
+          1161067.14
+        ],
+        [
+          713167.32,
+          1161051.34
+        ],
+        [
+          713184.45,
+          1161033.86
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.946276,
+          10.497936
+        ],
+        [
+          76.946277,
+          10.497934
+        ],
+        [
+          76.946769,
+          10.497702
+        ],
+        [
+          76.947477,
+          10.497394
+        ],
+        [
+          76.947719,
+          10.49725
+        ],
+        [
+          76.947874,
+          10.497091
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-086",
+      "segment_index": 86,
+      "start_chainage_m": 17000.0,
+      "end_chainage_m": 17200.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 301.0,
+      "elev_mid_m": 303.0,
+      "elev_end_m": 298.0,
+      "midpoint": [
+        10.496447,
+        76.948506
+      ],
+      "utm_coords": [
+        [
+          713184.45,
+          1161033.86
+        ],
+        [
+          713219.34,
+          1160998.24
+        ],
+        [
+          713248.18,
+          1160965.11
+        ],
+        [
+          713295.78,
+          1160948.74
+        ],
+        [
+          713349.54,
+          1160933.48
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.947874,
+          10.497091
+        ],
+        [
+          76.948191,
+          10.496767
+        ],
+        [
+          76.948453,
+          10.496466
+        ],
+        [
+          76.948886,
+          10.496315
+        ],
+        [
+          76.949377,
+          10.496175
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-087",
+      "segment_index": 87,
+      "start_chainage_m": 17200.0,
+      "end_chainage_m": 17400.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 298.0,
+      "elev_mid_m": 305.0,
+      "elev_end_m": 301.0,
+      "midpoint": [
+        10.495938,
+        76.950258
+      ],
+      "utm_coords": [
+        [
+          713349.54,
+          1160933.48
+        ],
+        [
+          713398.64,
+          1160919.54
+        ],
+        [
+          713448.3,
+          1160907.36
+        ],
+        [
+          713487.52,
+          1160890.94
+        ],
+        [
+          713518.4,
+          1160867.55
+        ],
+        [
+          713530.38,
+          1160856.1
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.949377,
+          10.496175
+        ],
+        [
+          76.949824,
+          10.496046
+        ],
+        [
+          76.950277,
+          10.495933
+        ],
+        [
+          76.950634,
+          10.495782
+        ],
+        [
+          76.950915,
+          10.495569
+        ],
+        [
+          76.951024,
+          10.495465
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-088",
+      "segment_index": 88,
+      "start_chainage_m": 17400.0,
+      "end_chainage_m": 17600.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 301.0,
+      "elev_mid_m": 309.0,
+      "elev_end_m": 306.0,
+      "midpoint": [
+        10.494834,
+        76.951678
+      ],
+      "utm_coords": [
+        [
+          713530.38,
+          1160856.1
+        ],
+        [
+          713599.91,
+          1160789.64
+        ],
+        [
+          713669.21,
+          1160712.34
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.951024,
+          10.495465
+        ],
+        [
+          76.951655,
+          10.49486
+        ],
+        [
+          76.952284,
+          10.494158
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-089",
+      "segment_index": 89,
+      "start_chainage_m": 17600.0,
+      "end_chainage_m": 17800.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 306.0,
+      "elev_mid_m": 304.0,
+      "elev_end_m": 299.0,
+      "midpoint": [
+        10.493554,
+        76.952957
+      ],
+      "utm_coords": [
+        [
+          713669.21,
+          1160712.34
+        ],
+        [
+          713682.2,
+          1160697.85
+        ],
+        [
+          713722.22,
+          1160659.4
+        ],
+        [
+          713827.91,
+          1160592.59
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.952284,
+          10.494158
+        ],
+        [
+          76.952401,
+          10.494026
+        ],
+        [
+          76.952765,
+          10.493676
+        ],
+        [
+          76.953726,
+          10.493066
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-090",
+      "segment_index": 90,
+      "start_chainage_m": 17800.0,
+      "end_chainage_m": 18000.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 299.0,
+      "elev_mid_m": 300.0,
+      "elev_end_m": 302.0,
+      "midpoint": [
+        10.492569,
+        76.954488
+      ],
+      "utm_coords": [
+        [
+          713827.91,
+          1160592.59
+        ],
+        [
+          713890.02,
+          1160553.33
+        ],
+        [
+          713899.34,
+          1160546.79
+        ],
+        [
+          713911.76,
+          1160538.0
+        ],
+        [
+          713920.71,
+          1160528.49
+        ],
+        [
+          713926.27,
+          1160520.29
+        ],
+        [
+          713930.52,
+          1160505.96
+        ],
+        [
+          713932.68,
+          1160501.14
+        ],
+        [
+          713933.97,
+          1160497.2
+        ],
+        [
+          713936.99,
+          1160479.2
+        ],
+        [
+          713934.32,
+          1160444.98
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.953726,
+          10.493066
+        ],
+        [
+          76.954291,
+          10.492708
+        ],
+        [
+          76.954376,
+          10.492648
+        ],
+        [
+          76.954489,
+          10.492568
+        ],
+        [
+          76.95457,
+          10.492482
+        ],
+        [
+          76.954621,
+          10.492407
+        ],
+        [
+          76.954659,
+          10.492278
+        ],
+        [
+          76.954678,
+          10.492234
+        ],
+        [
+          76.95469,
+          10.492198
+        ],
+        [
+          76.954716,
+          10.492035
+        ],
+        [
+          76.95469,
+          10.491726
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-091",
+      "segment_index": 91,
+      "start_chainage_m": 18000.0,
+      "end_chainage_m": 18200.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 302.0,
+      "elev_mid_m": 300.0,
+      "elev_end_m": 300.0,
+      "midpoint": [
+        10.490829,
+        76.954594
+      ],
+      "utm_coords": [
+        [
+          713934.32,
+          1160444.98
+        ],
+        [
+          713928.11,
+          1160365.66
+        ],
+        [
+          713926.56,
+          1160353.42
+        ],
+        [
+          713924.5,
+          1160345.84
+        ],
+        [
+          713883.42,
+          1160254.39
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.95469,
+          10.491726
+        ],
+        [
+          76.954629,
+          10.491009
+        ],
+        [
+          76.954614,
+          10.490899
+        ],
+        [
+          76.954594,
+          10.490831
+        ],
+        [
+          76.954214,
+          10.490006
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-092",
+      "segment_index": 92,
+      "start_chainage_m": 18200.0,
+      "end_chainage_m": 18400.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 300.0,
+      "elev_mid_m": 300.0,
+      "elev_end_m": 300.0,
+      "midpoint": [
+        10.489184,
+        76.953835
+      ],
+      "utm_coords": [
+        [
+          713883.42,
+          1160254.39
+        ],
+        [
+          713801.48,
+          1160071.95
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.954214,
+          10.490006
+        ],
+        [
+          76.953455,
+          10.488362
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-093",
+      "segment_index": 93,
+      "start_chainage_m": 18400.0,
+      "end_chainage_m": 18600.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 300.0,
+      "elev_mid_m": 303.0,
+      "elev_end_m": 304.0,
+      "midpoint": [
+        10.487502,
+        76.95334
+      ],
+      "utm_coords": [
+        [
+          713801.48,
+          1160071.95
+        ],
+        [
+          713788.54,
+          1160043.15
+        ],
+        [
+          713785.02,
+          1160034.99
+        ],
+        [
+          713783.13,
+          1160028.15
+        ],
+        [
+          713783.87,
+          1160017.69
+        ],
+        [
+          713790.67,
+          1159993.04
+        ],
+        [
+          713790.61,
+          1159982.35
+        ],
+        [
+          713787.28,
+          1159967.08
+        ],
+        [
+          713779.74,
+          1159941.51
+        ],
+        [
+          713778.46,
+          1159935.53
+        ],
+        [
+          713772.79,
+          1159907.51
+        ],
+        [
+          713768.68,
+          1159879.1
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.953455,
+          10.488362
+        ],
+        [
+          76.953336,
+          10.488102
+        ],
+        [
+          76.953303,
+          10.488029
+        ],
+        [
+          76.953285,
+          10.487967
+        ],
+        [
+          76.953292,
+          10.487872
+        ],
+        [
+          76.953352,
+          10.487649
+        ],
+        [
+          76.953351,
+          10.487552
+        ],
+        [
+          76.95332,
+          10.487415
+        ],
+        [
+          76.953249,
+          10.487184
+        ],
+        [
+          76.953237,
+          10.48713
+        ],
+        [
+          76.953184,
+          10.486877
+        ],
+        [
+          76.953145,
+          10.48662
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-094",
+      "segment_index": 94,
+      "start_chainage_m": 18600.0,
+      "end_chainage_m": 18800.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 304.0,
+      "elev_mid_m": 298.0,
+      "elev_end_m": 299.0,
+      "midpoint": [
+        10.485751,
+        76.952909
+      ],
+      "utm_coords": [
+        [
+          713768.68,
+          1159879.1
+        ],
+        [
+          713767.92,
+          1159873.83
+        ],
+        [
+          713766.0,
+          1159861.33
+        ],
+        [
+          713762.16,
+          1159839.43
+        ],
+        [
+          713757.68,
+          1159822.37
+        ],
+        [
+          713747.1,
+          1159792.05
+        ],
+        [
+          713738.88,
+          1159771.18
+        ],
+        [
+          713723.62,
+          1159753.88
+        ],
+        [
+          713718.74,
+          1159747.6
+        ],
+        [
+          713680.04,
+          1159706.31
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.953145,
+          10.48662
+        ],
+        [
+          76.953138,
+          10.486573
+        ],
+        [
+          76.953119,
+          10.48646
+        ],
+        [
+          76.953083,
+          10.486262
+        ],
+        [
+          76.953041,
+          10.486108
+        ],
+        [
+          76.952943,
+          10.485835
+        ],
+        [
+          76.952867,
+          10.485647
+        ],
+        [
+          76.952726,
+          10.485491
+        ],
+        [
+          76.952681,
+          10.485435
+        ],
+        [
+          76.952326,
+          10.485064
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-095",
+      "segment_index": 95,
+      "start_chainage_m": 18800.0,
+      "end_chainage_m": 19000.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 299.0,
+      "elev_mid_m": 302.0,
+      "elev_end_m": 306.0,
+      "midpoint": [
+        10.48426,
+        76.952043
+      ],
+      "utm_coords": [
+        [
+          713680.04,
+          1159706.31
+        ],
+        [
+          713659.44,
+          1159684.35
+        ],
+        [
+          713652.53,
+          1159676.1
+        ],
+        [
+          713650.64,
+          1159668.68
+        ],
+        [
+          713648.57,
+          1159557.44
+        ],
+        [
+          713648.21,
+          1159549.79
+        ],
+        [
+          713649.13,
+          1159543.62
+        ],
+        [
+          713651.92,
+          1159539.69
+        ],
+        [
+          713661.43,
+          1159520.41
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.952326,
+          10.485064
+        ],
+        [
+          76.952136,
+          10.484866
+        ],
+        [
+          76.952073,
+          10.484792
+        ],
+        [
+          76.952055,
+          10.484725
+        ],
+        [
+          76.95203,
+          10.48372
+        ],
+        [
+          76.952026,
+          10.483651
+        ],
+        [
+          76.952034,
+          10.483595
+        ],
+        [
+          76.952059,
+          10.483559
+        ],
+        [
+          76.952145,
+          10.483384
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-096",
+      "segment_index": 96,
+      "start_chainage_m": 19000.0,
+      "end_chainage_m": 19200.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 306.0,
+      "elev_mid_m": 308.0,
+      "elev_end_m": 305.0,
+      "midpoint": [
+        10.482571,
+        76.952544
+      ],
+      "utm_coords": [
+        [
+          713661.43,
+          1159520.41
+        ],
+        [
+          713749.94,
+          1159341.06
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.952145,
+          10.483384
+        ],
+        [
+          76.952943,
+          10.481758
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-097",
+      "segment_index": 97,
+      "start_chainage_m": 19200.0,
+      "end_chainage_m": 19400.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 305.0,
+      "elev_mid_m": 305.0,
+      "elev_end_m": 307.0,
+      "midpoint": [
+        10.48106,
+        76.953454
+      ],
+      "utm_coords": [
+        [
+          713749.94,
+          1159341.06
+        ],
+        [
+          713776.39,
+          1159287.46
+        ],
+        [
+          713785.87,
+          1159273.2
+        ],
+        [
+          713799.21,
+          1159264.43
+        ],
+        [
+          713823.98,
+          1159263.62
+        ],
+        [
+          713906.31,
+          1159265.7
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.952943,
+          10.481758
+        ],
+        [
+          76.953182,
+          10.481272
+        ],
+        [
+          76.953268,
+          10.481143
+        ],
+        [
+          76.953389,
+          10.481063
+        ],
+        [
+          76.953615,
+          10.481054
+        ],
+        [
+          76.954367,
+          10.481068
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-098",
+      "segment_index": 98,
+      "start_chainage_m": 19400.0,
+      "end_chainage_m": 19600.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 307.0,
+      "elev_mid_m": 307.0,
+      "elev_end_m": 306.0,
+      "midpoint": [
+        10.481091,
+        76.95528
+      ],
+      "utm_coords": [
+        [
+          713906.31,
+          1159265.7
+        ],
+        [
+          713974.47,
+          1159267.42
+        ],
+        [
+          714106.15,
+          1159273.29
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.954367,
+          10.481068
+        ],
+        [
+          76.95499,
+          10.48108
+        ],
+        [
+          76.956193,
+          10.481126
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-099",
+      "segment_index": 99,
+      "start_chainage_m": 19600.0,
+      "end_chainage_m": 19800.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 306.0,
+      "elev_mid_m": 306.0,
+      "elev_end_m": 307.0,
+      "midpoint": [
+        10.48117,
+        76.957105
+      ],
+      "utm_coords": [
+        [
+          714106.15,
+          1159273.29
+        ],
+        [
+          714110.93,
+          1159273.5
+        ],
+        [
+          714249.03,
+          1159281.25
+        ],
+        [
+          714300.03,
+          1159286.54
+        ],
+        [
+          714305.66,
+          1159286.53
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.956193,
+          10.481126
+        ],
+        [
+          76.956236,
+          10.481127
+        ],
+        [
+          76.957498,
+          10.48119
+        ],
+        [
+          76.957964,
+          10.481234
+        ],
+        [
+          76.958015,
+          10.481234
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-100",
+      "segment_index": 100,
+      "start_chainage_m": 19800.0,
+      "end_chainage_m": 20000.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 307.0,
+      "elev_mid_m": 307.0,
+      "elev_end_m": 304.0,
+      "midpoint": [
+        10.481131,
+        76.958918
+      ],
+      "utm_coords": [
+        [
+          714305.66,
+          1159286.53
+        ],
+        [
+          714350.3,
+          1159286.41
+        ],
+        [
+          714383.86,
+          1159279.29
+        ],
+        [
+          714397.63,
+          1159277.77
+        ],
+        [
+          714420.67,
+          1159271.15
+        ],
+        [
+          714433.55,
+          1159256.43
+        ],
+        [
+          714464.81,
+          1159203.38
+        ],
+        [
+          714465.89,
+          1159201.6
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.958015,
+          10.481234
+        ],
+        [
+          76.958423,
+          10.481231
+        ],
+        [
+          76.958729,
+          10.481164
+        ],
+        [
+          76.958855,
+          10.48115
+        ],
+        [
+          76.959065,
+          10.481089
+        ],
+        [
+          76.959182,
+          10.480955
+        ],
+        [
+          76.959464,
+          10.480474
+        ],
+        [
+          76.959474,
+          10.480457
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-101",
+      "segment_index": 101,
+      "start_chainage_m": 20000.0,
+      "end_chainage_m": 20200.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 304.0,
+      "elev_mid_m": 302.0,
+      "elev_end_m": 312.0,
+      "midpoint": [
+        10.479668,
+        76.959919
+      ],
+      "utm_coords": [
+        [
+          714465.89,
+          1159201.6
+        ],
+        [
+          714473.15,
+          1159189.59
+        ],
+        [
+          714519.99,
+          1159105.9
+        ],
+        [
+          714559.05,
+          1159041.83
+        ],
+        [
+          714546.07,
+          1159034.27
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.959474,
+          10.480457
+        ],
+        [
+          76.95954,
+          10.480348
+        ],
+        [
+          76.959963,
+          10.479589
+        ],
+        [
+          76.960316,
+          10.479008
+        ],
+        [
+          76.960197,
+          10.47894
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-102",
+      "segment_index": 102,
+      "start_chainage_m": 20200.0,
+      "end_chainage_m": 20400.0,
+      "length_m": 200.0,
+      "road_name": "Aliyar Dam",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 312.0,
+      "elev_mid_m": 309.0,
+      "elev_end_m": 323.0,
+      "midpoint": [
+        10.47849,
+        76.959405
+      ],
+      "utm_coords": [
+        [
+          714546.07,
+          1159034.27
+        ],
+        [
+          714436.14,
+          1158970.23
+        ],
+        [
+          714443.94,
+          1158934.17
+        ],
+        [
+          714424.91,
+          1158903.75
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.960197,
+          10.47894
+        ],
+        [
+          76.959189,
+          10.478368
+        ],
+        [
+          76.959258,
+          10.478041
+        ],
+        [
+          76.959083,
+          10.477767
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-103",
+      "segment_index": 103,
+      "start_chainage_m": 20400.0,
+      "end_chainage_m": 20600.0,
+      "length_m": 200.0,
+      "road_name": "Aliyar Reservoir",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 323.0,
+      "elev_mid_m": 333.0,
+      "elev_end_m": 358.0,
+      "midpoint": [
+        10.477004,
+        76.958594
+      ],
+      "utm_coords": [
+        [
+          714424.91,
+          1158903.75
+        ],
+        [
+          714318.85,
+          1158734.19
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.959083,
+          10.477767
+        ],
+        [
+          76.958105,
+          10.476241
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-104",
+      "segment_index": 104,
+      "start_chainage_m": 20600.0,
+      "end_chainage_m": 20800.0,
+      "length_m": 200.0,
+      "road_name": "Aliyar Reservoir",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 358.0,
+      "elev_mid_m": 345.0,
+      "elev_end_m": 343.0,
+      "midpoint": [
+        10.475684,
+        76.957455
+      ],
+      "utm_coords": [
+        [
+          714318.85,
+          1158734.19
+        ],
+        [
+          714288.19,
+          1158685.17
+        ],
+        [
+          714152.96,
+          1158641.26
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.958105,
+          10.476241
+        ],
+        [
+          76.957822,
+          10.475799
+        ],
+        [
+          76.956584,
+          10.47541
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-105",
+      "segment_index": 105,
+      "start_chainage_m": 20800.0,
+      "end_chainage_m": 21000.0,
+      "length_m": 200.0,
+      "road_name": "Aliyar Reservoir",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 343.0,
+      "elev_mid_m": 329.0,
+      "elev_end_m": 315.0,
+      "midpoint": [
+        10.47534,
+        76.95569
+      ],
+      "utm_coords": [
+        [
+          714152.96,
+          1158641.26
+        ],
+        [
+          714114.44,
+          1158628.76
+        ],
+        [
+          713955.31,
+          1158639.75
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.956584,
+          10.47541
+        ],
+        [
+          76.956232,
+          10.475299
+        ],
+        [
+          76.954779,
+          10.475407
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-106",
+      "segment_index": 106,
+      "start_chainage_m": 21000.0,
+      "end_chainage_m": 21200.0,
+      "length_m": 200.0,
+      "road_name": "Aliyar Reservoir",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 315.0,
+      "elev_mid_m": 315.0,
+      "elev_end_m": 325.0,
+      "midpoint": [
+        10.474806,
+        76.954194
+      ],
+      "utm_coords": [
+        [
+          713955.31,
+          1158639.75
+        ],
+        [
+          713937.48,
+          1158640.98
+        ],
+        [
+          713853.17,
+          1158515.79
+        ],
+        [
+          713874.8,
+          1158493.32
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.954779,
+          10.475407
+        ],
+        [
+          76.954616,
+          10.47542
+        ],
+        [
+          76.953839,
+          10.474293
+        ],
+        [
+          76.954036,
+          10.474088
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-107",
+      "segment_index": 107,
+      "start_chainage_m": 21200.0,
+      "end_chainage_m": 21400.0,
+      "length_m": 200.0,
+      "road_name": "Aliyar Reservoir",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 325.0,
+      "elev_mid_m": 315.0,
+      "elev_end_m": 315.0,
+      "midpoint": [
+        10.473433,
+        76.954665
+      ],
+      "utm_coords": [
+        [
+          713874.8,
+          1158493.32
+        ],
+        [
+          714013.51,
+          1158349.24
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.954036,
+          10.474088
+        ],
+        [
+          76.955294,
+          10.472778
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-108",
+      "segment_index": 108,
+      "start_chainage_m": 21400.0,
+      "end_chainage_m": 21600.0,
+      "length_m": 200.0,
+      "road_name": "Aliyar Reservoir",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 315.0,
+      "elev_mid_m": 315.0,
+      "elev_end_m": 315.0,
+      "midpoint": [
+        10.472138,
+        76.955937
+      ],
+      "utm_coords": [
+        [
+          714013.51,
+          1158349.24
+        ],
+        [
+          714074.93,
+          1158285.43
+        ],
+        [
+          714166.31,
+          1158221.65
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.955294,
+          10.472778
+        ],
+        [
+          76.955851,
+          10.472198
+        ],
+        [
+          76.956682,
+          10.471616
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-109",
+      "segment_index": 109,
+      "start_chainage_m": 21600.0,
+      "end_chainage_m": 21800.0,
+      "length_m": 200.0,
+      "road_name": "Aliyar Reservoir",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 315.0,
+      "elev_mid_m": 315.0,
+      "elev_end_m": 315.0,
+      "midpoint": [
+        10.471095,
+        76.957428
+      ],
+      "utm_coords": [
+        [
+          714166.31,
+          1158221.65
+        ],
+        [
+          714330.31,
+          1158107.18
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.956682,
+          10.471616
+        ],
+        [
+          76.958174,
+          10.470573
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-110",
+      "segment_index": 110,
+      "start_chainage_m": 21800.0,
+      "end_chainage_m": 22000.0,
+      "length_m": 200.0,
+      "road_name": "Aliyar Reservoir",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 315.0,
+      "elev_mid_m": 321.0,
+      "elev_end_m": 315.0,
+      "midpoint": [
+        10.4699,
+        76.958773
+      ],
+      "utm_coords": [
+        [
+          714330.31,
+          1158107.18
+        ],
+        [
+          714349.87,
+          1158093.54
+        ],
+        [
+          714442.27,
+          1157973.68
+        ],
+        [
+          714467.01,
+          1157971.72
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.958174,
+          10.470573
+        ],
+        [
+          76.958352,
+          10.470448
+        ],
+        [
+          76.959189,
+          10.469359
+        ],
+        [
+          76.959414,
+          10.46934
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-111",
+      "segment_index": 111,
+      "start_chainage_m": 22000.0,
+      "end_chainage_m": 22200.0,
+      "length_m": 200.0,
+      "road_name": "Aliyar Reservoir",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 315.0,
+      "elev_mid_m": 315.0,
+      "elev_end_m": 315.0,
+      "midpoint": [
+        10.469264,
+        76.960324
+      ],
+      "utm_coords": [
+        [
+          714467.01,
+          1157971.72
+        ],
+        [
+          714651.84,
+          1157957.13
+        ],
+        [
+          714666.21,
+          1157954.59
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.959414,
+          10.46934
+        ],
+        [
+          76.961101,
+          10.469198
+        ],
+        [
+          76.961233,
+          10.469174
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-112",
+      "segment_index": 112,
+      "start_chainage_m": 22200.0,
+      "end_chainage_m": 22400.0,
+      "length_m": 200.0,
+      "road_name": "Aliyar Reservoir",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 315.0,
+      "elev_mid_m": 315.0,
+      "elev_end_m": 315.0,
+      "midpoint": [
+        10.469011,
+        76.962131
+      ],
+      "utm_coords": [
+        [
+          714666.21,
+          1157954.59
+        ],
+        [
+          714863.14,
+          1157919.68
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.961233,
+          10.469174
+        ],
+        [
+          76.963029,
+          10.468848
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-113",
+      "segment_index": 113,
+      "start_chainage_m": 22400.0,
+      "end_chainage_m": 22600.0,
+      "length_m": 200.0,
+      "road_name": "Aliyar Reservoir",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 315.0,
+      "elev_mid_m": 315.0,
+      "elev_end_m": 315.0,
+      "midpoint": [
+        10.468644,
+        76.963906
+      ],
+      "utm_coords": [
+        [
+          714863.14,
+          1157919.68
+        ],
+        [
+          714953.29,
+          1157903.7
+        ],
+        [
+          714980.84,
+          1157876.21
+        ],
+        [
+          715046.59,
+          1157898.81
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.963029,
+          10.468848
+        ],
+        [
+          76.963852,
+          10.468698
+        ],
+        [
+          76.964102,
+          10.468448
+        ],
+        [
+          76.964703,
+          10.468649
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-114",
+      "segment_index": 114,
+      "start_chainage_m": 22600.0,
+      "end_chainage_m": 22800.0,
+      "length_m": 200.0,
+      "road_name": "Aliyar Reservoir",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 315.0,
+      "elev_mid_m": 315.0,
+      "elev_end_m": 315.0,
+      "midpoint": [
+        10.468231,
+        76.965384
+      ],
+      "utm_coords": [
+        [
+          715046.59,
+          1157898.81
+        ],
+        [
+          715062.79,
+          1157904.38
+        ],
+        [
+          715117.88,
+          1157849.41
+        ],
+        [
+          715191.31,
+          1157924.52
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.964703,
+          10.468649
+        ],
+        [
+          76.964851,
+          10.468698
+        ],
+        [
+          76.965351,
+          10.468198
+        ],
+        [
+          76.966026,
+          10.468873
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-115",
+      "segment_index": 115,
+      "start_chainage_m": 22800.0,
+      "end_chainage_m": 23000.0,
+      "length_m": 200.0,
+      "road_name": "Aliyar Reservoir",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 315.0,
+      "elev_mid_m": 315.0,
+      "elev_end_m": 315.0,
+      "midpoint": [
+        10.469193,
+        76.966866
+      ],
+      "utm_coords": [
+        [
+          715191.31,
+          1157924.52
+        ],
+        [
+          715199.48,
+          1157932.89
+        ],
+        [
+          715281.43,
+          1157961.06
+        ],
+        [
+          715376.71,
+          1157925.64
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.966026,
+          10.468873
+        ],
+        [
+          76.966101,
+          10.468948
+        ],
+        [
+          76.966852,
+          10.469198
+        ],
+        [
+          76.96772,
+          10.468873
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-116",
+      "segment_index": 116,
+      "start_chainage_m": 23000.0,
+      "end_chainage_m": 23200.0,
+      "length_m": 200.0,
+      "road_name": "Aliyar Reservoir",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 315.0,
+      "elev_mid_m": 315.0,
+      "elev_end_m": 322.0,
+      "midpoint": [
+        10.468552,
+        76.968574
+      ],
+      "utm_coords": [
+        [
+          715376.71,
+          1157925.64
+        ],
+        [
+          715500.94,
+          1157879.45
+        ],
+        [
+          715513.73,
+          1157813.22
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.96772,
+          10.468873
+        ],
+        [
+          76.968851,
+          10.468448
+        ],
+        [
+          76.968965,
+          10.467849
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-117",
+      "segment_index": 117,
+      "start_chainage_m": 23200.0,
+      "end_chainage_m": 23400.0,
+      "length_m": 200.0,
+      "road_name": "Aliyar Reservoir",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 322.0,
+      "elev_mid_m": 338.0,
+      "elev_end_m": 333.0,
+      "midpoint": [
+        10.467048,
+        76.968788
+      ],
+      "utm_coords": [
+        [
+          715513.73,
+          1157813.22
+        ],
+        [
+          715523.96,
+          1157760.28
+        ],
+        [
+          715431.91,
+          1157646.85
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.968965,
+          10.467849
+        ],
+        [
+          76.969055,
+          10.46737
+        ],
+        [
+          76.968208,
+          10.46635
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-118",
+      "segment_index": 118,
+      "start_chainage_m": 23400.0,
+      "end_chainage_m": 23600.0,
+      "length_m": 200.0,
+      "road_name": "Aliyar Reservoir",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 333.0,
+      "elev_mid_m": 315.0,
+      "elev_end_m": 339.0,
+      "midpoint": [
+        10.465651,
+        76.967628
+      ],
+      "utm_coords": [
+        [
+          715431.91,
+          1157646.85
+        ],
+        [
+          715324.6,
+          1157514.63
+        ],
+        [
+          715326.48,
+          1157484.97
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.968208,
+          10.46635
+        ],
+        [
+          76.96722,
+          10.46516
+        ],
+        [
+          76.967236,
+          10.464892
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-119",
+      "segment_index": 119,
+      "start_chainage_m": 23600.0,
+      "end_chainage_m": 23800.0,
+      "length_m": 200.0,
+      "road_name": "Aliyar Reservoir",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 339.0,
+      "elev_mid_m": 344.0,
+      "elev_end_m": 324.0,
+      "midpoint": [
+        10.464007,
+        76.967287
+      ],
+      "utm_coords": [
+        [
+          715326.48,
+          1157484.97
+        ],
+        [
+          715329.63,
+          1157435.35
+        ],
+        [
+          715336.23,
+          1157412.93
+        ],
+        [
+          715337.78,
+          1157399.81
+        ],
+        [
+          715327.09,
+          1157372.89
+        ],
+        [
+          715318.99,
+          1157288.55
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.967236,
+          10.464892
+        ],
+        [
+          76.967262,
+          10.464444
+        ],
+        [
+          76.967321,
+          10.464241
+        ],
+        [
+          76.967334,
+          10.464122
+        ],
+        [
+          76.967235,
+          10.463879
+        ],
+        [
+          76.967156,
+          10.463117
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-120",
+      "segment_index": 120,
+      "start_chainage_m": 23800.0,
+      "end_chainage_m": 24000.0,
+      "length_m": 200.0,
+      "road_name": "Aliyar Reservoir",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 324.0,
+      "elev_mid_m": 315.0,
+      "elev_end_m": 315.0,
+      "midpoint": [
+        10.462466,
+        76.967527
+      ],
+      "utm_coords": [
+        [
+          715318.99,
+          1157288.55
+        ],
+        [
+          715314.32,
+          1157240.03
+        ],
+        [
+          715449.14,
+          1157171.45
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.967156,
+          10.463117
+        ],
+        [
+          76.967111,
+          10.462679
+        ],
+        [
+          76.968338,
+          10.462051
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-121",
+      "segment_index": 121,
+      "start_chainage_m": 24000.0,
+      "end_chainage_m": 24200.0,
+      "length_m": 200.0,
+      "road_name": "Aliyar Reservoir",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 315.0,
+      "elev_mid_m": 315.0,
+      "elev_end_m": 315.0,
+      "midpoint": [
+        10.461637,
+        76.969149
+      ],
+      "utm_coords": [
+        [
+          715449.14,
+          1157171.45
+        ],
+        [
+          715603.08,
+          1157093.13
+        ],
+        [
+          715594.64,
+          1157119.07
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.968338,
+          10.462051
+        ],
+        [
+          76.969739,
+          10.461335
+        ],
+        [
+          76.969664,
+          10.46157
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-122",
+      "segment_index": 122,
+      "start_chainage_m": 24200.0,
+      "end_chainage_m": 24400.0,
+      "length_m": 200.0,
+      "road_name": "Aliyar Reservoir",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 315.0,
+      "elev_mid_m": 315.0,
+      "elev_end_m": 315.0,
+      "midpoint": [
+        10.462431,
+        76.969387
+      ],
+      "utm_coords": [
+        [
+          715594.64,
+          1157119.07
+        ],
+        [
+          715532.76,
+          1157309.26
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.969664,
+          10.46157
+        ],
+        [
+          76.96911,
+          10.463292
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-123",
+      "segment_index": 123,
+      "start_chainage_m": 24400.0,
+      "end_chainage_m": 24467.0,
+      "length_m": 67.0,
+      "road_name": "Aliyar Reservoir",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 315.0,
+      "elev_mid_m": 315.0,
+      "elev_end_m": 315.0,
+      "midpoint": [
+        10.463581,
+        76.969017
+      ],
+      "utm_coords": [
+        [
+          715532.76,
+          1157309.26
+        ],
+        [
+          715512.04,
+          1157372.93
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          76.96911,
+          10.463292
+        ],
+        [
+          76.968924,
+          10.463869
+        ]
+      ]
+    }
+  ]
+}

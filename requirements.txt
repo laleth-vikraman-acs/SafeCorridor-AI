@@ -1,0 +1,12 @@
+Flask>=3.1.0
+osmnx>=2.0.0
+geopandas>=1.0.0
+shapely>=2.0.0
+pyproj>=3.6.0
+pandas>=2.1.0
+numpy>=1.26.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+google-genai>=1.0.0
+edge-tts>=7.0.0
+gTTS>=2.5.0

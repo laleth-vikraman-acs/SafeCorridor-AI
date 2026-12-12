@@ -1,0 +1,5356 @@
+{
+  "corridor_id": "ecr_mahabalipuram_kalpakkam",
+  "name": "Mahabalipuram \u2013 Kalpakkam Coastal Rural Stretch (ECR)",
+  "region": "Chengalpattu District, Tamil Nadu (near Chennai)",
+  "road_type": "Rural Coastal Highway",
+  "description": "Coastal rural highway near IIT Madras featuring high-speed straights, village settlement entries, unchannelised junctions, and coastal weather exposure.",
+  "is_demo_corridor": true,
+  "data_provenance": {
+    "geometry_source": "OpenStreetMap via OSMnx (Pre-extracted Demo Corridor)",
+    "elevation_source": "Open-Meteo Elevation (Copernicus/SRTM DEM)",
+    "settlement_source": "OpenStreetMap (place / residential tags)",
+    "extracted_at_utc": "2026-12-11T12:55:33.381990+00:00",
+    "utm_crs": "EPSG:32644",
+    "route_node_count": 50,
+    "mapped_maxspeed_segments": 0,
+    "total_segments": 67
+  },
+  "summary": {
+    "total_length_km": 13.27,
+    "segment_length_target_m": 200,
+    "segment_count": 67,
+    "junction_count": 50,
+    "settlement_count": 11,
+    "center": [
+      12.564631,
+      80.176223
+    ],
+    "start": [
+      12.6208,
+      80.192
+    ],
+    "end": [
+      12.522,
+      80.155
+    ]
+  },
+  "junctions": [
+    {
+      "node_id": 353465502,
+      "lat": 12.6208191,
+      "lon": 80.1933424,
+      "utm_x": 412391.42060806113,
+      "utm_y": 1395338.8969741997,
+      "street_count": 4,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 3936196717,
+      "lat": 12.6200865,
+      "lon": 80.1932148,
+      "utm_x": 412377.31225013547,
+      "utm_y": 1395257.9191554205,
+      "street_count": 4,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 7739915310,
+      "lat": 12.6197564,
+      "lon": 80.1931542,
+      "utm_x": 412370.61792937946,
+      "utm_y": 1395221.4326467996,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 3936226506,
+      "lat": 12.6178409,
+      "lon": 80.1928293,
+      "utm_x": 412334.6772570944,
+      "utm_y": 1395009.700293858,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 3936187718,
+      "lat": 12.6172176,
+      "lon": 80.1926716,
+      "utm_x": 412317.33653201896,
+      "utm_y": 1394940.8203815473,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 3936187715,
+      "lat": 12.6151058,
+      "lon": 80.192328,
+      "utm_x": 412279.2972905209,
+      "utm_y": 1394707.3849343108,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 3936193776,
+      "lat": 12.6141594,
+      "lon": 80.1914649,
+      "utm_x": 412185.22834038985,
+      "utm_y": 1394603.0084783516,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 7739239393,
+      "lat": 12.6134561,
+      "lon": 80.1912094,
+      "utm_x": 412157.2370938037,
+      "utm_y": 1394525.3139414506,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 7739014531,
+      "lat": 12.6115688,
+      "lon": 80.1905216,
+      "utm_x": 412081.88665560784,
+      "utm_y": 1394316.822100482,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 1138027418,
+      "lat": 12.6074175,
+      "lon": 80.1884848,
+      "utm_x": 411859.2350364382,
+      "utm_y": 1393858.4004557524,
+      "street_count": 4,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 7739104822,
+      "lat": 12.6051086,
+      "lon": 80.1884734,
+      "utm_x": 411857.20737827977,
+      "utm_y": 1393603.05601665,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 7739014510,
+      "lat": 12.6023647,
+      "lon": 80.1878405,
+      "utm_x": 411787.52299453027,
+      "utm_y": 1393299.8123785583,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 7740030258,
+      "lat": 12.5970371,
+      "lon": 80.1865339,
+      "utm_x": 411643.7734278381,
+      "utm_y": 1392711.056246282,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 7739950406,
+      "lat": 12.5964601,
+      "lon": 80.1863483,
+      "utm_x": 411623.41524030804,
+      "utm_y": 1392647.3065133435,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 1138027432,
+      "lat": 12.5960744,
+      "lon": 80.1862277,
+      "utm_x": 411610.1830709876,
+      "utm_y": 1392604.6913641077,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 3027528071,
+      "lat": 12.5951473,
+      "lon": 80.1859263,
+      "utm_x": 411577.12608477665,
+      "utm_y": 1392502.262009183,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 3027528069,
+      "lat": 12.5950678,
+      "lon": 80.1859007,
+      "utm_x": 411574.31805624615,
+      "utm_y": 1392493.4784809954,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 1138027776,
+      "lat": 12.5935326,
+      "lon": 80.1854036,
+      "utm_x": 411519.7944605956,
+      "utm_y": 1392323.8634430594,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 7739950427,
+      "lat": 12.5916646,
+      "lon": 80.1848641,
+      "utm_x": 411460.5503864386,
+      "utm_y": 1392117.4574192134,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 6044987792,
+      "lat": 12.5510684,
+      "lon": 80.1695007,
+      "utm_x": 409777.5184354711,
+      "utm_y": 1387633.017395183,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 6044987786,
+      "lat": 12.5525469,
+      "lon": 80.1649097,
+      "utm_x": 409279.25442074944,
+      "utm_y": 1387798.1049991604,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 6044987785,
+      "lat": 12.5524142,
+      "lon": 80.1645751,
+      "utm_x": 409242.85600724356,
+      "utm_y": 1387783.544462644,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 7783507091,
+      "lat": 12.5524096,
+      "lon": 80.1642288,
+      "utm_x": 409205.2313466298,
+      "utm_y": 1387783.1549911725,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 6044987675,
+      "lat": 12.5418006,
+      "lon": 80.1628607,
+      "utm_x": 409052.87254048453,
+      "utm_y": 1386610.3432534419,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 6044987667,
+      "lat": 12.539773,
+      "lon": 80.1646519,
+      "utm_x": 409246.77183648484,
+      "utm_y": 1386385.4878235278,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 12573633308,
+      "lat": 12.5389575,
+      "lon": 80.1642438,
+      "utm_x": 409202.14685080294,
+      "utm_y": 1386295.439540413,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 7783556614,
+      "lat": 12.5379529,
+      "lon": 80.1638858,
+      "utm_x": 409162.8986550572,
+      "utm_y": 1386184.4609109215,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 12896044597,
+      "lat": 12.5354812,
+      "lon": 80.1630496,
+      "utm_x": 409071.1795352353,
+      "utm_y": 1385911.3958714495,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 7783289397,
+      "lat": 12.5351939,
+      "lon": 80.1630561,
+      "utm_x": 409071.78501833347,
+      "utm_y": 1385879.620231717,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 7783289403,
+      "lat": 12.5350893,
+      "lon": 80.1628291,
+      "utm_x": 409047.0847371818,
+      "utm_y": 1385868.1304013254,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 7783265982,
+      "lat": 12.5352778,
+      "lon": 80.1626057,
+      "utm_x": 409022.8784059582,
+      "utm_y": 1385889.054193661,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 7783316025,
+      "lat": 12.5354121,
+      "lon": 80.1624028,
+      "utm_x": 409000.88041629014,
+      "utm_y": 1385903.976793735,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 7779805258,
+      "lat": 12.5327213,
+      "lon": 80.1616223,
+      "utm_x": 408915.1339373018,
+      "utm_y": 1385606.661994083,
+      "street_count": 4,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 7779805260,
+      "lat": 12.5323023,
+      "lon": 80.1615779,
+      "utm_x": 408910.1626711315,
+      "utm_y": 1385560.3387936207,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 7779804317,
+      "lat": 12.5313266,
+      "lon": 80.1614789,
+      "utm_x": 408899.06349730416,
+      "utm_y": 1385452.467243414,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 7775205478,
+      "lat": 12.5302586,
+      "lon": 80.1613382,
+      "utm_x": 408883.4010504486,
+      "utm_y": 1385334.402344594,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 10690108096,
+      "lat": 12.5303218,
+      "lon": 80.1611646,
+      "utm_x": 408864.5612132149,
+      "utm_y": 1385341.451739677,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 10731756776,
+      "lat": 12.530394,
+      "lon": 80.1610618,
+      "utm_x": 408853.41712636384,
+      "utm_y": 1385349.472045721,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 7775205448,
+      "lat": 12.5304982,
+      "lon": 80.1607904,
+      "utm_x": 408823.965527398,
+      "utm_y": 1385361.0895482188,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 7775205446,
+      "lat": 12.5297377,
+      "lon": 80.1604919,
+      "utm_x": 408791.26546188485,
+      "utm_y": 1385277.0865600454,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 7775205439,
+      "lat": 12.5277151,
+      "lon": 80.1602881,
+      "utm_x": 408768.4108679504,
+      "utm_y": 1385053.4713006904,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 7779859383,
+      "lat": 12.527925,
+      "lon": 80.1593128,
+      "utm_x": 408662.51508966536,
+      "utm_y": 1385077.0219001803,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 7779864790,
+      "lat": 12.5263377,
+      "lon": 80.1589998,
+      "utm_x": 408627.94766839547,
+      "utm_y": 1384901.585663908,
+      "street_count": 4,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 7779804297,
+      "lat": 12.5258665,
+      "lon": 80.1588383,
+      "utm_x": 408610.2341069989,
+      "utm_y": 1384849.5300471433,
+      "street_count": 4,
+      "type": "highway_junction"
+    },
+    {
+      "node_id": 7779848693,
+      "lat": 12.524069,
+      "lon": 80.1575214,
+      "utm_x": 408466.5134145088,
+      "utm_y": 1384651.1948074452,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 7779801083,
+      "lat": 12.5240494,
+      "lon": 80.1575042,
+      "utm_x": 408464.63763642544,
+      "utm_y": 1384649.033140954,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 7779801084,
+      "lat": 12.5227022,
+      "lon": 80.1574285,
+      "utm_x": 408455.93732393923,
+      "utm_y": 1384500.0682671445,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 7779801070,
+      "lat": 12.5226766,
+      "lon": 80.1573916,
+      "utm_x": 408451.9189051063,
+      "utm_y": 1384497.2498678407,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 7780073153,
+      "lat": 12.5206872,
+      "lon": 80.156144,
+      "utm_x": 408315.65759275825,
+      "utm_y": 1384277.6684067217,
+      "street_count": 3,
+      "type": "side_road_junction"
+    },
+    {
+      "node_id": 7780073151,
+      "lat": 12.5207018,
+      "lon": 80.1555661,
+      "utm_x": 408252.8701908062,
+      "utm_y": 1384279.4836428128,
+      "street_count": 3,
+      "type": "side_road_junction"
+    }
+  ],
+  "settlements": [
+    {
+      "name": "Sadras",
+      "place_type": "suburb",
+      "lat": 12.524645599999998,
+      "lon": 80.1608904,
+      "utm_x": 408832.77446537395,
+      "utm_y": 1384713.7978236137
+    },
+    {
+      "name": "Senior Hostel",
+      "place_type": "residential",
+      "lat": 12.5175419,
+      "lon": 80.1582223,
+      "utm_x": 408540.3703544404,
+      "utm_y": 1383929.0997215835
+    },
+    {
+      "name": "Edaiy\u016br",
+      "place_type": "village",
+      "lat": 12.5651639,
+      "lon": 80.1776916,
+      "utm_x": 410672.26942236675,
+      "utm_y": 1389189.0904845977
+    },
+    {
+      "name": "Venpurushanattam",
+      "place_type": "village",
+      "lat": 12.602124399999997,
+      "lon": 80.1850676,
+      "utm_x": 411486.2442906517,
+      "utm_y": 1393274.1700284542
+    },
+    {
+      "name": "Kokkilamedu",
+      "place_type": "village",
+      "lat": 12.596533099999998,
+      "lon": 80.1835549,
+      "utm_x": 411320.010314322,
+      "utm_y": 1392656.321201131
+    },
+    {
+      "name": "Karayarkuppam",
+      "place_type": "village",
+      "lat": 12.5877377,
+      "lon": 80.1870203,
+      "utm_x": 411693.42630302964,
+      "utm_y": 1391682.4444879468
+    },
+    {
+      "name": "Mahabalipuram",
+      "place_type": "town",
+      "lat": 12.6195981,
+      "lon": 80.1936497,
+      "utm_x": 412424.38227373984,
+      "utm_y": 1395203.7602315245
+    },
+    {
+      "name": "Residential Zone",
+      "place_type": "residential",
+      "lat": 12.524020889561877,
+      "lon": 80.1622892497303,
+      "utm_x": 408984.5469191292,
+      "utm_y": 1384644.226845111
+    },
+    {
+      "name": "Residential Zone",
+      "place_type": "residential",
+      "lat": 12.620209966570494,
+      "lon": 80.19389470243961,
+      "utm_x": 412451.2009703553,
+      "utm_y": 1395271.3465864968
+    },
+    {
+      "name": "Residential Zone",
+      "place_type": "residential",
+      "lat": 12.624298370889798,
+      "lon": 80.19288148842733,
+      "utm_x": 412342.5440021266,
+      "utm_y": 1395723.8342456012
+    },
+    {
+      "name": "Residential Zone",
+      "place_type": "residential",
+      "lat": 12.613163508833345,
+      "lon": 80.19018750025519,
+      "utm_x": 412046.1419366979,
+      "utm_y": 1394493.2977797065
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": "SEG-001",
+      "segment_index": 1,
+      "start_chainage_m": 0.0,
+      "end_chainage_m": 200.0,
+      "length_m": 200.0,
+      "road_name": "West Raja Street",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 11.0,
+      "elev_mid_m": 10.0,
+      "elev_end_m": 11.0,
+      "midpoint": [
+        12.619928,
+        80.193186
+      ],
+      "utm_coords": [
+        [
+          412391.42,
+          1395338.9
+        ],
+        [
+          412377.31,
+          1395257.92
+        ],
+        [
+          412370.62,
+          1395221.43
+        ],
+        [
+          412358.72,
+          1395141.61
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.193342,
+          12.620819
+        ],
+        [
+          80.193215,
+          12.620086
+        ],
+        [
+          80.193154,
+          12.619756
+        ],
+        [
+          80.193047,
+          12.619034
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-002",
+      "segment_index": 2,
+      "start_chainage_m": 200.0,
+      "end_chainage_m": 400.0,
+      "length_m": 200.0,
+      "road_name": "West Raja Street",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 11.0,
+      "elev_mid_m": 16.0,
+      "elev_end_m": 18.0,
+      "midpoint": [
+        12.618141,
+        80.192909
+      ],
+      "utm_coords": [
+        [
+          412358.72,
+          1395141.61
+        ],
+        [
+          412357.14,
+          1395131.0
+        ],
+        [
+          412344.45,
+          1395046.77
+        ],
+        [
+          412334.68,
+          1395009.7
+        ],
+        [
+          412328.9,
+          1394990.0
+        ],
+        [
+          412320.34,
+          1394953.64
+        ],
+        [
+          412318.54,
+          1394945.97
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.193047,
+          12.619034
+        ],
+        [
+          80.193033,
+          12.618938
+        ],
+        [
+          80.192918,
+          12.618176
+        ],
+        [
+          80.192829,
+          12.617841
+        ],
+        [
+          80.192777,
+          12.617663
+        ],
+        [
+          80.192699,
+          12.617334
+        ],
+        [
+          80.192683,
+          12.617264
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-003",
+      "segment_index": 3,
+      "start_chainage_m": 400.0,
+      "end_chainage_m": 600.0,
+      "length_m": 200.0,
+      "road_name": "Light House Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 18.0,
+      "elev_mid_m": 13.0,
+      "elev_end_m": 12.0,
+      "midpoint": [
+        12.61639,
+        80.192532
+      ],
+      "utm_coords": [
+        [
+          412318.54,
+          1394945.97
+        ],
+        [
+          412317.34,
+          1394940.82
+        ],
+        [
+          412298.93,
+          1394865.58
+        ],
+        [
+          412298.79,
+          1394854.79
+        ],
+        [
+          412299.48,
+          1394851.89
+        ],
+        [
+          412303.19,
+          1394847.91
+        ],
+        [
+          412325.84,
+          1394828.03
+        ],
+        [
+          412328.73,
+          1394817.93
+        ],
+        [
+          412326.47,
+          1394806.45
+        ],
+        [
+          412306.83,
+          1394765.2
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.192683,
+          12.617264
+        ],
+        [
+          80.192672,
+          12.617218
+        ],
+        [
+          80.192504,
+          12.616537
+        ],
+        [
+          80.192503,
+          12.616439
+        ],
+        [
+          80.19251,
+          12.616413
+        ],
+        [
+          80.192544,
+          12.616377
+        ],
+        [
+          80.192753,
+          12.616198
+        ],
+        [
+          80.19278,
+          12.616107
+        ],
+        [
+          80.192759,
+          12.616003
+        ],
+        [
+          80.19258,
+          12.615629
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-004",
+      "segment_index": 4,
+      "start_chainage_m": 600.0,
+      "end_chainage_m": 800.0,
+      "length_m": 200.0,
+      "road_name": "Light House Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 12.0,
+      "elev_mid_m": 18.0,
+      "elev_end_m": 12.0,
+      "midpoint": [
+        12.614831,
+        80.192151
+      ],
+      "utm_coords": [
+        [
+          412306.83,
+          1394765.2
+        ],
+        [
+          412279.3,
+          1394707.38
+        ],
+        [
+          412223.01,
+          1394619.24
+        ],
+        [
+          412194.18,
+          1394606.85
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.19258,
+          12.615629
+        ],
+        [
+          80.192328,
+          12.615106
+        ],
+        [
+          80.191812,
+          12.614307
+        ],
+        [
+          80.191547,
+          12.614194
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-005",
+      "segment_index": 5,
+      "start_chainage_m": 800.0,
+      "end_chainage_m": 1000.0,
+      "length_m": 200.0,
+      "road_name": "Five Rathas Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 12.0,
+      "elev_mid_m": 10.0,
+      "elev_end_m": 10.0,
+      "midpoint": [
+        12.613391,
+        80.191187
+      ],
+      "utm_coords": [
+        [
+          412194.18,
+          1394606.85
+        ],
+        [
+          412185.23,
+          1394603.01
+        ],
+        [
+          412182.35,
+          1394595.67
+        ],
+        [
+          412179.43,
+          1394589.71
+        ],
+        [
+          412157.24,
+          1394525.31
+        ],
+        [
+          412148.55,
+          1394500.1
+        ],
+        [
+          412122.88,
+          1394423.32
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.191547,
+          12.614194
+        ],
+        [
+          80.191465,
+          12.614159
+        ],
+        [
+          80.191439,
+          12.614093
+        ],
+        [
+          80.191412,
+          12.614039
+        ],
+        [
+          80.191209,
+          12.613456
+        ],
+        [
+          80.19113,
+          12.613228
+        ],
+        [
+          80.190896,
+          12.612533
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-006",
+      "segment_index": 6,
+      "start_chainage_m": 1000.0,
+      "end_chainage_m": 1200.0,
+      "length_m": 200.0,
+      "road_name": "Five Rathas Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 10.0,
+      "elev_mid_m": 9.0,
+      "elev_end_m": 8.0,
+      "midpoint": [
+        12.61168,
+        80.19059
+      ],
+      "utm_coords": [
+        [
+          412122.88,
+          1394423.32
+        ],
+        [
+          412099.84,
+          1394354.38
+        ],
+        [
+          412085.48,
+          1394319.63
+        ],
+        [
+          412081.89,
+          1394316.82
+        ],
+        [
+          412078.73,
+          1394308.95
+        ],
+        [
+          412077.4,
+          1394305.2
+        ],
+        [
+          412075.95,
+          1394301.62
+        ],
+        [
+          412056.36,
+          1394245.36
+        ],
+        [
+          412053.47,
+          1394236.56
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.190896,
+          12.612533
+        ],
+        [
+          80.190686,
+          12.611909
+        ],
+        [
+          80.190555,
+          12.611594
+        ],
+        [
+          80.190522,
+          12.611569
+        ],
+        [
+          80.190493,
+          12.611498
+        ],
+        [
+          80.190481,
+          12.611464
+        ],
+        [
+          80.190467,
+          12.611431
+        ],
+        [
+          80.190289,
+          12.610922
+        ],
+        [
+          80.190262,
+          12.610842
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-007",
+      "segment_index": 7,
+      "start_chainage_m": 1200.0,
+      "end_chainage_m": 1400.0,
+      "length_m": 200.0,
+      "road_name": "Five Rathas Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 8.0,
+      "elev_mid_m": 6.0,
+      "elev_end_m": 6.0,
+      "midpoint": [
+        12.609982,
+        80.189978
+      ],
+      "utm_coords": [
+        [
+          412053.47,
+          1394236.56
+        ],
+        [
+          412017.53,
+          1394127.08
+        ],
+        [
+          412014.3,
+          1394117.89
+        ],
+        [
+          412009.33,
+          1394112.7
+        ],
+        [
+          412002.82,
+          1394104.01
+        ],
+        [
+          411996.87,
+          1394099.31
+        ],
+        [
+          411990.23,
+          1394092.61
+        ],
+        [
+          411986.39,
+          1394088.45
+        ],
+        [
+          411981.63,
+          1394081.78
+        ],
+        [
+          411968.03,
+          1394059.48
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.190262,
+          12.610842
+        ],
+        [
+          80.189935,
+          12.609851
+        ],
+        [
+          80.189905,
+          12.609768
+        ],
+        [
+          80.189859,
+          12.609721
+        ],
+        [
+          80.1898,
+          12.609642
+        ],
+        [
+          80.189745,
+          12.6096
+        ],
+        [
+          80.189684,
+          12.609539
+        ],
+        [
+          80.189649,
+          12.609501
+        ],
+        [
+          80.189605,
+          12.609441
+        ],
+        [
+          80.189481,
+          12.609239
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-008",
+      "segment_index": 8,
+      "start_chainage_m": 1400.0,
+      "end_chainage_m": 1600.0,
+      "length_m": 200.0,
+      "road_name": "Five Rathas Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 6.0,
+      "elev_mid_m": 5.0,
+      "elev_end_m": 6.0,
+      "midpoint": [
+        12.608469,
+        80.189
+      ],
+      "utm_coords": [
+        [
+          411968.03,
+          1394059.48
+        ],
+        [
+          411965.26,
+          1394054.93
+        ],
+        [
+          411950.06,
+          1394031.03
+        ],
+        [
+          411920.22,
+          1393984.64
+        ],
+        [
+          411878.01,
+          1393892.69
+        ],
+        [
+          411873.2,
+          1393883.91
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.189481,
+          12.609239
+        ],
+        [
+          80.189455,
+          12.609197
+        ],
+        [
+          80.189316,
+          12.608981
+        ],
+        [
+          80.189043,
+          12.608561
+        ],
+        [
+          80.188657,
+          12.607728
+        ],
+        [
+          80.188613,
+          12.607649
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-009",
+      "segment_index": 9,
+      "start_chainage_m": 1600.0,
+      "end_chainage_m": 1800.0,
+      "length_m": 200.0,
+      "road_name": "Mamallapuram - Kokilamedu Road",
+      "highway": "secondary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 6.0,
+      "elev_mid_m": 6.0,
+      "elev_end_m": 7.0,
+      "midpoint": [
+        12.606803,
+        80.18867
+      ],
+      "utm_coords": [
+        [
+          411873.2,
+          1393883.91
+        ],
+        [
+          411859.24,
+          1393858.4
+        ],
+        [
+          411870.95,
+          1393821.12
+        ],
+        [
+          411877.15,
+          1393797.86
+        ],
+        [
+          411886.03,
+          1393764.18
+        ],
+        [
+          411885.82,
+          1393740.73
+        ],
+        [
+          411880.77,
+          1393710.65
+        ],
+        [
+          411876.71,
+          1393692.11
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.188613,
+          12.607649
+        ],
+        [
+          80.188485,
+          12.607418
+        ],
+        [
+          80.188594,
+          12.607081
+        ],
+        [
+          80.188652,
+          12.606871
+        ],
+        [
+          80.188734,
+          12.606566
+        ],
+        [
+          80.188733,
+          12.606354
+        ],
+        [
+          80.188687,
+          12.606082
+        ],
+        [
+          80.18865,
+          12.605914
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-010",
+      "segment_index": 10,
+      "start_chainage_m": 1800.0,
+      "end_chainage_m": 2000.0,
+      "length_m": 200.0,
+      "road_name": "Mamallapuram - Kokilamedu Road",
+      "highway": "secondary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 7.0,
+      "elev_mid_m": 7.0,
+      "elev_end_m": 9.0,
+      "midpoint": [
+        12.605031,
+        80.188455
+      ],
+      "utm_coords": [
+        [
+          411876.71,
+          1393692.11
+        ],
+        [
+          411857.21,
+          1393603.06
+        ],
+        [
+          411832.7,
+          1393497.01
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.18865,
+          12.605914
+        ],
+        [
+          80.188473,
+          12.605109
+        ],
+        [
+          80.188251,
+          12.604149
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-011",
+      "segment_index": 11,
+      "start_chainage_m": 2000.0,
+      "end_chainage_m": 2200.0,
+      "length_m": 200.0,
+      "road_name": "Mamallapuram - Kokilamedu Road",
+      "highway": "secondary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 9.0,
+      "elev_mid_m": 12.0,
+      "elev_end_m": 8.0,
+      "midpoint": [
+        12.603267,
+        80.188046
+      ],
+      "utm_coords": [
+        [
+          411832.7,
+          1393497.01
+        ],
+        [
+          411800.64,
+          1393358.29
+        ],
+        [
+          411789.27,
+          1393309.1
+        ],
+        [
+          411787.95,
+          1393302.09
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.188251,
+          12.604149
+        ],
+        [
+          80.18796,
+          12.602894
+        ],
+        [
+          80.187856,
+          12.602449
+        ],
+        [
+          80.187844,
+          12.602385
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-012",
+      "segment_index": 12,
+      "start_chainage_m": 2200.0,
+      "end_chainage_m": 2400.0,
+      "length_m": 200.0,
+      "road_name": "Mamallapuram - Kokilamedu Road",
+      "highway": "secondary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 8.0,
+      "elev_mid_m": 7.0,
+      "elev_end_m": 6.0,
+      "midpoint": [
+        12.601503,
+        80.187644
+      ],
+      "utm_coords": [
+        [
+          411787.95,
+          1393302.09
+        ],
+        [
+          411787.52,
+          1393299.81
+        ],
+        [
+          411743.65,
+          1393107.06
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.187844,
+          12.602385
+        ],
+        [
+          80.18784,
+          12.602365
+        ],
+        [
+          80.187442,
+          12.600621
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-013",
+      "segment_index": 13,
+      "start_chainage_m": 2400.0,
+      "end_chainage_m": 2600.0,
+      "length_m": 200.0,
+      "road_name": "Mamallapuram - Kokilamedu Road",
+      "highway": "secondary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 6.0,
+      "elev_mid_m": 6.0,
+      "elev_end_m": 5.0,
+      "midpoint": [
+        12.599738,
+        80.18724
+      ],
+      "utm_coords": [
+        [
+          411743.65,
+          1393107.06
+        ],
+        [
+          411722.06,
+          1393012.2
+        ],
+        [
+          411719.0,
+          1392999.53
+        ],
+        [
+          411697.99,
+          1392912.34
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.187442,
+          12.600621
+        ],
+        [
+          80.187246,
+          12.599762
+        ],
+        [
+          80.187218,
+          12.599648
+        ],
+        [
+          80.187027,
+          12.598859
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-014",
+      "segment_index": 14,
+      "start_chainage_m": 2600.0,
+      "end_chainage_m": 2800.0,
+      "length_m": 200.0,
+      "road_name": "Mamallapuram - Kokilamedu Road",
+      "highway": "secondary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 5.0,
+      "elev_mid_m": 5.0,
+      "elev_end_m": 7.0,
+      "midpoint": [
+        12.597979,
+        80.186814
+      ],
+      "utm_coords": [
+        [
+          411697.99,
+          1392912.34
+        ],
+        [
+          411670.04,
+          1392796.35
+        ],
+        [
+          411667.05,
+          1392783.95
+        ],
+        [
+          411646.39,
+          1392719.24
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.187027,
+          12.598859
+        ],
+        [
+          80.186773,
+          12.597809
+        ],
+        [
+          80.186746,
+          12.597697
+        ],
+        [
+          80.186558,
+          12.597111
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-015",
+      "segment_index": 15,
+      "start_chainage_m": 2800.0,
+      "end_chainage_m": 3000.0,
+      "length_m": 200.0,
+      "road_name": "Mamallapuram - Kokilamedu Road",
+      "highway": "secondary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 7.0,
+      "elev_mid_m": 10.0,
+      "elev_end_m": 6.0,
+      "midpoint": [
+        12.596248,
+        80.186282
+      ],
+      "utm_coords": [
+        [
+          411646.39,
+          1392719.24
+        ],
+        [
+          411643.77,
+          1392711.06
+        ],
+        [
+          411623.42,
+          1392647.31
+        ],
+        [
+          411610.18,
+          1392604.69
+        ],
+        [
+          411585.65,
+          1392528.68
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.186558,
+          12.597111
+        ],
+        [
+          80.186534,
+          12.597037
+        ],
+        [
+          80.186348,
+          12.59646
+        ],
+        [
+          80.186228,
+          12.596074
+        ],
+        [
+          80.186004,
+          12.595386
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-016",
+      "segment_index": 16,
+      "start_chainage_m": 3000.0,
+      "end_chainage_m": 3200.0,
+      "length_m": 200.0,
+      "road_name": "Mamallapuram - Kokilamedu Road",
+      "highway": "secondary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 6.0,
+      "elev_mid_m": 5.0,
+      "elev_end_m": 5.0,
+      "midpoint": [
+        12.594525,
+        80.185725
+      ],
+      "utm_coords": [
+        [
+          411585.65,
+          1392528.68
+        ],
+        [
+          411577.13,
+          1392502.26
+        ],
+        [
+          411574.32,
+          1392493.48
+        ],
+        [
+          411524.43,
+          1392338.29
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.186004,
+          12.595386
+        ],
+        [
+          80.185926,
+          12.595147
+        ],
+        [
+          80.185901,
+          12.595068
+        ],
+        [
+          80.185446,
+          12.593663
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-017",
+      "segment_index": 17,
+      "start_chainage_m": 3200.0,
+      "end_chainage_m": 3400.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 5.0,
+      "elev_mid_m": 12.0,
+      "elev_end_m": 13.0,
+      "midpoint": [
+        12.592794,
+        80.185194
+      ],
+      "utm_coords": [
+        [
+          411524.43,
+          1392338.29
+        ],
+        [
+          411519.79,
+          1392323.86
+        ],
+        [
+          411517.04,
+          1392313.97
+        ],
+        [
+          411513.54,
+          1392301.44
+        ],
+        [
+          411504.34,
+          1392268.45
+        ],
+        [
+          411468.88,
+          1392146.17
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.185446,
+          12.593663
+        ],
+        [
+          80.185404,
+          12.593533
+        ],
+        [
+          80.185378,
+          12.593443
+        ],
+        [
+          80.185347,
+          12.59333
+        ],
+        [
+          80.185263,
+          12.593031
+        ],
+        [
+          80.18494,
+          12.591924
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-018",
+      "segment_index": 18,
+      "start_chainage_m": 3400.0,
+      "end_chainage_m": 3600.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 13.0,
+      "elev_mid_m": 11.0,
+      "elev_end_m": 11.0,
+      "midpoint": [
+        12.591055,
+        80.184686
+      ],
+      "utm_coords": [
+        [
+          411468.88,
+          1392146.17
+        ],
+        [
+          411460.55,
+          1392117.46
+        ],
+        [
+          411413.17,
+          1391954.08
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.18494,
+          12.591924
+        ],
+        [
+          80.184864,
+          12.591665
+        ],
+        [
+          80.184433,
+          12.590186
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-019",
+      "segment_index": 19,
+      "start_chainage_m": 3600.0,
+      "end_chainage_m": 3800.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 11.0,
+      "elev_mid_m": 9.0,
+      "elev_end_m": 8.0,
+      "midpoint": [
+        12.589316,
+        80.18418
+      ],
+      "utm_coords": [
+        [
+          411413.17,
+          1391954.08
+        ],
+        [
+          411392.76,
+          1391883.68
+        ],
+        [
+          411358.13,
+          1391761.8
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.184433,
+          12.590186
+        ],
+        [
+          80.184247,
+          12.589549
+        ],
+        [
+          80.183931,
+          12.588446
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-020",
+      "segment_index": 20,
+      "start_chainage_m": 3800.0,
+      "end_chainage_m": 4000.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 8.0,
+      "elev_mid_m": 11.0,
+      "elev_end_m": 7.0,
+      "midpoint": [
+        12.587575,
+        80.183683
+      ],
+      "utm_coords": [
+        [
+          411358.13,
+          1391761.8
+        ],
+        [
+          411303.46,
+          1391569.42
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.183931,
+          12.588446
+        ],
+        [
+          80.183434,
+          12.586705
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-021",
+      "segment_index": 21,
+      "start_chainage_m": 4000.0,
+      "end_chainage_m": 4200.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 7.0,
+      "elev_mid_m": 7.0,
+      "elev_end_m": 8.0,
+      "midpoint": [
+        12.585845,
+        80.183149
+      ],
+      "utm_coords": [
+        [
+          411303.46,
+          1391569.42
+        ],
+        [
+          411294.6,
+          1391538.25
+        ],
+        [
+          411266.2,
+          1391457.08
+        ],
+        [
+          411245.26,
+          1391378.21
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.183434,
+          12.586705
+        ],
+        [
+          80.183353,
+          12.586423
+        ],
+        [
+          80.183094,
+          12.585688
+        ],
+        [
+          80.182903,
+          12.584974
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-022",
+      "segment_index": 22,
+      "start_chainage_m": 4200.0,
+      "end_chainage_m": 4400.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 8.0,
+      "elev_mid_m": 9.0,
+      "elev_end_m": 7.0,
+      "midpoint": [
+        12.5841,
+        80.18267
+      ],
+      "utm_coords": [
+        [
+          411245.26,
+          1391378.21
+        ],
+        [
+          411194.21,
+          1391185.97
+        ],
+        [
+          411193.91,
+          1391184.92
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.182903,
+          12.584974
+        ],
+        [
+          80.182439,
+          12.583234
+        ],
+        [
+          80.182436,
+          12.583225
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-023",
+      "segment_index": 23,
+      "start_chainage_m": 4400.0,
+      "end_chainage_m": 4600.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 7.0,
+      "elev_mid_m": 7.0,
+      "elev_end_m": 10.0,
+      "midpoint": [
+        12.582355,
+        80.182187
+      ],
+      "utm_coords": [
+        [
+          411193.91,
+          1391184.92
+        ],
+        [
+          411165.73,
+          1391086.03
+        ],
+        [
+          411146.75,
+          1390990.73
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.182436,
+          12.583225
+        ],
+        [
+          80.18218,
+          12.58233
+        ],
+        [
+          80.182008,
+          12.581468
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-024",
+      "segment_index": 24,
+      "start_chainage_m": 4600.0,
+      "end_chainage_m": 4800.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 10.0,
+      "elev_mid_m": 10.0,
+      "elev_end_m": 9.0,
+      "midpoint": [
+        12.58058,
+        80.181831
+      ],
+      "utm_coords": [
+        [
+          411146.75,
+          1390990.73
+        ],
+        [
+          411107.69,
+          1390794.58
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.182008,
+          12.581468
+        ],
+        [
+          80.181654,
+          12.579693
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-025",
+      "segment_index": 25,
+      "start_chainage_m": 4800.0,
+      "end_chainage_m": 5000.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 9.0,
+      "elev_mid_m": 6.0,
+      "elev_end_m": 6.0,
+      "midpoint": [
+        12.578806,
+        80.181477
+      ],
+      "utm_coords": [
+        [
+          411107.69,
+          1390794.58
+        ],
+        [
+          411080.45,
+          1390657.8
+        ],
+        [
+          411078.09,
+          1390645.94
+        ],
+        [
+          411075.94,
+          1390634.17
+        ],
+        [
+          411069.13,
+          1390598.33
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.181654,
+          12.579693
+        ],
+        [
+          80.181407,
+          12.578456
+        ],
+        [
+          80.181385,
+          12.578348
+        ],
+        [
+          80.181366,
+          12.578242
+        ],
+        [
+          80.181304,
+          12.577918
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-026",
+      "segment_index": 26,
+      "start_chainage_m": 5000.0,
+      "end_chainage_m": 5200.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 6.0,
+      "elev_mid_m": 3.0,
+      "elev_end_m": 0.0,
+      "midpoint": [
+        12.577029,
+        80.181135
+      ],
+      "utm_coords": [
+        [
+          411069.13,
+          1390598.33
+        ],
+        [
+          411045.62,
+          1390474.73
+        ],
+        [
+          411033.87,
+          1390401.48
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.181304,
+          12.577918
+        ],
+        [
+          80.181091,
+          12.576799
+        ],
+        [
+          80.180985,
+          12.576137
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-027",
+      "segment_index": 27,
+      "start_chainage_m": 5200.0,
+      "end_chainage_m": 5400.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 0.0,
+      "elev_mid_m": 0.0,
+      "elev_end_m": 7.0,
+      "midpoint": [
+        12.575242,
+        80.180855
+      ],
+      "utm_coords": [
+        [
+          411033.87,
+          1390401.48
+        ],
+        [
+          411028.9,
+          1390370.45
+        ],
+        [
+          411022.76,
+          1390330.64
+        ],
+        [
+          411011.71,
+          1390236.78
+        ],
+        [
+          411008.17,
+          1390206.66
+        ],
+        [
+          411007.77,
+          1390203.23
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.180985,
+          12.576137
+        ],
+        [
+          80.180941,
+          12.575856
+        ],
+        [
+          80.180885,
+          12.575496
+        ],
+        [
+          80.180786,
+          12.574647
+        ],
+        [
+          80.180754,
+          12.574374
+        ],
+        [
+          80.180751,
+          12.574343
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-028",
+      "segment_index": 28,
+      "start_chainage_m": 5400.0,
+      "end_chainage_m": 5600.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 7.0,
+      "elev_mid_m": 8.0,
+      "elev_end_m": 10.0,
+      "midpoint": [
+        12.573451,
+        80.180852
+      ],
+      "utm_coords": [
+        [
+          411007.77,
+          1390203.23
+        ],
+        [
+          411007.33,
+          1390199.48
+        ],
+        [
+          411006.23,
+          1390181.7
+        ],
+        [
+          411007.53,
+          1390160.73
+        ],
+        [
+          411010.22,
+          1390137.48
+        ],
+        [
+          411011.23,
+          1390133.38
+        ],
+        [
+          411019.05,
+          1390101.9
+        ],
+        [
+          411025.74,
+          1390076.52
+        ],
+        [
+          411030.82,
+          1390055.82
+        ],
+        [
+          411033.0,
+          1390045.98
+        ],
+        [
+          411034.6,
+          1390038.19
+        ],
+        [
+          411035.88,
+          1390029.31
+        ],
+        [
+          411036.96,
+          1390010.18
+        ],
+        [
+          411036.96,
+          1390006.57
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.180751,
+          12.574343
+        ],
+        [
+          80.180747,
+          12.574309
+        ],
+        [
+          80.180737,
+          12.574149
+        ],
+        [
+          80.18075,
+          12.573959
+        ],
+        [
+          80.180775,
+          12.573749
+        ],
+        [
+          80.180785,
+          12.573712
+        ],
+        [
+          80.180858,
+          12.573427
+        ],
+        [
+          80.18092,
+          12.573198
+        ],
+        [
+          80.180967,
+          12.573011
+        ],
+        [
+          80.180988,
+          12.572922
+        ],
+        [
+          80.181003,
+          12.572852
+        ],
+        [
+          80.181015,
+          12.572771
+        ],
+        [
+          80.181025,
+          12.572598
+        ],
+        [
+          80.181025,
+          12.572566
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-029",
+      "segment_index": 29,
+      "start_chainage_m": 5600.0,
+      "end_chainage_m": 5800.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 10.0,
+      "elev_mid_m": 10.0,
+      "elev_end_m": 15.0,
+      "midpoint": [
+        12.571677,
+        80.180896
+      ],
+      "utm_coords": [
+        [
+          411036.96,
+          1390006.57
+        ],
+        [
+          411036.97,
+          1389997.75
+        ],
+        [
+          411036.85,
+          1389994.34
+        ],
+        [
+          411036.2,
+          1389976.18
+        ],
+        [
+          411035.24,
+          1389959.73
+        ],
+        [
+          411034.22,
+          1389954.06
+        ],
+        [
+          411032.57,
+          1389944.96
+        ],
+        [
+          411030.32,
+          1389932.47
+        ],
+        [
+          411021.75,
+          1389905.61
+        ],
+        [
+          411005.12,
+          1389867.61
+        ],
+        [
+          410985.68,
+          1389834.3
+        ],
+        [
+          410975.48,
+          1389820.48
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.181025,
+          12.572566
+        ],
+        [
+          80.181026,
+          12.572486
+        ],
+        [
+          80.181025,
+          12.572455
+        ],
+        [
+          80.181019,
+          12.572291
+        ],
+        [
+          80.181011,
+          12.572142
+        ],
+        [
+          80.181001,
+          12.572091
+        ],
+        [
+          80.180987,
+          12.572009
+        ],
+        [
+          80.180966,
+          12.571896
+        ],
+        [
+          80.180888,
+          12.571653
+        ],
+        [
+          80.180736,
+          12.571309
+        ],
+        [
+          80.180558,
+          12.571007
+        ],
+        [
+          80.180465,
+          12.570881
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-030",
+      "segment_index": 30,
+      "start_chainage_m": 5800.0,
+      "end_chainage_m": 6000.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 15.0,
+      "elev_mid_m": 11.0,
+      "elev_end_m": 10.0,
+      "midpoint": [
+        12.570216,
+        80.179842
+      ],
+      "utm_coords": [
+        [
+          410975.48,
+          1389820.48
+        ],
+        [
+          410969.04,
+          1389811.74
+        ],
+        [
+          410938.91,
+          1389779.79
+        ],
+        [
+          410908.77,
+          1389748.26
+        ],
+        [
+          410839.39,
+          1389674.03
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.180465,
+          12.570881
+        ],
+        [
+          80.180406,
+          12.570802
+        ],
+        [
+          80.180129,
+          12.570513
+        ],
+        [
+          80.179852,
+          12.570227
+        ],
+        [
+          80.179216,
+          12.569553
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-031",
+      "segment_index": 31,
+      "start_chainage_m": 6000.0,
+      "end_chainage_m": 6200.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 10.0,
+      "elev_mid_m": 13.0,
+      "elev_end_m": 16.0,
+      "midpoint": [
+        12.568856,
+        80.178631
+      ],
+      "utm_coords": [
+        [
+          410839.39,
+          1389674.03
+        ],
+        [
+          410827.15,
+          1389660.93
+        ],
+        [
+          410804.36,
+          1389634.79
+        ],
+        [
+          410786.14,
+          1389611.96
+        ],
+        [
+          410767.02,
+          1389584.9
+        ],
+        [
+          410734.39,
+          1389533.24
+        ],
+        [
+          410722.96,
+          1389512.19
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.179216,
+          12.569553
+        ],
+        [
+          80.179104,
+          12.569435
+        ],
+        [
+          80.178895,
+          12.569198
+        ],
+        [
+          80.178728,
+          12.568991
+        ],
+        [
+          80.178552,
+          12.568745
+        ],
+        [
+          80.178253,
+          12.568277
+        ],
+        [
+          80.178149,
+          12.568087
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-032",
+      "segment_index": 32,
+      "start_chainage_m": 6200.0,
+      "end_chainage_m": 6400.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 16.0,
+      "elev_mid_m": 12.0,
+      "elev_end_m": 7.0,
+      "midpoint": [
+        12.567291,
+        80.177712
+      ],
+      "utm_coords": [
+        [
+          410722.96,
+          1389512.19
+        ],
+        [
+          410627.55,
+          1389336.42
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.178149,
+          12.568087
+        ],
+        [
+          80.177276,
+          12.566495
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-033",
+      "segment_index": 33,
+      "start_chainage_m": 6400.0,
+      "end_chainage_m": 6600.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 7.0,
+      "elev_mid_m": 13.0,
+      "elev_end_m": 9.0,
+      "midpoint": [
+        12.565699,
+        80.176839
+      ],
+      "utm_coords": [
+        [
+          410627.55,
+          1389336.42
+        ],
+        [
+          410549.99,
+          1389193.54
+        ],
+        [
+          410530.85,
+          1389161.38
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.177276,
+          12.566495
+        ],
+        [
+          80.176566,
+          12.565201
+        ],
+        [
+          80.176391,
+          12.564909
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-034",
+      "segment_index": 34,
+      "start_chainage_m": 6600.0,
+      "end_chainage_m": 6800.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 9.0,
+      "elev_mid_m": 13.0,
+      "elev_end_m": 11.0,
+      "midpoint": [
+        12.564129,
+        80.175925
+      ],
+      "utm_coords": [
+        [
+          410530.85,
+          1389161.38
+        ],
+        [
+          410489.94,
+          1389092.65
+        ],
+        [
+          410430.45,
+          1388988.41
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.176391,
+          12.564909
+        ],
+        [
+          80.176016,
+          12.564287
+        ],
+        [
+          80.175471,
+          12.563343
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-035",
+      "segment_index": 35,
+      "start_chainage_m": 6800.0,
+      "end_chainage_m": 7000.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 11.0,
+      "elev_mid_m": 13.0,
+      "elev_end_m": 12.0,
+      "midpoint": [
+        12.562556,
+        80.175018
+      ],
+      "utm_coords": [
+        [
+          410430.45,
+          1388988.41
+        ],
+        [
+          410331.3,
+          1388814.71
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.175471,
+          12.563343
+        ],
+        [
+          80.174564,
+          12.561769
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-036",
+      "segment_index": 36,
+      "start_chainage_m": 7000.0,
+      "end_chainage_m": 7200.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 12.0,
+      "elev_mid_m": 11.0,
+      "elev_end_m": 13.0,
+      "midpoint": [
+        12.561015,
+        80.174057
+      ],
+      "utm_coords": [
+        [
+          410331.3,
+          1388814.71
+        ],
+        [
+          410320.84,
+          1388796.39
+        ],
+        [
+          410264.99,
+          1388715.55
+        ],
+        [
+          410255.96,
+          1388702.49
+        ],
+        [
+          410244.74,
+          1388686.24
+        ],
+        [
+          410226.45,
+          1388645.11
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.174564,
+          12.561769
+        ],
+        [
+          80.174468,
+          12.561603
+        ],
+        [
+          80.173956,
+          12.560871
+        ],
+        [
+          80.173874,
+          12.560752
+        ],
+        [
+          80.173771,
+          12.560605
+        ],
+        [
+          80.173604,
+          12.560233
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-037",
+      "segment_index": 37,
+      "start_chainage_m": 7200.0,
+      "end_chainage_m": 7400.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 13.0,
+      "elev_mid_m": 16.0,
+      "elev_end_m": 13.0,
+      "midpoint": [
+        12.559405,
+        80.173232
+      ],
+      "utm_coords": [
+        [
+          410226.45,
+          1388645.11
+        ],
+        [
+          410184.34,
+          1388550.4
+        ],
+        [
+          410145.19,
+          1388462.36
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.173604,
+          12.560233
+        ],
+        [
+          80.173219,
+          12.559375
+        ],
+        [
+          80.172861,
+          12.558578
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-038",
+      "segment_index": 38,
+      "start_chainage_m": 7400.0,
+      "end_chainage_m": 7600.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 13.0,
+      "elev_mid_m": 9.0,
+      "elev_end_m": 12.0,
+      "midpoint": [
+        12.55775,
+        80.17249
+      ],
+      "utm_coords": [
+        [
+          410145.19,
+          1388462.36
+        ],
+        [
+          410122.67,
+          1388411.72
+        ],
+        [
+          410104.06,
+          1388369.86
+        ],
+        [
+          410099.98,
+          1388360.7
+        ],
+        [
+          410078.75,
+          1388312.96
+        ],
+        [
+          410063.92,
+          1388279.61
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.172861,
+          12.558578
+        ],
+        [
+          80.172655,
+          12.558119
+        ],
+        [
+          80.172485,
+          12.55774
+        ],
+        [
+          80.172448,
+          12.557657
+        ],
+        [
+          80.172254,
+          12.557225
+        ],
+        [
+          80.172118,
+          12.556923
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-039",
+      "segment_index": 39,
+      "start_chainage_m": 7600.0,
+      "end_chainage_m": 7800.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 12.0,
+      "elev_mid_m": 11.0,
+      "elev_end_m": 7.0,
+      "midpoint": [
+        12.556096,
+        80.171747
+      ],
+      "utm_coords": [
+        [
+          410063.92,
+          1388279.61
+        ],
+        [
+          410045.75,
+          1388238.75
+        ],
+        [
+          410006.24,
+          1388149.89
+        ],
+        [
+          409999.23,
+          1388134.13
+        ],
+        [
+          409982.15,
+          1388097.1
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.172118,
+          12.556923
+        ],
+        [
+          80.171952,
+          12.556553
+        ],
+        [
+          80.171591,
+          12.555748
+        ],
+        [
+          80.171527,
+          12.555606
+        ],
+        [
+          80.171371,
+          12.55527
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-040",
+      "segment_index": 40,
+      "start_chainage_m": 7800.0,
+      "end_chainage_m": 8000.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 7.0,
+      "elev_mid_m": 10.0,
+      "elev_end_m": 6.0,
+      "midpoint": [
+        12.554448,
+        80.170988
+      ],
+      "utm_coords": [
+        [
+          409982.15,
+          1388097.1
+        ],
+        [
+          409936.03,
+          1387997.1
+        ],
+        [
+          409933.21,
+          1387990.99
+        ],
+        [
+          409900.63,
+          1387914.49
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.171371,
+          12.55527
+        ],
+        [
+          80.170949,
+          12.554365
+        ],
+        [
+          80.170923,
+          12.55431
+        ],
+        [
+          80.170626,
+          12.553617
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-041",
+      "segment_index": 41,
+      "start_chainage_m": 8000.0,
+      "end_chainage_m": 8200.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 6.0,
+      "elev_mid_m": 7.0,
+      "elev_end_m": 7.0,
+      "midpoint": [
+        12.552784,
+        80.170268
+      ],
+      "utm_coords": [
+        [
+          409900.63,
+          1387914.49
+        ],
+        [
+          409830.38,
+          1387749.58
+        ],
+        [
+          409821.81,
+          1387730.68
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.170626,
+          12.553617
+        ],
+        [
+          80.169984,
+          12.552124
+        ],
+        [
+          80.169906,
+          12.551953
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-042",
+      "segment_index": 42,
+      "start_chainage_m": 8200.0,
+      "end_chainage_m": 8400.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 7.0,
+      "elev_mid_m": 9.0,
+      "elev_end_m": 8.0,
+      "midpoint": [
+        12.551128,
+        80.169528
+      ],
+      "utm_coords": [
+        [
+          409821.81,
+          1387730.68
+        ],
+        [
+          409806.88,
+          1387697.78
+        ],
+        [
+          409777.52,
+          1387633.02
+        ],
+        [
+          409761.92,
+          1387628.06
+        ],
+        [
+          409738.92,
+          1387616.72
+        ],
+        [
+          409711.51,
+          1387611.54
+        ],
+        [
+          409690.56,
+          1387620.67
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.169906,
+          12.551953
+        ],
+        [
+          80.169769,
+          12.551655
+        ],
+        [
+          80.169501,
+          12.551068
+        ],
+        [
+          80.169357,
+          12.551023
+        ],
+        [
+          80.169146,
+          12.55092
+        ],
+        [
+          80.168894,
+          12.550872
+        ],
+        [
+          80.168701,
+          12.550954
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-043",
+      "segment_index": 43,
+      "start_chainage_m": 8400.0,
+      "end_chainage_m": 8600.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 8.0,
+      "elev_mid_m": 5.0,
+      "elev_end_m": 7.0,
+      "midpoint": [
+        12.551313,
+        80.167856
+      ],
+      "utm_coords": [
+        [
+          409690.56,
+          1387620.67
+        ],
+        [
+          409507.2,
+          1387700.54
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.168701,
+          12.550954
+        ],
+        [
+          80.167011,
+          12.551671
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-044",
+      "segment_index": 44,
+      "start_chainage_m": 8600.0,
+      "end_chainage_m": 8800.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 7.0,
+      "elev_mid_m": 4.0,
+      "elev_end_m": 4.0,
+      "midpoint": [
+        12.552041,
+        80.166171
+      ],
+      "utm_coords": [
+        [
+          409507.2,
+          1387700.54
+        ],
+        [
+          409502.44,
+          1387702.61
+        ],
+        [
+          409448.43,
+          1387727.5
+        ],
+        [
+          409329.22,
+          1387780.14
+        ],
+        [
+          409324.49,
+          1387781.84
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.167011,
+          12.551671
+        ],
+        [
+          80.166967,
+          12.55169
+        ],
+        [
+          80.166469,
+          12.551913
+        ],
+        [
+          80.16537,
+          12.552386
+        ],
+        [
+          80.165327,
+          12.552401
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-045",
+      "segment_index": 45,
+      "start_chainage_m": 8800.0,
+      "end_chainage_m": 9000.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 4.0,
+      "elev_mid_m": 3.0,
+      "elev_end_m": 3.0,
+      "midpoint": [
+        12.552354,
+        80.164476
+      ],
+      "utm_coords": [
+        [
+          409324.49,
+          1387781.84
+        ],
+        [
+          409279.25,
+          1387798.1
+        ],
+        [
+          409242.86,
+          1387783.54
+        ],
+        [
+          409238.25,
+          1387779.79
+        ],
+        [
+          409232.91,
+          1387777.14
+        ],
+        [
+          409227.11,
+          1387775.75
+        ],
+        [
+          409221.15,
+          1387775.69
+        ],
+        [
+          409215.32,
+          1387776.95
+        ],
+        [
+          409209.92,
+          1387779.49
+        ],
+        [
+          409205.23,
+          1387783.15
+        ],
+        [
+          409200.96,
+          1387770.83
+        ],
+        [
+          409198.23,
+          1387754.72
+        ],
+        [
+          409196.67,
+          1387735.96
+        ],
+        [
+          409201.72,
+          1387713.72
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.165327,
+          12.552401
+        ],
+        [
+          80.16491,
+          12.552547
+        ],
+        [
+          80.164575,
+          12.552414
+        ],
+        [
+          80.164533,
+          12.55238
+        ],
+        [
+          80.164484,
+          12.552356
+        ],
+        [
+          80.16443,
+          12.552343
+        ],
+        [
+          80.164376,
+          12.552343
+        ],
+        [
+          80.164322,
+          12.552354
+        ],
+        [
+          80.164272,
+          12.552377
+        ],
+        [
+          80.164229,
+          12.55241
+        ],
+        [
+          80.16419,
+          12.552298
+        ],
+        [
+          80.164165,
+          12.552152
+        ],
+        [
+          80.164151,
+          12.551983
+        ],
+        [
+          80.164199,
+          12.551782
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-046",
+      "segment_index": 46,
+      "start_chainage_m": 9000.0,
+      "end_chainage_m": 9200.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 3.0,
+      "elev_mid_m": 3.0,
+      "elev_end_m": 3.0,
+      "midpoint": [
+        12.550898,
+        80.164393
+      ],
+      "utm_coords": [
+        [
+          409201.72,
+          1387713.72
+        ],
+        [
+          409208.22,
+          1387685.1
+        ],
+        [
+          409229.98,
+          1387579.7
+        ],
+        [
+          409243.49,
+          1387518.13
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.164199,
+          12.551782
+        ],
+        [
+          80.164259,
+          12.551523
+        ],
+        [
+          80.164462,
+          12.550571
+        ],
+        [
+          80.164589,
+          12.550014
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-047",
+      "segment_index": 47,
+      "start_chainage_m": 9200.0,
+      "end_chainage_m": 9400.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 3.0,
+      "elev_mid_m": 2.0,
+      "elev_end_m": 3.0,
+      "midpoint": [
+        12.549132,
+        80.164789
+      ],
+      "utm_coords": [
+        [
+          409243.49,
+          1387518.13
+        ],
+        [
+          409244.28,
+          1387514.5
+        ],
+        [
+          409255.23,
+          1387464.64
+        ],
+        [
+          409286.39,
+          1387322.79
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.164589,
+          12.550014
+        ],
+        [
+          80.164596,
+          12.549981
+        ],
+        [
+          80.164698,
+          12.549531
+        ],
+        [
+          80.164989,
+          12.548249
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-048",
+      "segment_index": 48,
+      "start_chainage_m": 9400.0,
+      "end_chainage_m": 9600.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 3.0,
+      "elev_mid_m": 3.0,
+      "elev_end_m": 2.0,
+      "midpoint": [
+        12.547348,
+        80.165045
+      ],
+      "utm_coords": [
+        [
+          409286.39,
+          1387322.79
+        ],
+        [
+          409289.19,
+          1387310.04
+        ],
+        [
+          409292.43,
+          1387216.12
+        ],
+        [
+          409282.48,
+          1387145.05
+        ],
+        [
+          409275.67,
+          1387124.96
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.164989,
+          12.548249
+        ],
+        [
+          80.165015,
+          12.548134
+        ],
+        [
+          80.165048,
+          12.547285
+        ],
+        [
+          80.164958,
+          12.546642
+        ],
+        [
+          80.164896,
+          12.54646
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-049",
+      "segment_index": 49,
+      "start_chainage_m": 9600.0,
+      "end_chainage_m": 9800.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 2.0,
+      "elev_mid_m": 3.0,
+      "elev_end_m": 3.0,
+      "midpoint": [
+        12.545607,
+        80.164592
+      ],
+      "utm_coords": [
+        [
+          409275.67,
+          1387124.96
+        ],
+        [
+          409248.6,
+          1387045.09
+        ],
+        [
+          409202.17,
+          1386939.16
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.164896,
+          12.54646
+        ],
+        [
+          80.164649,
+          12.545737
+        ],
+        [
+          80.164225,
+          12.544778
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-050",
+      "segment_index": 50,
+      "start_chainage_m": 9800.0,
+      "end_chainage_m": 10000.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 3.0,
+      "elev_mid_m": 2.0,
+      "elev_end_m": 3.0,
+      "midpoint": [
+        12.543949,
+        80.163858
+      ],
+      "utm_coords": [
+        [
+          409202.17,
+          1386939.16
+        ],
+        [
+          409144.48,
+          1386807.55
+        ],
+        [
+          409120.76,
+          1386756.48
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.164225,
+          12.544778
+        ],
+        [
+          80.163698,
+          12.543586
+        ],
+        [
+          80.163481,
+          12.543124
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-051",
+      "segment_index": 51,
+      "start_chainage_m": 10000.0,
+      "end_chainage_m": 10200.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 3.0,
+      "elev_mid_m": 2.0,
+      "elev_end_m": 3.0,
+      "midpoint": [
+        12.542303,
+        80.163096
+      ],
+      "utm_coords": [
+        [
+          409120.76,
+          1386756.48
+        ],
+        [
+          409052.87,
+          1386610.34
+        ],
+        [
+          409054.51,
+          1386599.46
+        ],
+        [
+          409051.92,
+          1386585.44
+        ],
+        [
+          409052.94,
+          1386573.84
+        ],
+        [
+          409053.75,
+          1386572.06
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.163481,
+          12.543124
+        ],
+        [
+          80.162861,
+          12.541801
+        ],
+        [
+          80.162876,
+          12.541702
+        ],
+        [
+          80.162853,
+          12.541575
+        ],
+        [
+          80.162862,
+          12.54147
+        ],
+        [
+          80.16287,
+          12.541454
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-052",
+      "segment_index": 52,
+      "start_chainage_m": 10200.0,
+      "end_chainage_m": 10400.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 3.0,
+      "elev_mid_m": 4.0,
+      "elev_end_m": 6.0,
+      "midpoint": [
+        12.54104,
+        80.163669
+      ],
+      "utm_coords": [
+        [
+          409053.75,
+          1386572.06
+        ],
+        [
+          409056.86,
+          1386565.17
+        ],
+        [
+          409073.68,
+          1386555.1
+        ],
+        [
+          409135.49,
+          1386528.11
+        ],
+        [
+          409231.63,
+          1386484.93
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.16287,
+          12.541454
+        ],
+        [
+          80.162899,
+          12.541392
+        ],
+        [
+          80.163054,
+          12.541302
+        ],
+        [
+          80.163623,
+          12.541059
+        ],
+        [
+          80.16451,
+          12.540672
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-053",
+      "segment_index": 53,
+      "start_chainage_m": 10400.0,
+      "end_chainage_m": 10600.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 6.0,
+      "elev_mid_m": 6.0,
+      "elev_end_m": 7.0,
+      "midpoint": [
+        12.540028,
+        80.164901
+      ],
+      "utm_coords": [
+        [
+          409231.63,
+          1386484.93
+        ],
+        [
+          409242.07,
+          1386480.24
+        ],
+        [
+          409268.4,
+          1386468.51
+        ],
+        [
+          409278.92,
+          1386454.54
+        ],
+        [
+          409280.61,
+          1386442.96
+        ],
+        [
+          409280.65,
+          1386432.86
+        ],
+        [
+          409276.03,
+          1386418.11
+        ],
+        [
+          409269.55,
+          1386404.49
+        ],
+        [
+          409263.25,
+          1386395.78
+        ],
+        [
+          409253.62,
+          1386390.01
+        ],
+        [
+          409246.77,
+          1386385.49
+        ],
+        [
+          409242.29,
+          1386376.0
+        ],
+        [
+          409224.99,
+          1386329.92
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.16451,
+          12.540672
+        ],
+        [
+          80.164606,
+          12.54063
+        ],
+        [
+          80.164849,
+          12.540524
+        ],
+        [
+          80.164946,
+          12.540398
+        ],
+        [
+          80.164962,
+          12.540294
+        ],
+        [
+          80.164962,
+          12.540202
+        ],
+        [
+          80.16492,
+          12.540069
+        ],
+        [
+          80.164861,
+          12.539945
+        ],
+        [
+          80.164803,
+          12.539867
+        ],
+        [
+          80.164715,
+          12.539814
+        ],
+        [
+          80.164652,
+          12.539773
+        ],
+        [
+          80.164611,
+          12.539687
+        ],
+        [
+          80.164453,
+          12.53927
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-054",
+      "segment_index": 54,
+      "start_chainage_m": 10600.0,
+      "end_chainage_m": 10800.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 7.0,
+      "elev_mid_m": 5.0,
+      "elev_end_m": 6.0,
+      "midpoint": [
+        12.538475,
+        80.164072
+      ],
+      "utm_coords": [
+        [
+          409224.99,
+          1386329.92
+        ],
+        [
+          409215.11,
+          1386303.62
+        ],
+        [
+          409202.15,
+          1386295.44
+        ],
+        [
+          409162.9,
+          1386184.46
+        ],
+        [
+          409166.69,
+          1386170.2
+        ],
+        [
+          409157.8,
+          1386147.79
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.164453,
+          12.53927
+        ],
+        [
+          80.164363,
+          12.539032
+        ],
+        [
+          80.164244,
+          12.538957
+        ],
+        [
+          80.163886,
+          12.537953
+        ],
+        [
+          80.163921,
+          12.537824
+        ],
+        [
+          80.16384,
+          12.537621
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-055",
+      "segment_index": 55,
+      "start_chainage_m": 10800.0,
+      "end_chainage_m": 11000.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 6.0,
+      "elev_mid_m": 6.0,
+      "elev_end_m": 4.0,
+      "midpoint": [
+        12.53678,
+        80.163503
+      ],
+      "utm_coords": [
+        [
+          409157.8,
+          1386147.79
+        ],
+        [
+          409115.42,
+          1386040.98
+        ],
+        [
+          409085.31,
+          1385961.4
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.16384,
+          12.537621
+        ],
+        [
+          80.163453,
+          12.536654
+        ],
+        [
+          80.163178,
+          12.535934
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-056",
+      "segment_index": 56,
+      "start_chainage_m": 11000.0,
+      "end_chainage_m": 11200.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "tertiary",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 4.0,
+      "elev_mid_m": 7.0,
+      "elev_end_m": 5.0,
+      "midpoint": [
+        12.535114,
+        80.162959
+      ],
+      "utm_coords": [
+        [
+          409085.31,
+          1385961.4
+        ],
+        [
+          409080.3,
+          1385948.16
+        ],
+        [
+          409072.69,
+          1385922.86
+        ],
+        [
+          409071.18,
+          1385911.4
+        ],
+        [
+          409074.11,
+          1385906.55
+        ],
+        [
+          409075.97,
+          1385901.22
+        ],
+        [
+          409076.67,
+          1385895.61
+        ],
+        [
+          409076.19,
+          1385889.98
+        ],
+        [
+          409074.53,
+          1385884.57
+        ],
+        [
+          409071.79,
+          1385879.62
+        ],
+        [
+          409068.04,
+          1385875.33
+        ],
+        [
+          409063.5,
+          1385871.92
+        ],
+        [
+          409058.33,
+          1385869.51
+        ],
+        [
+          409052.78,
+          1385868.23
+        ],
+        [
+          409047.08,
+          1385868.13
+        ],
+        [
+          409042.26,
+          1385868.99
+        ],
+        [
+          409037.67,
+          1385870.68
+        ],
+        [
+          409033.46,
+          1385873.16
+        ],
+        [
+          409029.78,
+          1385876.36
+        ],
+        [
+          409026.72,
+          1385880.15
+        ],
+        [
+          409024.4,
+          1385884.44
+        ],
+        [
+          409022.88,
+          1385889.05
+        ],
+        [
+          409000.88,
+          1385903.98
+        ],
+        [
+          408988.17,
+          1385887.31
+        ],
+        [
+          408986.07,
+          1385884.19
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.163178,
+          12.535934
+        ],
+        [
+          80.163133,
+          12.535814
+        ],
+        [
+          80.163063,
+          12.535585
+        ],
+        [
+          80.16305,
+          12.535481
+        ],
+        [
+          80.163077,
+          12.535437
+        ],
+        [
+          80.163094,
+          12.535389
+        ],
+        [
+          80.163101,
+          12.535339
+        ],
+        [
+          80.163096,
+          12.535288
+        ],
+        [
+          80.163081,
+          12.535239
+        ],
+        [
+          80.163056,
+          12.535194
+        ],
+        [
+          80.163022,
+          12.535155
+        ],
+        [
+          80.16298,
+          12.535124
+        ],
+        [
+          80.162933,
+          12.535102
+        ],
+        [
+          80.162881,
+          12.53509
+        ],
+        [
+          80.162829,
+          12.535089
+        ],
+        [
+          80.162785,
+          12.535097
+        ],
+        [
+          80.162742,
+          12.535112
+        ],
+        [
+          80.162704,
+          12.535134
+        ],
+        [
+          80.16267,
+          12.535163
+        ],
+        [
+          80.162641,
+          12.535197
+        ],
+        [
+          80.16262,
+          12.535236
+        ],
+        [
+          80.162606,
+          12.535278
+        ],
+        [
+          80.162403,
+          12.535412
+        ],
+        [
+          80.162286,
+          12.535261
+        ],
+        [
+          80.162267,
+          12.535233
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-057",
+      "segment_index": 57,
+      "start_chainage_m": 11200.0,
+      "end_chainage_m": 11400.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "residential",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 5.0,
+      "elev_mid_m": 8.0,
+      "elev_end_m": 9.0,
+      "midpoint": [
+        12.534373,
+        80.161993
+      ],
+      "utm_coords": [
+        [
+          408986.07,
+          1385884.19
+        ],
+        [
+          408983.78,
+          1385880.81
+        ],
+        [
+          408980.1,
+          1385870.69
+        ],
+        [
+          408972.11,
+          1385833.5
+        ],
+        [
+          408957.27,
+          1385793.01
+        ],
+        [
+          408953.32,
+          1385781.48
+        ],
+        [
+          408946.1,
+          1385760.47
+        ],
+        [
+          408934.27,
+          1385729.08
+        ],
+        [
+          408929.58,
+          1385720.34
+        ],
+        [
+          408927.87,
+          1385709.56
+        ],
+        [
+          408927.02,
+          1385694.38
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.162267,
+          12.535233
+        ],
+        [
+          80.162246,
+          12.535202
+        ],
+        [
+          80.162212,
+          12.53511
+        ],
+        [
+          80.16214,
+          12.534774
+        ],
+        [
+          80.162005,
+          12.534407
+        ],
+        [
+          80.161969,
+          12.534303
+        ],
+        [
+          80.161903,
+          12.534113
+        ],
+        [
+          80.161795,
+          12.533829
+        ],
+        [
+          80.161752,
+          12.53375
+        ],
+        [
+          80.161737,
+          12.533652
+        ],
+        [
+          80.161729,
+          12.533515
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-058",
+      "segment_index": 58,
+      "start_chainage_m": 11400.0,
+      "end_chainage_m": 11600.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "residential",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 9.0,
+      "elev_mid_m": 8.0,
+      "elev_end_m": 9.0,
+      "midpoint": [
+        12.532619,
+        80.161611
+      ],
+      "utm_coords": [
+        [
+          408927.02,
+          1385694.38
+        ],
+        [
+          408926.31,
+          1385681.78
+        ],
+        [
+          408920.38,
+          1385645.88
+        ],
+        [
+          408915.91,
+          1385613.9
+        ],
+        [
+          408915.13,
+          1385606.66
+        ],
+        [
+          408910.16,
+          1385560.34
+        ],
+        [
+          408905.84,
+          1385519.96
+        ],
+        [
+          408903.35,
+          1385495.87
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.161729,
+          12.533515
+        ],
+        [
+          80.161723,
+          12.533401
+        ],
+        [
+          80.161669,
+          12.533076
+        ],
+        [
+          80.161629,
+          12.532787
+        ],
+        [
+          80.161622,
+          12.532721
+        ],
+        [
+          80.161578,
+          12.532302
+        ],
+        [
+          80.161539,
+          12.531937
+        ],
+        [
+          80.161517,
+          12.531719
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-059",
+      "segment_index": 59,
+      "start_chainage_m": 11600.0,
+      "end_chainage_m": 11800.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "residential",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 9.0,
+      "elev_mid_m": 13.0,
+      "elev_end_m": 13.0,
+      "midpoint": [
+        12.530818,
+        80.161437
+      ],
+      "utm_coords": [
+        [
+          408903.35,
+          1385495.87
+        ],
+        [
+          408899.98,
+          1385463.23
+        ],
+        [
+          408899.06,
+          1385452.47
+        ],
+        [
+          408891.66,
+          1385364.8
+        ],
+        [
+          408888.98,
+          1385349.54
+        ],
+        [
+          408888.24,
+          1385344.98
+        ],
+        [
+          408886.33,
+          1385340.79
+        ],
+        [
+          408883.4,
+          1385334.4
+        ],
+        [
+          408864.56,
+          1385341.45
+        ],
+        [
+          408853.42,
+          1385349.47
+        ],
+        [
+          408851.13,
+          1385351.12
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.161517,
+          12.531719
+        ],
+        [
+          80.161487,
+          12.531424
+        ],
+        [
+          80.161479,
+          12.531327
+        ],
+        [
+          80.161413,
+          12.530534
+        ],
+        [
+          80.161389,
+          12.530396
+        ],
+        [
+          80.161382,
+          12.530354
+        ],
+        [
+          80.161365,
+          12.530316
+        ],
+        [
+          80.161338,
+          12.530259
+        ],
+        [
+          80.161165,
+          12.530322
+        ],
+        [
+          80.161062,
+          12.530394
+        ],
+        [
+          80.161041,
+          12.530409
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-060",
+      "segment_index": 60,
+      "start_chainage_m": 11800.0,
+      "end_chainage_m": 12000.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "residential",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 13.0,
+      "elev_mid_m": 9.0,
+      "elev_end_m": 11.0,
+      "midpoint": [
+        12.529907,
+        80.160543
+      ],
+      "utm_coords": [
+        [
+          408851.13,
+          1385351.12
+        ],
+        [
+          408850.95,
+          1385351.25
+        ],
+        [
+          408836.02,
+          1385357.25
+        ],
+        [
+          408823.97,
+          1385361.09
+        ],
+        [
+          408807.02,
+          1385329.3
+        ],
+        [
+          408791.27,
+          1385277.09
+        ],
+        [
+          408789.04,
+          1385265.08
+        ],
+        [
+          408783.49,
+          1385214.14
+        ],
+        [
+          408781.93,
+          1385197.19
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.161041,
+          12.530409
+        ],
+        [
+          80.161039,
+          12.53041
+        ],
+        [
+          80.160901,
+          12.530464
+        ],
+        [
+          80.16079,
+          12.530498
+        ],
+        [
+          80.160635,
+          12.53021
+        ],
+        [
+          80.160492,
+          12.529738
+        ],
+        [
+          80.160472,
+          12.529629
+        ],
+        [
+          80.160422,
+          12.529168
+        ],
+        [
+          80.160408,
+          12.529015
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-061",
+      "segment_index": 61,
+      "start_chainage_m": 12000.0,
+      "end_chainage_m": 12200.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "residential",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 11.0,
+      "elev_mid_m": 13.0,
+      "elev_end_m": 14.0,
+      "midpoint": [
+        12.528117,
+        80.160306
+      ],
+      "utm_coords": [
+        [
+          408781.93,
+          1385197.19
+        ],
+        [
+          408777.75,
+          1385151.89
+        ],
+        [
+          408771.04,
+          1385101.96
+        ],
+        [
+          408766.86,
+          1385069.98
+        ],
+        [
+          408766.23,
+          1385058.11
+        ],
+        [
+          408766.92,
+          1385055.68
+        ],
+        [
+          408768.41,
+          1385053.47
+        ],
+        [
+          408763.45,
+          1385051.67
+        ],
+        [
+          408760.82,
+          1385051.68
+        ],
+        [
+          408757.69,
+          1385052.2
+        ],
+        [
+          408753.25,
+          1385053.23
+        ],
+        [
+          408740.58,
+          1385056.89
+        ],
+        [
+          408715.43,
+          1385063.38
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.160408,
+          12.529015
+        ],
+        [
+          80.160371,
+          12.528605
+        ],
+        [
+          80.160311,
+          12.528154
+        ],
+        [
+          80.160273,
+          12.527864
+        ],
+        [
+          80.160268,
+          12.527757
+        ],
+        [
+          80.160274,
+          12.527735
+        ],
+        [
+          80.160288,
+          12.527715
+        ],
+        [
+          80.160242,
+          12.527699
+        ],
+        [
+          80.160218,
+          12.527699
+        ],
+        [
+          80.16019,
+          12.527703
+        ],
+        [
+          80.160149,
+          12.527713
+        ],
+        [
+          80.160032,
+          12.527745
+        ],
+        [
+          80.1598,
+          12.527803
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-062",
+      "segment_index": 62,
+      "start_chainage_m": 12200.0,
+      "end_chainage_m": 12400.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "residential",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 14.0,
+      "elev_mid_m": 14.0,
+      "elev_end_m": 11.0,
+      "midpoint": [
+        12.52752,
+        80.159248
+      ],
+      "utm_coords": [
+        [
+          408715.43,
+          1385063.38
+        ],
+        [
+          408662.52,
+          1385077.02
+        ],
+        [
+          408642.1,
+          1384949.04
+        ],
+        [
+          408639.22,
+          1384933.55
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.1598,
+          12.527803
+        ],
+        [
+          80.159313,
+          12.527925
+        ],
+        [
+          80.159129,
+          12.526767
+        ],
+        [
+          80.159103,
+          12.526627
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-063",
+      "segment_index": 63,
+      "start_chainage_m": 12400.0,
+      "end_chainage_m": 12600.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 11.0,
+      "elev_mid_m": 11.0,
+      "elev_end_m": 4.0,
+      "midpoint": [
+        12.525842,
+        80.15874
+      ],
+      "utm_coords": [
+        [
+          408639.22,
+          1384933.55
+        ],
+        [
+          408639.19,
+          1384933.37
+        ],
+        [
+          408635.77,
+          1384920.53
+        ],
+        [
+          408627.95,
+          1384901.59
+        ],
+        [
+          408610.23,
+          1384849.53
+        ],
+        [
+          408590.23,
+          1384844.63
+        ],
+        [
+          408580.71,
+          1384839.81
+        ],
+        [
+          408573.95,
+          1384834.6
+        ],
+        [
+          408554.42,
+          1384801.2
+        ],
+        [
+          408536.44,
+          1384774.06
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.159103,
+          12.526627
+        ],
+        [
+          80.159102,
+          12.526625
+        ],
+        [
+          80.159071,
+          12.526509
+        ],
+        [
+          80.159,
+          12.526338
+        ],
+        [
+          80.158838,
+          12.525866
+        ],
+        [
+          80.158654,
+          12.525822
+        ],
+        [
+          80.158567,
+          12.525778
+        ],
+        [
+          80.158505,
+          12.52573
+        ],
+        [
+          80.158326,
+          12.525428
+        ],
+        [
+          80.158161,
+          12.525182
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-064",
+      "segment_index": 64,
+      "start_chainage_m": 12600.0,
+      "end_chainage_m": 12800.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "unclassified",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 4.0,
+      "elev_mid_m": 13.0,
+      "elev_end_m": 8.0,
+      "midpoint": [
+        12.524431,
+        80.15765
+      ],
+      "utm_coords": [
+        [
+          408536.44,
+          1384774.06
+        ],
+        [
+          408527.62,
+          1384760.75
+        ],
+        [
+          408493.08,
+          1384711.05
+        ],
+        [
+          408470.67,
+          1384675.36
+        ],
+        [
+          408467.58,
+          1384667.4
+        ],
+        [
+          408466.53,
+          1384660.16
+        ],
+        [
+          408466.51,
+          1384651.19
+        ],
+        [
+          408465.85,
+          1384649.93
+        ],
+        [
+          408464.64,
+          1384649.03
+        ],
+        [
+          408463.64,
+          1384620.36
+        ],
+        [
+          408460.8,
+          1384595.61
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.158161,
+          12.525182
+        ],
+        [
+          80.158081,
+          12.525061
+        ],
+        [
+          80.157764,
+          12.524611
+        ],
+        [
+          80.157559,
+          12.524288
+        ],
+        [
+          80.157531,
+          12.524216
+        ],
+        [
+          80.157521,
+          12.52415
+        ],
+        [
+          80.157521,
+          12.524069
+        ],
+        [
+          80.157515,
+          12.524058
+        ],
+        [
+          80.157504,
+          12.524049
+        ],
+        [
+          80.157496,
+          12.52379
+        ],
+        [
+          80.15747,
+          12.523566
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-065",
+      "segment_index": 65,
+      "start_chainage_m": 12800.0,
+      "end_chainage_m": 13000.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "residential",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 8.0,
+      "elev_mid_m": 7.0,
+      "elev_end_m": 7.0,
+      "midpoint": [
+        12.52268,
+        80.157396
+      ],
+      "utm_coords": [
+        [
+          408460.8,
+          1384595.61
+        ],
+        [
+          408459.9,
+          1384587.8
+        ],
+        [
+          408457.64,
+          1384566.95
+        ],
+        [
+          408455.94,
+          1384500.07
+        ],
+        [
+          408451.92,
+          1384497.25
+        ],
+        [
+          408449.18,
+          1384494.58
+        ],
+        [
+          408419.39,
+          1384449.65
+        ],
+        [
+          408411.62,
+          1384436.65
+        ],
+        [
+          408404.43,
+          1384420.59
+        ],
+        [
+          408401.38,
+          1384412.24
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.15747,
+          12.523566
+        ],
+        [
+          80.157462,
+          12.523496
+        ],
+        [
+          80.157442,
+          12.523307
+        ],
+        [
+          80.157428,
+          12.522702
+        ],
+        [
+          80.157392,
+          12.522677
+        ],
+        [
+          80.157366,
+          12.522652
+        ],
+        [
+          80.157094,
+          12.522245
+        ],
+        [
+          80.157022,
+          12.522127
+        ],
+        [
+          80.156957,
+          12.521982
+        ],
+        [
+          80.156929,
+          12.521907
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-066",
+      "segment_index": 66,
+      "start_chainage_m": 13000.0,
+      "end_chainage_m": 13200.0,
+      "length_m": 200.0,
+      "road_name": "Unnamed Rural Road",
+      "highway": "residential",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 7.0,
+      "elev_mid_m": 5.0,
+      "elev_end_m": 7.0,
+      "midpoint": [
+        12.521037,
+        80.156922
+      ],
+      "utm_coords": [
+        [
+          408401.38,
+          1384412.24
+        ],
+        [
+          408396.78,
+          1384399.63
+        ],
+        [
+          408393.54,
+          1384388.06
+        ],
+        [
+          408388.44,
+          1384364.47
+        ],
+        [
+          408387.91,
+          1384356.87
+        ],
+        [
+          408388.51,
+          1384351.43
+        ],
+        [
+          408389.5,
+          1384346.62
+        ],
+        [
+          408399.88,
+          1384317.67
+        ],
+        [
+          408402.39,
+          1384309.47
+        ],
+        [
+          408403.1,
+          1384302.59
+        ],
+        [
+          408402.14,
+          1384297.82
+        ],
+        [
+          408397.83,
+          1384293.79
+        ],
+        [
+          408391.63,
+          1384291.7
+        ],
+        [
+          408374.57,
+          1384288.43
+        ],
+        [
+          408348.03,
+          1384280.62
+        ],
+        [
+          408338.25,
+          1384279.2
+        ],
+        [
+          408324.36,
+          1384277.96
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.156929,
+          12.521907
+        ],
+        [
+          80.156887,
+          12.521792
+        ],
+        [
+          80.156858,
+          12.521688
+        ],
+        [
+          80.156811,
+          12.521474
+        ],
+        [
+          80.156807,
+          12.521405
+        ],
+        [
+          80.156812,
+          12.521356
+        ],
+        [
+          80.156822,
+          12.521313
+        ],
+        [
+          80.156918,
+          12.521051
+        ],
+        [
+          80.156941,
+          12.520977
+        ],
+        [
+          80.156948,
+          12.520915
+        ],
+        [
+          80.156939,
+          12.520872
+        ],
+        [
+          80.1569,
+          12.520835
+        ],
+        [
+          80.156843,
+          12.520816
+        ],
+        [
+          80.156686,
+          12.520786
+        ],
+        [
+          80.156442,
+          12.520715
+        ],
+        [
+          80.156352,
+          12.520702
+        ],
+        [
+          80.156224,
+          12.52069
+        ]
+      ]
+    },
+    {
+      "segment_id": "SEG-067",
+      "segment_index": 67,
+      "start_chainage_m": 13200.0,
+      "end_chainage_m": 13271.5,
+      "length_m": 71.5,
+      "road_name": "Unnamed Rural Road",
+      "highway": "residential",
+      "posted_maxspeed_kmh": null,
+      "elev_start_m": 7.0,
+      "elev_mid_m": 7.0,
+      "elev_end_m": 4.0,
+      "midpoint": [
+        12.520696,
+        80.155895
+      ],
+      "utm_coords": [
+        [
+          408324.36,
+          1384277.96
+        ],
+        [
+          408319.45,
+          1384277.52
+        ],
+        [
+          408315.66,
+          1384277.67
+        ],
+        [
+          408266.42,
+          1384279.57
+        ],
+        [
+          408252.87,
+          1384279.48
+        ]
+      ],
+      "coordinates_geojson": [
+        [
+          80.156224,
+          12.52069
+        ],
+        [
+          80.156179,
+          12.520686
+        ],
+        [
+          80.156144,
+          12.520687
+        ],
+        [
+          80.155691,
+          12.520703
+        ],
+        [
+          80.155566,
+          12.520702
+        ]
+      ]
+    }
+  ]
+}
