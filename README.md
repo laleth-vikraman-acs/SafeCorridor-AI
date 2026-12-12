@@ -1,118 +1,195 @@
 # SafeCorridor AI
 
-**Explainable, Condition-Aware Speed Advisory System for Rural Roads**
+> **Explainable, condition-aware speed advisories for rural roads and highways**
 
-- **Team:** HackPulse
-- **Institution:** Sri Krishna College of Engineering and Technology (SKCET), Coimbatore
-- **Event:** Road Safety Hackathon 2027, IIT Madras
+| | |
+|---|---|
+| **Team** | HackPulse |
+| **Institution** | Sri Krishna College of Engineering and Technology (SKCET), Coimbatore |
+| **Event** | Road Safety Hackathon 2027 — IIT Madras |
+| **Project type** | Full-stack geospatial prototype |
 
 ---
 
 ## Overview
 
-SafeCorridor AI is a functional full-stack geospatial prototype that analyses rural road and highway corridors at the segment level (200 m segments) to screen for potential hazards and generate explainable, condition-aware informational speed advisories.
+SafeCorridor AI is a full-stack geospatial prototype that analyses rural roads and highway corridors in approximately **200 m segments**, screens for potential hazards, and generates explainable, condition-aware **informational speed advisories**.
 
-It serves two complementary workflows from a single transparent Python geospatial pipeline:
-1. **Authority Planning Dashboard:** Interactive Leaflet corridor map, fixed-weight 0–100 screening risk index, ranked priority table, per-factor score breakdowns, and inspection prompts.
-2. **Simulated Driver Advisory Panel:** Audio-first lookahead HUD using Web Speech synthesis to preview proactive 300–500 m advance warnings under clear, wet, foggy, and night-time conditions.
+The system uses a transparent Python geospatial pipeline and provides two complementary workflows:
+
+### Authority Planning Dashboard
+- Interactive Leaflet corridor map
+- Fixed-weight, 0–100 screening risk index
+- Ranked priority table for review
+- Per-factor score breakdowns
+- Inspection prompts to support preventive screening
+
+### Simulated Driver Advisory Panel
+- Audio-first lookahead HUD
+- Browser Web Speech synthesis
+- Proactive simulated warnings approximately 300–500 m ahead
+- Scenario previews for clear, wet, foggy, and night-time conditions
+
+> **Important:** SafeCorridor AI is a hackathon prototype for screening and demonstration. It is not a certified road-safety assessment system and does not replace posted speed limits, traffic signs, regulations, or professional engineering judgement.
+
+---
+
+## Features
+
+- **Corridor-level geospatial analysis** using road network data
+- **Segment-based screening** with interpretable risk-factor contributions
+- **Condition-aware advisory simulation** for selected weather and lighting scenarios
+- **Interactive map visualization** with risk-graded road polylines
+- **Authority prioritization** through a ranked table and factor-level explanations
+- **Data provenance indicators** distinguishing cached data, live feeds, simulated scenarios, and fallbacks
+- **Multilingual AI assistant voice localization** with explicit language and voice-availability handling
+- **Graceful offline/fallback behavior** when external data services are unavailable
 
 ---
 
 ## Technology Stack
 
-- **Backend:** Python, Flask
-- **Geospatial Processing:** OSMnx, GeoPandas, Shapely, PyProj, Pandas, NumPy
-- **Open Data Feeds:** OpenStreetMap (road geometry, junctions, settlements, mapped speed limits), Open-Meteo Forecast & Elevation APIs (with graceful offline fallbacks)
-- **Frontend:** HTML5, CSS3, Vanilla JavaScript, Leaflet.js, Browser Web Speech API
+| Layer | Technologies |
+|---|---|
+| Backend | Python, Flask |
+| Geospatial processing | OSMnx, GeoPandas, Shapely, PyProj |
+| Data analysis | Pandas, NumPy |
+| Open data | OpenStreetMap; Open-Meteo Forecast and Elevation APIs |
+| Frontend | HTML5, CSS3, Vanilla JavaScript |
+| Mapping | Leaflet.js |
+| Speech | Browser Web Speech API; supported backend TTS integrations |
+| AI chat integrations | Gemini, OpenAI, and compatible API endpoints (configuration-dependent) |
 
 ---
 
-## Project Structure
+## Architecture and Project Structure
 
 ```text
 SafeCorridorAI/
-├── app.py                        # Flask REST API and dashboard server
-├── requirements.txt              # Python dependencies
-├── README.md                     # Setup, architecture, and integrity notes
+├── app.py                         # Flask server and REST API
+├── requirements.txt                # Python dependencies
+├── README.md
 ├── safecorridor/
 │   ├── __init__.py
-│   ├── config.py                 # Published fixed weights, engineering defaults, demo corridors
-│   ├── geo_pipeline.py           # OSMnx extraction, GeoPandas UTM projection, 200 m segmentation
-│   ├── feature_extractor.py      # Curve radius, gradient, junction, settlement & visibility indicators
-│   ├── risk_engine.py            # 0-100 transparent risk score, advisory speed & explanations
-│   ├── weather_service.py        # Open-Meteo weather/solar context + fallback + simulated scenarios
-│   ├── corridor_store.py         # Bundled demo corridor loader, deduplication & custom delete
-│   └── chatbot_service.py        # Secure streaming LLM integration, session memory & grounding
+│   ├── config.py                  # Fixed weights, defaults, demo corridors
+│   ├── geo_pipeline.py            # OSM extraction, projection, segmentation
+│   ├── feature_extractor.py       # Geometry and road-context indicators
+│   ├── risk_engine.py             # Risk index, advisory logic, explanations
+│   ├── weather_service.py         # Weather/solar context and fallbacks
+│   ├── corridor_store.py          # Demo corridor loading and management
+│   ├── chatbot_service.py         # Backend LLM integration and chat handling
+│   ├── geocoding_service.py
+│   ├── language_registry.py
+│   ├── localization_service.py
+│   ├── speech_normalizer.py
+│   └── tts_service.py
 ├── scripts/
-│   └── build_demo_corridors.py   # Reproducible script to extract & cache OSM demo corridors
+│   ├── build_demo_corridors.py    # Rebuild cached demonstration corridors
+│   └── verify_gemini_chat.py      # Chat integration verification helper
 ├── data/
-│   └── corridors/                # Pre-extracted OpenStreetMap demo corridor JSON files
+│   └── corridors/                 # Pre-extracted corridor JSON data
 ├── templates/
-│   └── index.html                # Responsive dual-mode dashboard
+│   └── index.html                 # Main dashboard
 └── static/
-    ├── css/styles.css            # Navy, teal, and light-surface road-safety UI theme
+    ├── css/
+    │   └── styles.css
     └── js/
-        ├── app.js                # API orchestration, corridor delete & scenario controls
-        ├── map.js                # Leaflet interactive map & risk-graded polylines
-        ├── authority.js          # Ranked table, factor breakdown & data availability UI
-        ├── driver.js             # Condition-aware simulated drive HUD & Web Speech alerts
-        └── chat.js               # Streaming floating AI chat widget & markdown renderer
+        ├── app.js                 # API orchestration and scenario controls
+        ├── map.js                 # Leaflet map and corridor rendering
+        ├── authority.js            # Ranking and factor breakdown UI
+        ├── driver.js                # Driver simulator and speech alerts
+        ├── chat.js                  # Streaming chat UI
+        ├── location_picker.js
+        └── voice_localization.js
 ```
 
 ---
 
-## Setup & Execution Instructions
+## Requirements
 
-### 1. Install Dependencies
+- Python **3.11 or later** recommended
+- pip
+- A modern browser with JavaScript enabled
+- Internet access for live OpenStreetMap/Open-Meteo retrieval and optional hosted AI/TTS services
 
-Python 3.11+ is recommended (verified on Python 3.14). From the project root (`e:\SafeCorridorAI`):
+The project has been reported to run with Python 3.14 as well; dependency compatibility may vary by environment.
+
+---
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/laleth-vikraman-acs/SafeCorridor-AI.git
+cd SafeCorridor-AI
+```
+
+### 2. Create and activate a virtual environment
+
+**Windows (CMD):**
+
+```cmd
+python -m venv .venv
+.venv\Scripts\activate
+```
+
+**Windows (PowerShell):**
 
 ```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+**macOS / Linux:**
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+### 3. Install dependencies
+
+```bash
+python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-### 2. Pre-Extracted Demonstration Corridors (Optional Refresh)
+### 4. Configure optional AI chat
 
-Three Tamil Nadu rural demonstration corridors extracted from OpenStreetMap and Open-Meteo Elevation are bundled in `data/corridors/`:
-- **Mettupalayam – Kallar – Coonoor Ghat (NH-181)**
-- **Pollachi – Aliyar – Monkey Falls Foothill (SH-15)**
-- **Mahabalipuram – Kalpakkam Coastal Rural Stretch (ECR)**
+Live AI chat requires a provider API key. Create a `.env` file in the project root and configure one supported provider. **Never commit `.env` or expose provider keys in frontend code.**
 
-To re-extract and refresh these corridors directly from OpenStreetMap via OSMnx:
+Example Gemini configuration:
 
-```powershell
-python scripts/build_demo_corridors.py
+```env
+GEMINI_API_KEY=your_gemini_api_key_here
+SAFECORRIDOR_GEMINI_MODEL=your_supported_gemini_model
 ```
 
-### 3. Configure the AI Assistant (Optional, Required for Live AI Chat)
+Example OpenAI configuration:
 
-Copy `.env.example` to `.env` in `e:\SafeCorridorAI` and set **one** LLM provider key (kept strictly on the Flask backend, never exposed to the browser):
+```env
+OPENAI_API_KEY=your_openai_api_key_here
+SAFECORRIDOR_LLM_MODEL=gpt-4o-mini
+```
 
-- **Google Gemini (Google AI Studio):**
-  ```env
-  GEMINI_API_KEY=your_gemini_api_key_here
-  SAFECORRIDOR_GEMINI_MODEL=gemini-3.5-flash-lite
-  ```
-- **OpenAI:**
-  ```env
-  OPENAI_API_KEY=your_openai_api_key_here
-  SAFECORRIDOR_LLM_MODEL=gpt-4o-mini
-  ```
-- **Groq / OpenRouter / Any OpenAI-Compatible Endpoint (including local Ollama):**
-  ```env
-  GROQ_API_KEY=your_groq_api_key_here
-  # OR set SAFECORRIDOR_LLM_API_KEY, SAFECORRIDOR_LLM_BASE_URL, and SAFECORRIDOR_LLM_MODEL
-  ```
+For Groq, OpenRouter, Ollama, or another OpenAI-compatible endpoint, configure the provider-specific key and/or the application's compatible endpoint settings, such as:
 
-If no API key is configured, the chat panel explicitly displays `API Key Required` with setup instructions instead of faking an AI model.
+```env
+SAFECORRIDOR_LLM_API_KEY=your_api_key
+SAFECORRIDOR_LLM_BASE_URL=your_compatible_base_url
+SAFECORRIDOR_LLM_MODEL=your_model_name
+```
 
-### 4. Run the Application
+Use the exact environment-variable names supported by the configured provider path in the current code. If no key is configured, the chat panel is designed to indicate that an API key is required rather than pretending a live model is running.
 
-```powershell
+### 5. Run the application
+
+```bash
 python app.py
 ```
 
-Then open your browser to:
+Open:
 
 ```text
 http://127.0.0.1:5000
@@ -120,20 +197,119 @@ http://127.0.0.1:5000
 
 ---
 
-## Scientific & Technical Integrity
+## Demonstration Corridor Data
 
-- **Not Crash Probabilities:** The 0–100 Screening Risk Index is a transparent, fixed-weight heuristic index (`Curvature 35%`, `Junction Proximity 20%`, `Settlement Proximity 20%`, `Gradient 15%`, `Approach & Conditions 10%`). Weights are published in `safecorridor/config.py` and are never tuned to historical crash records.
-- **Not Certified Safe Speeds:** Curve advisory speeds apply `v = sqrt(127 * R * (e + f))` using conservative documented assumptions (`e = 0.04`, dry `f = 0.14`, wet `f = 0.10`) and are strictly capped so they never exceed mapped OSM `maxspeed` tags (or conservative rural road-class reference ceilings when unmapped).
-- **Documented Condition Assumptions:** Wet, fog, and night-time caution adjustments are explicit engineering design assumptions, not empirical pavement-friction measurements.
-- **Honest Provenance & Fallbacks:** Pre-extracted demo corridors, live Open-Meteo feeds, simulated weather scenarios, and fallback conditions are each clearly badged in the UI. Missing attributes (such as unmapped OSM `maxspeed` or unavailable elevation) are surfaced explicitly rather than fabricated.
-- **Informational Boundary:** SafeCorridor AI advisories are strictly informational for hackathon demonstration and preventive authority screening, and never override posted speed limits, traffic signs, or traffic regulations.
+Pre-extracted corridor JSON files are included under `data/corridors/` for demonstration and fallback use. Examples include:
+
+- Mettupalayam–Coonoor / NH-181
+- Pollachi–Aliyar / SH-15
+- Mahabalipuram–Kalpakkam / ECR
+- Additional saved custom demonstration corridors
+
+### Refresh cached demonstration corridors
+
+To re-extract and refresh the configured demonstration corridors using OSMnx and the available elevation service:
+
+```bash
+python scripts/build_demo_corridors.py
+```
+
+External API availability, rate limits, and source-data coverage may affect extraction results.
 
 ---
 
-## Multilingual Indian Voice Localization (AI Chatbot)
+## Risk Index and Advisory Methodology
 
-The AI assistant's voice localization bar (`Voice` in the chat header) supports **English (`en-IN`) + 22 scheduled Indian languages** via a modular pipeline (`Response -> Language Selection -> Gemini Translation -> Locale Speech Normalization -> Compatible Voice Selection -> Audio Synthesis`):
+### Screening Risk Index
 
-- **Searchable 23-Language Selector:** Displays native script, English name, locale (`ta-IN`, `ml-IN`, `hi-IN`, `te-IN`, `gu-IN`, `or-IN`, `kn-IN`, `bn-IN`, `mr-IN`, `pa-IN`, etc.), optional prompt language auto-detection, and live voice support badges.
-- **Original Text Preserved:** Written chatbot answers remain untouched while localized native-script previews and locale-normalized speech scripts (`SEG-142` digit-by-digit, decimals, negative gradients, ratios, `km/h`, `km`, `m`, coordinates, timestamps) appear in a collapsible preview.
-- **Honest Voice Engine Selection:** Uses strictly language-matched browser voices where available, Microsoft Neural TTS (`edge-tts`) for `en`, `ta`, `ml`, `hi`, `te`, `gu`, `kn`, `bn`, `mr`, `ur`, `ne`, and `gTTS` for `pa` (plus fallback). For languages without compatible browser or backend voices (e.g. Odia, Assamese, Sanskrit, Konkani, Kashmiri, Manipuri, Bodo, Santali, Sindhi, Dogri, Maithili), translated text is displayed alongside a clear `Text Only` voice availability message without silently substituting an unrelated voice.
+The prototype uses a transparent, fixed-weight **0–100 heuristic screening index**. The configured factor weights are:
+
+| Factor | Weight |
+|---|---:|
+| Curvature | 35% |
+| Junction proximity | 20% |
+| Settlement proximity | 20% |
+| Gradient | 15% |
+| Approach and conditions | 10% |
+
+The weights are defined in `safecorridor/config.py`. The index is intended to help compare and screen segments; it is **not a crash probability**, validated prediction, or empirically calibrated risk estimate.
+
+### Curve-speed calculation
+
+The curve advisory calculation uses:
+
+```text
+v = sqrt(127 × R × (e + f))
+```
+
+where the implementation applies documented engineering assumptions, including:
+
+- Superelevation assumption: `e = 0.04`
+- Dry friction assumption: `f = 0.14`
+- Wet friction assumption: `f = 0.10`
+
+Advisories are capped so they do not exceed mapped OpenStreetMap `maxspeed` values or conservative road-class reference ceilings when mapped limits are unavailable.
+
+These values are design assumptions in a prototype and should not be interpreted as site-measured pavement properties or certified design values.
+
+### Conditions and uncertainty
+
+- Wet, fog, and night-time adjustments are explicit engineering assumptions, not measured local friction or visibility.
+- Missing OSM attributes, including `maxspeed`, and unavailable elevation values should be surfaced as unavailable rather than fabricated.
+- Cached demo data, live weather, simulated scenarios, and fallback values are distinguished in the interface.
+- Open-data completeness and accuracy vary by location.
+
+---
+
+## Multilingual Voice Localization (AI Chatbot)
+
+The chatbot voice-localization pipeline is designed around:
+
+**Response → Language Selection → Translation → Locale Speech Normalization → Compatible Voice Selection → Audio Synthesis**
+
+Capabilities described in the prototype include:
+
+- Searchable language selection with native scripts, language names, and locale codes
+- English (India) and a set of Indian-language options
+- Optional prompt-language detection
+- Voice-support indicators for available engines
+- Preservation of the original written chatbot response while presenting localized preview text
+- Speech normalization for items such as segment IDs, digits, decimals, gradients, ratios, units, coordinates, and timestamps
+- Language-matched browser voices where available, with supported backend TTS integrations and explicit fallback messaging
+
+Voice availability depends on the browser, operating system, installed voices, and configured backend services. For languages without a compatible speech engine, the interface should communicate text-only availability instead of silently using an unrelated voice.
+
+---
+
+## Data Sources
+
+- **OpenStreetMap:** Road geometry and mapped road attributes, including junction and settlement context where available
+- **Open-Meteo:** Forecast and elevation services, subject to network availability and service limits
+- **Cached corridor JSON:** Bundled demonstration inputs for repeatable local exploration
+
+Please review the terms and attribution requirements of each data provider when deploying or redistributing the application.
+
+---
+
+## Limitations and Safety
+
+- This is a **prototype**, not a certified driver-assistance, navigation, or road-design product.
+- Risk scores are heuristic screening indicators and are not validated against crash datasets.
+- Advisory speeds are estimates based on simplified assumptions and incomplete open data.
+- The simulator and speech warnings are demonstrations; they are not connected to a certified vehicle system or guaranteed real-time positioning.
+- Always obey posted speed limits, road signs, traffic laws, and official instructions.
+- Do not use prototype outputs as the sole basis for road engineering, enforcement, or driver decisions.
+
+---
+
+## Team
+
+**HackPulse**  
+Sri Krishna College of Engineering and Technology (SKCET), Coimbatore  
+Road Safety Hackathon 2027 — IIT Madras
+
+---
+
+## License
+
+No license has been specified yet. Unless a license is added to this repository, reuse and redistribution permissions are not explicitly granted. Add an appropriate `LICENSE` file before inviting external reuse.
