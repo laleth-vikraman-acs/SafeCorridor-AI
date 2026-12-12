@@ -34,6 +34,28 @@ The system uses a transparent Python geospatial pipeline and provides two comple
 
 ---
 
+### How it works
+
+```mermaid
+flowchart TD
+    A[OpenStreetMap road data] --> C[Split corridor into ~200 m segments]
+    B[Cached corridor JSON] --> C
+    C --> D[Extract geometry and road context]
+    E[Weather, solar and elevation context] --> D
+    D --> F[Risk index 0-100]
+    D --> G[Speed advisory]
+    F --> H[Authority Planning Dashboard]
+    G --> I[Driver Advisory Panel]
+```
+
+1. **Load the corridor:** road geometry comes from OpenStreetMap or from a bundled JSON file.
+2. **Segment it:** the road is divided into pieces of about 200 m, so problem spots can be located.
+3. **Extract indicators:** curvature, gradient, junctions and settlement context are derived for each segment.
+4. **Score and advise:** each segment receives a screening score and an informational speed advisory.
+5. **Present results:** planners see a ranked list, while the simulator gives spoken warnings ahead.
+
+---
+
 ## Features
 
 - **Corridor-level geospatial analysis** using road network data
@@ -44,6 +66,15 @@ The system uses a transparent Python geospatial pipeline and provides two comple
 - **Data provenance indicators** distinguishing cached data, live feeds, simulated scenarios, and fallbacks
 - **Multilingual AI assistant voice localization** with explicit language and voice-availability handling
 - **Graceful offline/fallback behavior** when external data services are unavailable
+
+---
+
+## Who Uses It
+
+| User | Need | What the prototype offers |
+|---|---|---|
+| Road authority | Decide which stretches to inspect first | Ranked table, factor breakdowns, inspection prompts |
+| Driver (simulated) | Early notice without reading a screen | Audio warnings about 300–500 m ahead |
 
 ---
 
@@ -59,6 +90,38 @@ The system uses a transparent Python geospatial pipeline and provides two comple
 | Mapping | Leaflet.js |
 | Speech | Browser Web Speech API; supported backend TTS integrations |
 | AI chat integrations | Gemini, OpenAI, and compatible API endpoints (configuration-dependent) |
+
+---
+
+## System Architecture
+
+```mermaid
+flowchart LR
+    subgraph Browser
+        UI[Dashboard and Leaflet map]
+        DRV[Driver simulator]
+        CHAT[AI chat panel]
+    end
+    subgraph Server[Flask server]
+        API[REST API]
+        GEO[Geospatial pipeline]
+        RISK[Risk engine]
+        BOT[Chatbot and speech services]
+    end
+    subgraph External
+        OSM[OpenStreetMap]
+        METEO[Open-Meteo]
+        LLM[LLM / TTS providers]
+    end
+    UI --> API
+    DRV --> API
+    CHAT --> API
+    API --> GEO --> RISK
+    API --> BOT
+    GEO --> OSM
+    API --> METEO
+    BOT --> LLM
+```
 
 ---
 
@@ -111,8 +174,6 @@ SafeCorridorAI/
 - pip
 - A modern browser with JavaScript enabled
 - Internet access for live OpenStreetMap/Open-Meteo retrieval and optional hosted AI/TTS services
-
-The project has been reported to run with Python 3.14 as well; dependency compatibility may vary by environment.
 
 ---
 
@@ -181,7 +242,7 @@ SAFECORRIDOR_LLM_BASE_URL=your_compatible_base_url
 SAFECORRIDOR_LLM_MODEL=your_model_name
 ```
 
-Use the exact environment-variable names supported by the configured provider path in the current code. If no key is configured, the chat panel is designed to indicate that an API key is required rather than pretending a live model is running.
+If no key is configured, the chat panel indicates that an API key is required.
 
 ### 5. Run the application
 
@@ -204,7 +265,7 @@ Pre-extracted corridor JSON files are included under `data/corridors/` for demon
 - Mettupalayam–Coonoor / NH-181
 - Pollachi–Aliyar / SH-15
 - Mahabalipuram–Kalpakkam / ECR
-- Additional saved custom demonstration corridors
+- Additional custom demonstration corridors
 
 ### Refresh cached demonstration corridors
 
@@ -234,6 +295,18 @@ The prototype uses a transparent, fixed-weight **0–100 heuristic screening ind
 
 The weights are defined in `safecorridor/config.py`. The index is intended to help compare and screen segments; it is **not a crash probability**, validated prediction, or empirically calibrated risk estimate.
 
+```mermaid
+pie showData
+    title Risk index factor weights (%)
+    "Curvature" : 35
+    "Junction proximity" : 20
+    "Settlement proximity" : 20
+    "Gradient" : 15
+    "Approach and conditions" : 10
+```
+
+Curvature carries the largest share. Junction and settlement proximity together account for 40%.
+
 ### Curve-speed calculation
 
 The curve advisory calculation uses:
@@ -242,11 +315,29 @@ The curve advisory calculation uses:
 v = sqrt(127 × R × (e + f))
 ```
 
-where the implementation applies documented engineering assumptions, including:
+using the following engineering assumptions:
 
 - Superelevation assumption: `e = 0.04`
 - Dry friction assumption: `f = 0.14`
 - Wet friction assumption: `f = 0.10`
+
+Here `v` is speed in km/h and `R` is curve radius in metres. The graph shows the formula's output before any speed cap is applied.
+
+```mermaid
+xychart-beta
+    title "Curve speed: dry (upper) vs wet (lower)"
+    x-axis "Curve radius (m)" [50, 100, 200, 300]
+    y-axis "Speed (km/h)" 0 --> 90
+    line [33.8, 47.8, 67.6, 82.8]
+    line [29.8, 42.2, 59.6, 73.0]
+```
+
+| Curve radius | Dry | Wet |
+|---:|---:|---:|
+| 50 m | 33.8 km/h | 29.8 km/h |
+| 100 m | 47.8 km/h | 42.2 km/h |
+| 200 m | 67.6 km/h | 59.6 km/h |
+| 300 m | 82.8 km/h | 73.0 km/h |
 
 Advisories are capped so they do not exceed mapped OpenStreetMap `maxspeed` values or conservative road-class reference ceilings when mapped limits are unavailable.
 
@@ -255,7 +346,7 @@ These values are design assumptions in a prototype and should not be interpreted
 ### Conditions and uncertainty
 
 - Wet, fog, and night-time adjustments are explicit engineering assumptions, not measured local friction or visibility.
-- Missing OSM attributes, including `maxspeed`, and unavailable elevation values should be surfaced as unavailable rather than fabricated.
+- Missing OSM attributes, including `maxspeed`, and missing elevation values are shown as unavailable.
 - Cached demo data, live weather, simulated scenarios, and fallback values are distinguished in the interface.
 - Open-data completeness and accuracy vary by location.
 
@@ -263,11 +354,11 @@ These values are design assumptions in a prototype and should not be interpreted
 
 ## Multilingual Voice Localization (AI Chatbot)
 
-The chatbot voice-localization pipeline is designed around:
+The chatbot voice-localization pipeline follows these stages:
 
 **Response → Language Selection → Translation → Locale Speech Normalization → Compatible Voice Selection → Audio Synthesis**
 
-Capabilities described in the prototype include:
+Capabilities include:
 
 - Searchable language selection with native scripts, language names, and locale codes
 - English (India) and a set of Indian-language options
@@ -277,7 +368,16 @@ Capabilities described in the prototype include:
 - Speech normalization for items such as segment IDs, digits, decimals, gradients, ratios, units, coordinates, and timestamps
 - Language-matched browser voices where available, with supported backend TTS integrations and explicit fallback messaging
 
-Voice availability depends on the browser, operating system, installed voices, and configured backend services. For languages without a compatible speech engine, the interface should communicate text-only availability instead of silently using an unrelated voice.
+Voice availability depends on the browser, operating system, installed voices, and configured backend services. For languages without a compatible speech engine, the interface indicates that only text is available.
+
+---
+
+```mermaid
+flowchart LR
+    R[Response] --> L[Language selection] --> T[Translation] --> N[Speech normalization] --> V{Compatible voice?}
+    V -- Yes --> S[Play audio]
+    V -- No --> X[Show text only]
+```
 
 ---
 
@@ -312,4 +412,4 @@ Road Safety Hackathon 2027 — IIT Madras
 
 ## License
 
-No license has been specified yet. Unless a license is added to this repository, reuse and redistribution permissions are not explicitly granted. Add an appropriate `LICENSE` file before inviting external reuse.
+No license is currently specified. Reuse and redistribution permissions are not granted.
